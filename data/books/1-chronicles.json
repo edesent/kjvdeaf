@@ -1,1460 +1,491 @@
 {
   "1": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "Adam, Seth, Enosh,"
-      },
-      {
-        "n": 2,
-        "text": "Kenan, Mahalalel, Jared,"
-      },
-      {
-        "n": 3,
-        "text": "Enoch, Methuselah, Lamech,"
-      },
-      {
-        "n": 4,
-        "text": "Noah, Shem, Ham, and Japheth."
-      },
-      {
-        "n": 5,
-        "text": "The sons of Japheth were: Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras."
-      },
-      {
-        "n": 6,
-        "text": "The sons of Gomer were: Ashkenaz, Riphath, and Togarmah."
-      },
-      {
-        "n": 7,
-        "text": "The sons of Javan were: Elishah, Tarshish, Kittim, and Rodanim."
-      },
-      {
-        "n": 8,
-        "text": "The sons of Ham were: Cush, Egypt, Put, and Canaan."
-      },
-      {
-        "n": 9,
-        "text": "The sons of Cush were: Seba, Havilah, Sabta, Raamah, and Sabteca. The sons of Raamah were: Sheba and Dedan."
-      },
-      {
-        "n": 10,
-        "text": "Cush was the father of Nimrod, who became a mighty warrior on the earth."
-      },
-      {
-        "n": 11,
-        "text": "Egypt was the father of the Ludites, the Anamites, the Lehabites, the Naphtuhites,"
-      },
-      {
-        "n": 12,
-        "text": "The Pathrusites, the Casluhites (from whom the Philistines came), and the Caphtorites."
-      },
-      {
-        "n": 13,
-        "text": "Canaan was the father of Sidon, his firstborn, and of the Hittites,"
-      },
-      {
-        "n": 14,
-        "text": "The Jebusites, the Amorites, the Girgashites,"
-      },
-      {
-        "n": 15,
-        "text": "The Hivites, the Arkites, the Sinites,"
-      },
-      {
-        "n": 16,
-        "text": "The Arvadites, the Zemarites, and the Hamathites."
-      },
-      {
-        "n": 17,
-        "text": "The sons of Shem were: Elam, Asshur, Arphaxad, Lud, and Aram. The sons of Aram were: Uz, Hul, Gether, and Meshech."
-      },
-      {
-        "n": 18,
-        "text": "Arphaxad was the father of Shelah, and Shelah was the father of Eber."
-      },
-      {
-        "n": 19,
-        "text": "Two sons were born to Eber: one was named Peleg, because in his lifetime the earth was divided, and his brother was named Joktan."
-      },
-      {
-        "n": 20,
-        "text": "Joktan was the father of Almodad, Sheleph, Hazarmaveth, Jerah,"
-      },
-      {
-        "n": 21,
-        "text": "Hadoram, Uzal, Diklah,"
-      },
-      {
-        "n": 22,
-        "text": "Ebal, Abimael, Sheba,"
-      },
-      {
-        "n": 23,
-        "text": "Ophir, Havilah, and Jobab. All these were the sons of Joktan."
-      },
-      {
-        "n": 24,
-        "text": "Shem, Arphaxad, Shelah,"
-      },
-      {
-        "n": 25,
-        "text": "Eber, Peleg, Reu,"
-      },
-      {
-        "n": 26,
-        "text": "Serug, Nahor, Terah,"
-      },
-      {
-        "n": 27,
-        "text": "And Abram, who is Abraham."
-      },
-      {
-        "n": 28,
-        "text": "The sons of Abraham were: Isaac and Ishmael."
-      },
-      {
-        "n": 29,
-        "text": "These were their descendants: Nebaioth, the firstborn of Ishmael, then Kedar, Adbeel, Mibsam,"
-      },
-      {
-        "n": 30,
-        "text": "Mishma, Dumah, Massa, Hadad, Tema,"
-      },
-      {
-        "n": 31,
-        "text": "Jetur, Naphish, and Kedemah. These were the sons of Ishmael."
-      },
-      {
-        "n": 32,
-        "text": "The sons born to Keturah, Abraham's concubine, were: Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. The sons of Jokshan were: Sheba and Dedan."
-      },
-      {
-        "n": 33,
-        "text": "The sons of Midian were: Ephah, Epher, Henoch, Abida, and Eldaah. All these were the descendants of Keturah."
-      },
-      {
-        "n": 34,
-        "text": "Abraham was the father of Isaac. The sons of Isaac were: Esau and Israel."
-      },
-      {
-        "n": 35,
-        "text": "The sons of Esau were: Eliphaz, Reuel, Jeush, Jalam, and Korah."
-      },
-      {
-        "n": 36,
-        "text": "The sons of Eliphaz were: Teman, Omar, Zepho, Gatam, and Kenaz; and by Timna, Eliphaz had Amalek."
-      },
-      {
-        "n": 37,
-        "text": "The sons of Reuel were: Nahath, Zerah, Shammah, and Mizzah."
-      },
-      {
-        "n": 38,
-        "text": "The sons of Seir were: Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan."
-      },
-      {
-        "n": 39,
-        "text": "The sons of Lotan were: Hori and Homam. Timna was Lotan's sister."
-      },
-      {
-        "n": 40,
-        "text": "The sons of Shobal were: Alvan, Manahath, Ebal, Shepho, and Onam. The sons of Zibeon were: Aiah and Anah."
-      },
-      {
-        "n": 41,
-        "text": "The son of Anah was: Dishon. The sons of Dishon were: Hemdan, Eshban, Ithran, and Keran."
-      },
-      {
-        "n": 42,
-        "text": "The sons of Ezer were: Bilhan, Zaavan, and Jaakan. The sons of Dishan were: Uz and Aran."
-      },
-      {
-        "n": 43,
-        "text": "These were the kings who ruled in the land of Edom before any king ruled over the people of Israel: Bela son of Beor, whose city was named Dinhabah."
-      },
-      {
-        "n": 44,
-        "text": "When Bela died, Jobab son of Zerah, from Bozrah, ruled in his place."
-      },
-      {
-        "n": 45,
-        "text": "When Jobab died, Husham from the land of the Temanites ruled in his place."
-      },
-      {
-        "n": 46,
-        "text": "When Husham died, Hadad son of Bedad ruled in his place. Hadad defeated Midian in the country of Moab. His city was named Avith."
-      },
-      {
-        "n": 47,
-        "text": "When Hadad died, Samlah from Masrekah ruled in his place."
-      },
-      {
-        "n": 48,
-        "text": "When Samlah died, Shaul from Rehoboth on the river ruled in his place."
-      },
-      {
-        "n": 49,
-        "text": "When Shaul died, Baal-Hanan son of Achbor ruled in his place."
-      },
-      {
-        "n": 50,
-        "text": "When Baal-Hanan died, Hadad ruled in his place. His city was named Pai, and his wife's name was Mehetabel, daughter of Matred, daughter of Mezahab."
-      },
-      {
-        "n": 51,
-        "text": "After Hadad died, the chiefs of Edom were: Timna, Alvah, Jetheth,"
-      },
-      {
-        "n": 52,
-        "text": "Oholibamah, Elah, Pinon,"
-      },
-      {
-        "n": 53,
-        "text": "Kenaz, Teman, Mibzar,"
-      },
-      {
-        "n": 54,
-        "text": "Magdiel, and Iram. These were the chiefs of Edom."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-1/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter is a genealogical list; archaic constructions like 'begat' were modernized to 'was the father of,' and the archaic title 'duke' (Hebrew alluph, a tribal leader) was rendered 'chief.' Name spellings follow the more familiar forms used elsewhere in this project (e.g. 'Sidon' rather than 'Zidon') for consistency."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. Name spellings follow the KJV (e.g. Zidon, not Sidon). The KJV word duke is kept and explained.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-1/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "Adam, Sheth, Enosh," },
+      { "n": 2, "text": "Kenan, Mahalaleel, Jered," },
+      { "n": 3, "text": "Henoch, Methuselah, Lamech," },
+      { "n": 4, "text": "Noah, Shem, Ham, and Japheth." },
+      { "n": 5, "text": "The sons of Japheth: Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras." },
+      { "n": 6, "text": "And the sons of Gomer: Ashchenaz, and Riphath, and Togarmah." },
+      { "n": 7, "text": "And the sons of Javan: Elishah, and Tarshish, Kittim, and Dodanim." },
+      { "n": 8, "text": "The sons of Ham: Cush, and Mizraim, Put, and Canaan." },
+      { "n": 9, "text": "And the sons of Cush: Seba, and Havilah, and Sabta, and Raamah, and Sabtecha. And the sons of Raamah: Sheba, and Dedan." },
+      { "n": 10, "text": "And Cush begat (became the father of) Nimrod. He began to be mighty upon the earth." },
+      { "n": 11, "text": "And Mizraim begat (became the father of) Ludim, and Anamim, and Lehabim, and Naphtuhim," },
+      { "n": 12, "text": "And Pathrusim, and Casluhim, and Caphthorim. Of Casluhim came the Philistines." },
+      { "n": 13, "text": "And Canaan begat (became the father of) Zidon his firstborn, and Heth," },
+      { "n": 14, "text": "The Jebusite also, and the Amorite, and the Girgashite," },
+      { "n": 15, "text": "And the Hivite, and the Arkite, and the Sinite," },
+      { "n": 16, "text": "And the Arvadite, and the Zemarite, and the Hamathite." },
+      { "n": 17, "text": "The sons of Shem: Elam, and Asshur, and Arphaxad, and Lud, and Aram. And Uz, and Hul, and Gether, and Meshech." },
+      { "n": 18, "text": "And Arphaxad begat (became the father of) Shelah. And Shelah begat Eber." },
+      { "n": 19, "text": "And to Eber were born 2 sons. The name of the one was Peleg (division). For in his days the earth was divided. And his brother's name was Joktan." },
+      { "n": 20, "text": "And Joktan begat (became the father of) Almodad, and Sheleph, and Hazarmaveth, and Jerah," },
+      { "n": 21, "text": "Hadoram also, and Uzal, and Diklah," },
+      { "n": 22, "text": "And Ebal, and Abimael, and Sheba," },
+      { "n": 23, "text": "And Ophir, and Havilah, and Jobab. All these were the sons of Joktan." },
+      { "n": 24, "text": "Shem, Arphaxad, Shelah," },
+      { "n": 25, "text": "Eber, Peleg, Reu," },
+      { "n": 26, "text": "Serug, Nahor, Terah," },
+      { "n": 27, "text": "Abram. The same is Abraham." },
+      { "n": 28, "text": "The sons of Abraham: Isaac, and Ishmael." },
+      { "n": 29, "text": "These are their generations (family lines): The firstborn of Ishmael was Nebaioth. Then came Kedar, and Adbeel, and Mibsam," },
+      { "n": 30, "text": "Mishma, and Dumah, Massa, Hadad, and Tema," },
+      { "n": 31, "text": "Jetur, Naphish, and Kedemah. These are the sons of Ishmael." },
+      { "n": 32, "text": "Now these are the sons of Keturah, Abraham's concubine (second wife). She bare (gave birth to) Zimran, and Jokshan, and Medan. She bare Midian, and Ishbak, and Shuah. And the sons of Jokshan: Sheba, and Dedan." },
+      { "n": 33, "text": "And the sons of Midian: Ephah, and Epher, and Henoch, and Abida, and Eldaah. All these are the sons of Keturah." },
+      { "n": 34, "text": "And Abraham begat (became the father of) Isaac. The sons of Isaac: Esau and Israel." },
+      { "n": 35, "text": "The sons of Esau: Eliphaz, Reuel, and Jeush, and Jaalam, and Korah." },
+      { "n": 36, "text": "The sons of Eliphaz: Teman, and Omar, Zephi, and Gatam, Kenaz, and Timna, and Amalek." },
+      { "n": 37, "text": "The sons of Reuel: Nahath, Zerah, Shammah, and Mizzah." },
+      { "n": 38, "text": "And the sons of Seir: Lotan, and Shobal, and Zibeon, and Anah, and Dishon, and Ezer, and Dishan." },
+      { "n": 39, "text": "And the sons of Lotan: Hori, and Homam. And Timna was Lotan's sister." },
+      { "n": 40, "text": "The sons of Shobal: Alian, and Manahath, and Ebal, Shephi, and Onam. And the sons of Zibeon: Aiah, and Anah." },
+      { "n": 41, "text": "The sons of Anah: Dishon. And the sons of Dishon: Amram, and Eshban, and Ithran, and Cheran." },
+      { "n": 42, "text": "The sons of Ezer: Bilhan, and Zavan, and Jakan. The sons of Dishan: Uz, and Aran." },
+      { "n": 43, "text": "Now these are the kings that reigned in the land of Edom. They reigned before any king reigned over the children of Israel. Bela the son of Beor reigned. And the name of his city was Dinhabah." },
+      { "n": 44, "text": "When Bela was dead, Jobab reigned in his stead (place). He was the son of Zerah of Bozrah." },
+      { "n": 45, "text": "When Jobab was dead, Husham reigned in his stead (place). He was of the land of the Temanites." },
+      { "n": 46, "text": "And when Husham was dead, Hadad the son of Bedad reigned in his stead (place). Hadad smote (struck) Midian in the field of Moab. And the name of his city was Avith." },
+      { "n": 47, "text": "And when Hadad was dead, Samlah of Masrekah reigned in his stead (place)." },
+      { "n": 48, "text": "When Samlah was dead, Shaul of Rehoboth by the river reigned in his stead (place)." },
+      { "n": 49, "text": "And when Shaul was dead, Baalhanan the son of Achbor reigned in his stead (place)." },
+      { "n": 50, "text": "And when Baalhanan was dead, Hadad reigned in his stead (place). And the name of his city was Pai. And his wife's name was Mehetabel, the daughter of Matred. Matred was the daughter of Mezahab." },
+      { "n": 51, "text": "Hadad died also. And the dukes (chiefs) of Edom were: duke Timnah, duke Aliah, duke Jetheth," },
+      { "n": 52, "text": "Duke Aholibamah, duke Elah, duke Pinon," },
+      { "n": 53, "text": "Duke Kenaz, duke Teman, duke Mibzar," },
+      { "n": 54, "text": "Duke Magdiel, duke Iram. These are the dukes (chiefs) of Edom." }
+    ]
   },
   "2": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "These were the sons of Israel: Reuben, Simeon, Levi, Judah, Issachar, Zebulun,"
-      },
-      {
-        "n": 2,
-        "text": "Dan, Joseph, Benjamin, Naphtali, Gad, and Asher."
-      },
-      {
-        "n": 3,
-        "text": "The sons of Judah were: Er, Onan, and Shelah. These three were born to him by Bathshua, a Canaanite woman. Er, Judah's firstborn, was evil in the sight of the LORD, so the LORD put him to death."
-      },
-      {
-        "n": 4,
-        "text": "Tamar, Judah's daughter-in-law, bore him Perez and Zerah. Judah had five sons in all."
-      },
-      {
-        "n": 5,
-        "text": "The sons of Perez were: Hezron and Hamul."
-      },
-      {
-        "n": 6,
-        "text": "The sons of Zerah were: Zimri, Ethan, Heman, Calcol, and Darda — five in all."
-      },
-      {
-        "n": 7,
-        "text": "The son of Carmi was: Achar, who brought trouble on Israel by taking what was set apart for destruction."
-      },
-      {
-        "n": 8,
-        "text": "The son of Ethan was: Azariah."
-      },
-      {
-        "n": 9,
-        "text": "The sons born to Hezron were: Jerahmeel, Ram, and Caleb."
-      },
-      {
-        "n": 10,
-        "text": "Ram was the father of Amminadab, and Amminadab was the father of Nahshon, a leader of the people of Judah."
-      },
-      {
-        "n": 11,
-        "text": "Nahshon was the father of Salmon, and Salmon was the father of Boaz,"
-      },
-      {
-        "n": 12,
-        "text": "Boaz was the father of Obed, and Obed was the father of Jesse,"
-      },
-      {
-        "n": 13,
-        "text": "And Jesse was the father of his firstborn Eliab, Abinadab the second son, Shimea the third,"
-      },
-      {
-        "n": 14,
-        "text": "Nethanel the fourth, Raddai the fifth,"
-      },
-      {
-        "n": 15,
-        "text": "Ozem the sixth, and David the seventh."
-      },
-      {
-        "n": 16,
-        "text": "Their sisters were Zeruiah and Abigail. The sons of Zeruiah were three: Abishai, Joab, and Asahel."
-      },
-      {
-        "n": 17,
-        "text": "Abigail was the mother of Amasa, whose father was Jether the Ishmaelite."
-      },
-      {
-        "n": 18,
-        "text": "Caleb son of Hezron had children by his wife Azubah, and by Jerioth. Her sons were: Jesher, Shobab, and Ardon."
-      },
-      {
-        "n": 19,
-        "text": "When Azubah died, Caleb married Ephrath, who bore him Hur."
-      },
-      {
-        "n": 20,
-        "text": "Hur was the father of Uri, and Uri was the father of Bezalel."
-      },
-      {
-        "n": 21,
-        "text": "Later, Hezron slept with the daughter of Makir, the father of Gilead, whom he married when he was sixty years old. She bore him Segub."
-      },
-      {
-        "n": 22,
-        "text": "Segub was the father of Jair, who ruled twenty-three towns in the land of Gilead."
-      },
-      {
-        "n": 23,
-        "text": "But Geshur and Aram captured the towns of Jair, along with Kenath and its sixty surrounding villages. All these belonged to the descendants of Makir, the father of Gilead."
-      },
-      {
-        "n": 24,
-        "text": "After Hezron died in Caleb Ephrathah, Abijah, Hezron's wife, bore him Ashhur, the father of Tekoa."
-      },
-      {
-        "n": 25,
-        "text": "The sons of Jerahmeel, the firstborn of Hezron, were: Ram his firstborn, Bunah, Oren, Ozem, and Ahijah."
-      },
-      {
-        "n": 26,
-        "text": "Jerahmeel had another wife named Atarah, who was the mother of Onam."
-      },
-      {
-        "n": 27,
-        "text": "The sons of Ram, the firstborn of Jerahmeel, were: Maaz, Jamin, and Eker."
-      },
-      {
-        "n": 28,
-        "text": "The sons of Onam were: Shammai and Jada. The sons of Shammai were: Nadab and Abishur."
-      },
-      {
-        "n": 29,
-        "text": "Abishur's wife was named Abihail, and she bore him Ahban and Molid."
-      },
-      {
-        "n": 30,
-        "text": "The sons of Nadab were: Seled and Appaim. Seled died without children."
-      },
-      {
-        "n": 31,
-        "text": "The son of Appaim was: Ishi. The son of Ishi was: Sheshan. The child of Sheshan was: Ahlai."
-      },
-      {
-        "n": 32,
-        "text": "The sons of Jada, Shammai's brother, were: Jether and Jonathan. Jether died without children."
-      },
-      {
-        "n": 33,
-        "text": "The sons of Jonathan were: Peleth and Zaza. These were the descendants of Jerahmeel."
-      },
-      {
-        "n": 34,
-        "text": "Sheshan had no sons, only daughters. Sheshan had an Egyptian servant named Jarha."
-      },
-      {
-        "n": 35,
-        "text": "Sheshan gave his daughter in marriage to his servant Jarha, and she bore him Attai."
-      },
-      {
-        "n": 36,
-        "text": "Attai was the father of Nathan, and Nathan was the father of Zabad,"
-      },
-      {
-        "n": 37,
-        "text": "Zabad was the father of Ephlal, and Ephlal was the father of Obed,"
-      },
-      {
-        "n": 38,
-        "text": "Obed was the father of Jehu, and Jehu was the father of Azariah,"
-      },
-      {
-        "n": 39,
-        "text": "Azariah was the father of Helez, and Helez was the father of Eleasah,"
-      },
-      {
-        "n": 40,
-        "text": "Eleasah was the father of Sismai, and Sismai was the father of Shallum,"
-      },
-      {
-        "n": 41,
-        "text": "Shallum was the father of Jekamiah, and Jekamiah was the father of Elishama."
-      },
-      {
-        "n": 42,
-        "text": "The sons of Caleb, Jerahmeel's brother, were: Mesha his firstborn, who was the father of Ziph, and the descendants of Mareshah, the father of Hebron."
-      },
-      {
-        "n": 43,
-        "text": "The sons of Hebron were: Korah, Tappuah, Rekem, and Shema."
-      },
-      {
-        "n": 44,
-        "text": "Shema was the father of Raham, the father of Jorkoam. Rekem was the father of Shammai."
-      },
-      {
-        "n": 45,
-        "text": "The son of Shammai was Maon, and Maon was the father of Beth Zur."
-      },
-      {
-        "n": 46,
-        "text": "Ephah, Caleb's concubine, bore Haran, Moza, and Gazez. Haran was the father of Gazez."
-      },
-      {
-        "n": 47,
-        "text": "The sons of Jahdai were: Regem, Jotham, Geshan, Pelet, Ephah, and Shaaph."
-      },
-      {
-        "n": 48,
-        "text": "Maakah, Caleb's concubine, bore Sheber and Tirhanah."
-      },
-      {
-        "n": 49,
-        "text": "She also bore Shaaph, the father of Madmannah, and Sheva, the father of Makbenah and Gibea. Caleb's daughter was Aksah."
-      },
-      {
-        "n": 50,
-        "text": "These were the descendants of Caleb. The sons of Hur, the firstborn of Ephrathah, were: Shobal, the father of Kiriath Jearim,"
-      },
-      {
-        "n": 51,
-        "text": "Salma, the father of Bethlehem, and Hareph, the father of Beth Gader."
-      },
-      {
-        "n": 52,
-        "text": "Shobal, the father of Kiriath Jearim, had sons: Haroeh, and half of the clan of Manahath."
-      },
-      {
-        "n": 53,
-        "text": "The clans of Kiriath Jearim were: the Ithrites, the Puthites, the Shumathites, and the Mishraites. From them came the Zorathites and the Eshtaolites."
-      },
-      {
-        "n": 54,
-        "text": "The sons of Salma were: Bethlehem, the Netophathites, Atroth Beth Joab, half of the Manahathites, and the Zorites."
-      },
-      {
-        "n": 55,
-        "text": "And the clans of scribes who lived at Jabez were: the Tirathites, the Shimeathites, and the Sucathites. These were the Kenites who came from Hammath, the father of the house of Rekab."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-2/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter is a genealogical list tracing Judah's line to David; 'begat' modernized to 'was the father of' throughout."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. Name spellings follow the KJV.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-2/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "These are the sons of Israel: Reuben, Simeon, Levi, and Judah, Issachar, and Zebulun," },
+      { "n": 2, "text": "Dan, Joseph, and Benjamin, Naphtali, Gad, and Asher." },
+      { "n": 3, "text": "The sons of Judah: Er, and Onan, and Shelah. These 3 were born to him of the daughter of Shua the Canaanitess. And Er, the firstborn of Judah, was evil in the sight of the LORD. And the LORD slew (killed) him." },
+      { "n": 4, "text": "And Tamar his daughter in law bare (gave birth to) him Pharez and Zerah. All the sons of Judah were 5." },
+      { "n": 5, "text": "The sons of Pharez: Hezron, and Hamul." },
+      { "n": 6, "text": "And the sons of Zerah: Zimri, and Ethan, and Heman, and Calcol, and Dara. There were 5 of them in all." },
+      { "n": 7, "text": "And the sons of Carmi: Achar, the troubler of Israel. He transgressed (sinned) in the thing accursed (set apart for God to destroy)." },
+      { "n": 8, "text": "And the sons of Ethan: Azariah." },
+      { "n": 9, "text": "The sons also of Hezron, that were born to him: Jerahmeel, and Ram, and Chelubai." },
+      { "n": 10, "text": "And Ram begat (became the father of) Amminadab. And Amminadab begat Nahshon, prince (leader) of the children of Judah." },
+      { "n": 11, "text": "And Nahshon begat (became the father of) Salma. And Salma begat Boaz," },
+      { "n": 12, "text": "And Boaz begat (became the father of) Obed. And Obed begat Jesse," },
+      { "n": 13, "text": "And Jesse begat (became the father of) his firstborn Eliab, and Abinadab the second, and Shimma the third," },
+      { "n": 14, "text": "Nethaneel the fourth, Raddai the fifth," },
+      { "n": 15, "text": "Ozem the sixth, David the seventh." },
+      { "n": 16, "text": "Their sisters were Zeruiah, and Abigail. And the sons of Zeruiah: Abishai, and Joab, and Asahel, 3 sons." },
+      { "n": 17, "text": "And Abigail bare (gave birth to) Amasa. And the father of Amasa was Jether the Ishmeelite." },
+      { "n": 18, "text": "Caleb the son of Hezron begat (became the father of) children. They were of Azubah his wife, and of Jerioth. Her sons are these: Jesher, and Shobab, and Ardon." },
+      { "n": 19, "text": "And when Azubah was dead, Caleb took Ephrath to him. She bare (gave birth to) him Hur." },
+      { "n": 20, "text": "And Hur begat (became the father of) Uri. And Uri begat Bezaleel." },
+      { "n": 21, "text": "And afterward Hezron went in to the daughter of Machir the father of Gilead. He married her when he was threescore (60) years old. And she bare (gave birth to) him Segub." },
+      { "n": 22, "text": "And Segub begat (became the father of) Jair. Jair had 23 cities in the land of Gilead." },
+      { "n": 23, "text": "And he took Geshur, and Aram, with the towns of Jair, from them. He took Kenath, and its towns, even threescore (60) cities. All these belonged to the sons of Machir the father of Gilead." },
+      { "n": 24, "text": "And after Hezron was dead in Calebephratah, Abiah Hezron's wife bare (gave birth to) a son. She bare him Ashur the father of Tekoa." },
+      { "n": 25, "text": "And the sons of Jerahmeel the firstborn of Hezron were: Ram the firstborn, and Bunah, and Oren, and Ozem, and Ahijah." },
+      { "n": 26, "text": "Jerahmeel had also another wife, whose name was Atarah. She was the mother of Onam." },
+      { "n": 27, "text": "And the sons of Ram the firstborn of Jerahmeel were: Maaz, and Jamin, and Eker." },
+      { "n": 28, "text": "And the sons of Onam were: Shammai, and Jada. And the sons of Shammai: Nadab, and Abishur." },
+      { "n": 29, "text": "And the name of the wife of Abishur was Abihail. And she bare (gave birth to) him Ahban, and Molid." },
+      { "n": 30, "text": "And the sons of Nadab: Seled, and Appaim. But Seled died without children." },
+      { "n": 31, "text": "And the sons of Appaim: Ishi. And the sons of Ishi: Sheshan. And the children of Sheshan: Ahlai." },
+      { "n": 32, "text": "And the sons of Jada the brother of Shammai: Jether, and Jonathan. And Jether died without children." },
+      { "n": 33, "text": "And the sons of Jonathan: Peleth, and Zaza. These were the sons of Jerahmeel." },
+      { "n": 34, "text": "Now Sheshan had no sons, but daughters. And Sheshan had a servant, an Egyptian, whose name was Jarha." },
+      { "n": 35, "text": "And Sheshan gave his daughter to Jarha his servant to wife. And she bare (gave birth to) him Attai." },
+      { "n": 36, "text": "And Attai begat (became the father of) Nathan. And Nathan begat Zabad," },
+      { "n": 37, "text": "And Zabad begat (became the father of) Ephlal. And Ephlal begat Obed," },
+      { "n": 38, "text": "And Obed begat (became the father of) Jehu. And Jehu begat Azariah," },
+      { "n": 39, "text": "And Azariah begat (became the father of) Helez. And Helez begat Eleasah," },
+      { "n": 40, "text": "And Eleasah begat (became the father of) Sisamai. And Sisamai begat Shallum," },
+      { "n": 41, "text": "And Shallum begat (became the father of) Jekamiah. And Jekamiah begat Elishama." },
+      { "n": 42, "text": "Now the sons of Caleb the brother of Jerahmeel were: Mesha his firstborn, which was the father of Ziph. And there were the sons of Mareshah the father of Hebron." },
+      { "n": 43, "text": "And the sons of Hebron: Korah, and Tappuah, and Rekem, and Shema." },
+      { "n": 44, "text": "And Shema begat (became the father of) Raham, the father of Jorkoam. And Rekem begat Shammai." },
+      { "n": 45, "text": "And the son of Shammai was Maon. And Maon was the father of Bethzur." },
+      { "n": 46, "text": "And Ephah, Caleb's concubine (second wife), bare (gave birth to) Haran, and Moza, and Gazez. And Haran begat (became the father of) Gazez." },
+      { "n": 47, "text": "And the sons of Jahdai: Regem, and Jotham, and Geshan, and Pelet, and Ephah, and Shaaph." },
+      { "n": 48, "text": "Maachah, Caleb's concubine (second wife), bare (gave birth to) Sheber, and Tirhanah." },
+      { "n": 49, "text": "She bare also Shaaph the father of Madmannah, and Sheva the father of Machbenah. She bare the father of Gibea. And the daughter of Caleb was Achsah." },
+      { "n": 50, "text": "These were the sons of Caleb the son of Hur, the firstborn of Ephratah: Shobal the father of Kirjathjearim," },
+      { "n": 51, "text": "Salma the father of Bethlehem, Hareph the father of Bethgader." },
+      { "n": 52, "text": "And Shobal the father of Kirjathjearim had sons: Haroeh, and half of the Manahethites." },
+      { "n": 53, "text": "And the families of Kirjathjearim: the Ithrites, and the Puhites, and the Shumathites, and the Mishraites. Of them came the Zareathites, and the Eshtaulites." },
+      { "n": 54, "text": "The sons of Salma: Bethlehem, and the Netophathites, Ataroth, the house of Joab. And half of the Manahethites, the Zorites." },
+      { "n": 55, "text": "And the families of the scribes (writers) which dwelt (lived) at Jabez: the Tirathites, the Shimeathites, and Suchathites. These are the Kenites that came of Hemath. He was the father of the house of Rechab." }
+    ]
   },
   "3": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "These were the sons born to David in Hebron: the firstborn, Amnon, by Ahinoam of Jezreel; the second, Daniel, by Abigail of Carmel;"
-      },
-      {
-        "n": 2,
-        "text": "The third, Absalom, whose mother was Maakah, daughter of Talmai king of Geshur; the fourth, Adonijah, whose mother was Haggith;"
-      },
-      {
-        "n": 3,
-        "text": "The fifth, Shephatiah, whose mother was Abital; the sixth, Ithream, by his wife Eglah."
-      },
-      {
-        "n": 4,
-        "text": "These six were born to him in Hebron, where David ruled for seven years and six months. He ruled in Jerusalem for thirty-three years."
-      },
-      {
-        "n": 5,
-        "text": "These were the sons born to him in Jerusalem: Shammua, Shobab, Nathan, and Solomon — four of them by Bathsheba, daughter of Ammiel."
-      },
-      {
-        "n": 6,
-        "text": "There were also Ibhar, Elishama, Eliphelet,"
-      },
-      {
-        "n": 7,
-        "text": "Nogah, Nepheg, Japhia,"
-      },
-      {
-        "n": 8,
-        "text": "Elishama, Eliada, and Eliphelet — nine in all."
-      },
-      {
-        "n": 9,
-        "text": "These were all the sons of David, not counting the sons of his concubines, and their sister Tamar."
-      },
-      {
-        "n": 10,
-        "text": "Solomon's son was Rehoboam; his son was Abijah; his son was Asa; his son was Jehoshaphat;"
-      },
-      {
-        "n": 11,
-        "text": "His son was Joram; his son was Ahaziah; his son was Joash;"
-      },
-      {
-        "n": 12,
-        "text": "His son was Amaziah; his son was Azariah; his son was Jotham;"
-      },
-      {
-        "n": 13,
-        "text": "His son was Ahaz; his son was Hezekiah; his son was Manasseh;"
-      },
-      {
-        "n": 14,
-        "text": "His son was Amon; his son was Josiah."
-      },
-      {
-        "n": 15,
-        "text": "The sons of Josiah were: the firstborn Johanan, the second Jehoiakim, the third Zedekiah, and the fourth Shallum."
-      },
-      {
-        "n": 16,
-        "text": "The successors of Jehoiakim were: his son Jeconiah, and his son Zedekiah."
-      },
-      {
-        "n": 17,
-        "text": "The sons of Jeconiah, who was taken captive, were: Shealtiel,"
-      },
-      {
-        "n": 18,
-        "text": "Malkiram, Pedaiah, Shenazzar, Jekamiah, Hoshama, and Nedabiah."
-      },
-      {
-        "n": 19,
-        "text": "The sons of Pedaiah were: Zerubbabel and Shimei. The sons of Zerubbabel were: Meshullam and Hananiah, and their sister Shelomith."
-      },
-      {
-        "n": 20,
-        "text": "There were also Hashubah, Ohel, Berekiah, Hasadiah, and Jushab-Hesed — five in all."
-      },
-      {
-        "n": 21,
-        "text": "The sons of Hananiah were: Pelatiah and Jeshaiah. The descendants continued through Rephaiah, Arnan, Obadiah, and Shekaniah."
-      },
-      {
-        "n": 22,
-        "text": "The son of Shekaniah was: Shemaiah. The sons of Shemaiah were: Hattush, Igal, Bariah, Neariah, and Shaphat — six in all."
-      },
-      {
-        "n": 23,
-        "text": "The sons of Neariah were: Elioenai, Hezekiah, and Azrikam — three in all."
-      },
-      {
-        "n": 24,
-        "text": "The sons of Elioenai were: Hodaviah, Eliashib, Pelaiah, Akkub, Johanan, Delaiah, and Anani — seven in all."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-3/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter traces David's descendants and the line of the kings of Judah down through the Babylonian exile."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. Name spellings follow the KJV.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-3/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "Now these were the sons of David, which were born to him in Hebron: The firstborn was Amnon, of Ahinoam the Jezreelitess. The second was Daniel, of Abigail the Carmelitess." },
+      { "n": 2, "text": "The third was Absalom the son of Maachah. She was the daughter of Talmai king of Geshur. The fourth was Adonijah the son of Haggith." },
+      { "n": 3, "text": "The fifth was Shephatiah of Abital. The sixth was Ithream by Eglah his wife." },
+      { "n": 4, "text": "These 6 were born to him in Hebron. And there he reigned 7 years and 6 months. And in Jerusalem he reigned 33 years." },
+      { "n": 5, "text": "And these were born to him in Jerusalem: Shimea, and Shobab, and Nathan, and Solomon. These 4 were of Bathshua the daughter of Ammiel." },
+      { "n": 6, "text": "Ibhar also, and Elishama, and Eliphelet," },
+      { "n": 7, "text": "And Nogah, and Nepheg, and Japhia," },
+      { "n": 8, "text": "And Elishama, and Eliada, and Eliphelet. They were 9." },
+      { "n": 9, "text": "These were all the sons of David, beside the sons of the concubines (second wives). And Tamar was their sister." },
+      { "n": 10, "text": "And Solomon's son was Rehoboam, Abia his son, Asa his son, Jehoshaphat his son," },
+      { "n": 11, "text": "Joram his son, Ahaziah his son, Joash his son," },
+      { "n": 12, "text": "Amaziah his son, Azariah his son, Jotham his son," },
+      { "n": 13, "text": "Ahaz his son, Hezekiah his son, Manasseh his son," },
+      { "n": 14, "text": "Amon his son, Josiah his son." },
+      { "n": 15, "text": "And the sons of Josiah were: the firstborn Johanan, the second Jehoiakim, the third Zedekiah, the fourth Shallum." },
+      { "n": 16, "text": "And the sons of Jehoiakim: Jeconiah his son, Zedekiah his son." },
+      { "n": 17, "text": "And the sons of Jeconiah: Assir, Salathiel his son," },
+      { "n": 18, "text": "Malchiram also, and Pedaiah, and Shenazar, Jecamiah, Hoshama, and Nedabiah." },
+      { "n": 19, "text": "And the sons of Pedaiah were: Zerubbabel, and Shimei. And the sons of Zerubbabel: Meshullam, and Hananiah, and Shelomith their sister," },
+      { "n": 20, "text": "And Hashubah, and Ohel, and Berechiah, and Hasadiah, Jushabhesed. They were 5." },
+      { "n": 21, "text": "And the sons of Hananiah: Pelatiah, and Jesaiah. Then the sons of Rephaiah, the sons of Arnan. Then the sons of Obadiah, the sons of Shechaniah." },
+      { "n": 22, "text": "And the sons of Shechaniah: Shemaiah. And the sons of Shemaiah: Hattush, and Igeal, and Bariah, and Neariah, and Shaphat. They were 6." },
+      { "n": 23, "text": "And the sons of Neariah: Elioenai, and Hezekiah, and Azrikam. They were 3." },
+      { "n": 24, "text": "And the sons of Elioenai were: Hodaiah, and Eliashib, and Pelaiah, and Akkub. And Johanan, and Dalaiah, and Anani. They were 7." }
+    ]
   },
   "4": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "The sons of Judah were: Perez, Hezron, Carmi, Hur, and Shobal."
-      },
-      {
-        "n": 2,
-        "text": "Reaiah son of Shobal was the father of Jahath, and Jahath was the father of Ahumai and Lahad. These were the clans of the Zorathites."
-      },
-      {
-        "n": 3,
-        "text": "These were the sons of Etam: Jezreel, Ishma, and Idbash. Their sister was named Hazzelelponi."
-      },
-      {
-        "n": 4,
-        "text": "Penuel was the father of Gedor, and Ezer was the father of Hushah. These were the descendants of Hur, the firstborn of Ephrathah and father of Bethlehem."
-      },
-      {
-        "n": 5,
-        "text": "Ashhur, the father of Tekoa, had two wives, Helah and Naarah."
-      },
-      {
-        "n": 6,
-        "text": "Naarah bore him Ahuzzam, Hepher, Temeni, and Haahashtari. These were the sons of Naarah."
-      },
-      {
-        "n": 7,
-        "text": "The sons of Helah were: Zereth, Zohar, and Ethnan."
-      },
-      {
-        "n": 8,
-        "text": "Koz was the father of Anub and Zobebah, and of the clans of Aharhel son of Harum."
-      },
-      {
-        "n": 9,
-        "text": "Jabez was more honored than his brothers. His mother named him Jabez, saying, I bore him in pain."
-      },
-      {
-        "n": 10,
-        "text": "Jabez called out to the God of Israel: If only you would bless me and expand my territory! Let your hand be with me, and keep me from harm, so that I will be free from pain. And God granted his request."
-      },
-      {
-        "n": 11,
-        "text": "Kelub, the brother of Shuhah, was the father of Mehir, who was the father of Eshton."
-      },
-      {
-        "n": 12,
-        "text": "Eshton was the father of Beth-Rapha, Paseah, and Tehinnah, the father of Ir-Nahash. These were the men of Rekah."
-      },
-      {
-        "n": 13,
-        "text": "The sons of Kenaz were: Othniel and Seraiah. The son of Othniel was: Hathath."
-      },
-      {
-        "n": 14,
-        "text": "Meonothai was the father of Ophrah. Seraiah was the father of Joab, the father of Ge Harashim — so called because its people were craftsmen."
-      },
-      {
-        "n": 15,
-        "text": "The sons of Caleb son of Jephunneh were: Iru, Elah, and Naam. The son of Elah was: Kenaz."
-      },
-      {
-        "n": 16,
-        "text": "The sons of Jehallelel were: Ziph, Ziphah, Tiria, and Asarel."
-      },
-      {
-        "n": 17,
-        "text": "The sons of Ezrah were: Jether, Mered, Epher, and Jalon. One of Mered's wives gave birth to Miriam, Shammai, and Ishbah, the father of Eshtemoa."
-      },
-      {
-        "n": 18,
-        "text": "(His wife from Judah gave birth to Jered, the father of Gedor, Heber, the father of Soko, and Jekuthiel, the father of Zanoah.) These were the sons of Bithiah, daughter of Pharaoh, whom Mered had married."
-      },
-      {
-        "n": 19,
-        "text": "The sons of the wife of Hodiah, sister of Naham, were: the father of Keilah the Garmite, and Eshtemoa the Maakathite."
-      },
-      {
-        "n": 20,
-        "text": "The sons of Shimon were: Amnon, Rinnah, Ben-Hanan, and Tilon. The sons of Ishi were: Zoheth and Ben-Zoheth."
-      },
-      {
-        "n": 21,
-        "text": "The sons of Shelah son of Judah were: Er, the father of Lekah, Laadah, the father of Mareshah, and the clans of the linen workers at Beth Ashbea,"
-      },
-      {
-        "n": 22,
-        "text": "Jokim, the men of Kozeba, and Joash and Saraph, who ruled in Moab before returning to Bethlehem. (These records are old.)"
-      },
-      {
-        "n": 23,
-        "text": "These were the potters who lived in Netaim and Gederah. They lived there and worked for the king."
-      },
-      {
-        "n": 24,
-        "text": "The sons of Simeon were: Nemuel, Jamin, Jarib, Zerah, and Shaul."
-      },
-      {
-        "n": 25,
-        "text": "Shallum was Shaul's son, Mibsam was his son, and Mishma was his son."
-      },
-      {
-        "n": 26,
-        "text": "The descendants of Mishma were: his son Hammuel, his son Zaccur, and his son Shimei."
-      },
-      {
-        "n": 27,
-        "text": "Shimei had sixteen sons and six daughters, but his brothers did not have many children, so the whole clan did not grow as large as the people of Judah."
-      },
-      {
-        "n": 28,
-        "text": "They lived in Beersheba, Moladah, Hazar Shual,"
-      },
-      {
-        "n": 29,
-        "text": "Bilhah, Ezem, Tolad,"
-      },
-      {
-        "n": 30,
-        "text": "Bethuel, Hormah, Ziklag,"
-      },
-      {
-        "n": 31,
-        "text": "Beth Markaboth, Hazar Susim, Beth Biri, and Shaaraim. These were their towns until the time David became king."
-      },
-      {
-        "n": 32,
-        "text": "Their villages were: Etam, Ain, Rimmon, Token, and Ashan — five towns,"
-      },
-      {
-        "n": 33,
-        "text": "Along with all the villages around these towns, as far as Baalath. This was where they lived, and this was their family record."
-      },
-      {
-        "n": 34,
-        "text": "Meshobab, Jamlech, Joshah son of Amaziah,"
-      },
-      {
-        "n": 35,
-        "text": "Joel, Jehu son of Joshibiah, son of Seraiah, son of Asiel,"
-      },
-      {
-        "n": 36,
-        "text": "Elioenai, Jaakobah, Jeshohaiah, Asaiah, Adiel, Jesimiel, Benaiah,"
-      },
-      {
-        "n": 37,
-        "text": "And Ziza son of Shiphi, son of Allon, son of Jedaiah, son of Shimri, son of Shemaiah —"
-      },
-      {
-        "n": 38,
-        "text": "These men listed by name were leaders of their clans. Their families grew greatly in number."
-      },
-      {
-        "n": 39,
-        "text": "They went to the entrance of Gedor, to the east side of the valley, to look for pasture for their flocks."
-      },
-      {
-        "n": 40,
-        "text": "They found rich, good pasture, and the land was wide, quiet, and peaceful. The people who had lived there before were descendants of Ham."
-      },
-      {
-        "n": 41,
-        "text": "The men listed here, during the reign of King Hezekiah of Judah, came and destroyed the homes of those people, and the Meunites who were found there, wiping them out completely to this day. They settled in their place, because there was pasture there for their flocks."
-      },
-      {
-        "n": 42,
-        "text": "Some of the Simeonites, five hundred men, went to Mount Seir, led by Pelatiah, Neariah, Rephaiah, and Uzziel, the sons of Ishi."
-      },
-      {
-        "n": 43,
-        "text": "They destroyed the remaining Amalekites who had escaped, and they have lived there to this day."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-4/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter continues Judah's genealogy (including the well-known Prayer of Jabez, v9-10) and covers the genealogy of Simeon."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. V9-10 keeps the prayer of Jabez close to the KJV.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-4/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "The sons of Judah: Pharez, Hezron, and Carmi, and Hur, and Shobal." },
+      { "n": 2, "text": "And Reaiah the son of Shobal begat (became the father of) Jahath. And Jahath begat Ahumai, and Lahad. These are the families of the Zorathites." },
+      { "n": 3, "text": "And these were of the father of Etam: Jezreel, and Ishma, and Idbash. And the name of their sister was Hazelelponi." },
+      { "n": 4, "text": "And Penuel was the father of Gedor, and Ezer the father of Hushah. These are the sons of Hur, the firstborn of Ephratah. Hur was the father of Bethlehem." },
+      { "n": 5, "text": "And Ashur the father of Tekoa had 2 wives, Helah and Naarah." },
+      { "n": 6, "text": "And Naarah bare (gave birth to) him Ahuzam, and Hepher, and Temeni, and Haahashtari. These were the sons of Naarah." },
+      { "n": 7, "text": "And the sons of Helah were: Zereth, and Jezoar, and Ethnan." },
+      { "n": 8, "text": "And Coz begat (became the father of) Anub, and Zobebah. He begat the families of Aharhel the son of Harum." },
+      { "n": 9, "text": "And Jabez was more honourable than his brethren (brothers). And his mother called his name Jabez (sorrow). She said: Because I bare (gave birth to) him with sorrow." },
+      { "n": 10, "text": "And Jabez called on the God of Israel, saying: Oh that You would bless me indeed, and enlarge my coast (land)! Oh that Your hand might be with me! Oh that You would keep me from evil, that it may not grieve me! And God granted him that which he requested (asked)." },
+      { "n": 11, "text": "And Chelub the brother of Shuah begat (became the father of) Mehir. Mehir was the father of Eshton." },
+      { "n": 12, "text": "And Eshton begat (became the father of) Bethrapha, and Paseah, and Tehinnah the father of Irnahash. These are the men of Rechah." },
+      { "n": 13, "text": "And the sons of Kenaz: Othniel, and Seraiah. And the sons of Othniel: Hathath." },
+      { "n": 14, "text": "And Meonothai begat (became the father of) Ophrah. And Seraiah begat Joab, the father of the valley of Charashim (craftsmen). For they were craftsmen." },
+      { "n": 15, "text": "And the sons of Caleb the son of Jephunneh: Iru, Elah, and Naam. And the sons of Elah, even Kenaz." },
+      { "n": 16, "text": "And the sons of Jehaleleel: Ziph, and Ziphah, Tiria, and Asareel." },
+      { "n": 17, "text": "And the sons of Ezra were: Jether, and Mered, and Epher, and Jalon. And she bare (gave birth to) Miriam, and Shammai, and Ishbah the father of Eshtemoa." },
+      { "n": 18, "text": "And his wife Jehudijah bare (gave birth to) Jered the father of Gedor. She bare Heber the father of Socho, and Jekuthiel the father of Zanoah. And these are the sons of Bithiah the daughter of Pharaoh. Mered took her as wife." },
+      { "n": 19, "text": "And there were the sons of his wife Hodiah the sister of Naham. They were the father of Keilah the Garmite, and Eshtemoa the Maachathite." },
+      { "n": 20, "text": "And the sons of Shimon were: Amnon, and Rinnah, Benhanan, and Tilon. And the sons of Ishi were: Zoheth, and Benzoheth." },
+      { "n": 21, "text": "The sons of Shelah the son of Judah were: Er the father of Lecah, and Laadah the father of Mareshah. And there were the families of the house of those that wrought (made) fine linen. They were of the house of Ashbea," },
+      { "n": 22, "text": "And Jokim, and the men of Chozeba, and Joash, and Saraph. They had the dominion (rule) in Moab, and Jashubilehem. And these are ancient (very old) things." },
+      { "n": 23, "text": "These were the potters, and those that dwelt (lived) among plants and hedges. There they dwelt with the king for his work." },
+      { "n": 24, "text": "The sons of Simeon were: Nemuel, and Jamin, Jarib, Zerah, and Shaul," },
+      { "n": 25, "text": "Shallum his son, Mibsam his son, Mishma his son." },
+      { "n": 26, "text": "And the sons of Mishma: Hamuel his son, Zacchur his son, Shimei his son." },
+      { "n": 27, "text": "And Shimei had 16 sons and 6 daughters. But his brethren (brothers) had not many children. Neither did all their family multiply (grow), like the children of Judah." },
+      { "n": 28, "text": "And they dwelt (lived) at Beersheba, and Moladah, and Hazarshual," },
+      { "n": 29, "text": "And at Bilhah, and at Ezem, and at Tolad," },
+      { "n": 30, "text": "And at Bethuel, and at Hormah, and at Ziklag," },
+      { "n": 31, "text": "And at Bethmarcaboth, and Hazarsusim, and at Bethbirei, and at Shaaraim. These were their cities until the reign of David." },
+      { "n": 32, "text": "And their villages were: Etam, and Ain, Rimmon, and Tochen, and Ashan. They were 5 cities." },
+      { "n": 33, "text": "And they had all the villages round about the same cities, to Baal. These were their habitations (homes), and their genealogy (family record)." },
+      { "n": 34, "text": "And Meshobab, and Jamlech, and Joshah the son of Amaziah," },
+      { "n": 35, "text": "And Joel, and Jehu the son of Josibiah. Josibiah was the son of Seraiah, the son of Asiel," },
+      { "n": 36, "text": "And Elioenai, and Jaakobah, and Jeshohaiah, and Asaiah, and Adiel, and Jesimiel, and Benaiah," },
+      { "n": 37, "text": "And Ziza the son of Shiphi, the son of Allon, the son of Jedaiah. Jedaiah was the son of Shimri, the son of Shemaiah." },
+      { "n": 38, "text": "These mentioned by their names were princes (leaders) in their families. And the house of their fathers increased greatly." },
+      { "n": 39, "text": "They went to the entrance of Gedor, even to the valley's east side. They went to seek (look for) pasture for their flocks." },
+      { "n": 40, "text": "And they found fat (rich) pasture and good. And the land was wide, and quiet, and peaceable. For they of Ham had dwelt (lived) there of old." },
+      { "n": 41, "text": "And these written by name came in the days of Hezekiah king of Judah. They smote (struck) their tents, and the habitations (homes) that were found there. They destroyed them utterly (completely) to this day, and dwelt (lived) in their rooms (place). It was because there was pasture there for their flocks." },
+      { "n": 42, "text": "Some of them went to mount Seir. They were 500 men of the sons of Simeon. Their captains were Pelatiah, and Neariah, and Rephaiah, and Uzziel. They were the sons of Ishi." },
+      { "n": 43, "text": "And they smote (struck) the rest of the Amalekites that were escaped. And they dwelt (lived) there to this day." }
+    ]
   },
   "5": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "These were the sons of Reuben, the firstborn of Israel. (Reuben was the firstborn, but because he dishonored his father's bed, his birthright was given to the sons of Joseph son of Israel. Reuben's descendants are not listed as the firstborn in the family records."
-      },
-      {
-        "n": 2,
-        "text": "Judah became stronger than his brothers, and the ruler came from his line, but the birthright itself belonged to Joseph.)"
-      },
-      {
-        "n": 3,
-        "text": "So the sons of Reuben, the firstborn of Israel, were: Hanok, Pallu, Hezron, and Karmi."
-      },
-      {
-        "n": 4,
-        "text": "The descendants of Joel were: his son Shemaiah, his son Gog, his son Shimei,"
-      },
-      {
-        "n": 5,
-        "text": "His son Micah, his son Reaiah, his son Baal,"
-      },
-      {
-        "n": 6,
-        "text": "And his son Beerah, whom Tiglath-Pileser king of Assyria took into exile. Beerah was a leader of the Reubenites."
-      },
-      {
-        "n": 7,
-        "text": "His relatives, listed by clan according to their family records, were: Jeiel the chief, then Zechariah,"
-      },
-      {
-        "n": 8,
-        "text": "And Bela son of Azaz, son of Shema, son of Joel. They lived in Aroer, as far as Nebo and Baal Meon."
-      },
-      {
-        "n": 9,
-        "text": "To the east they settled all the way to the edge of the desert that stretches to the Euphrates River, because their livestock had grown very numerous in the land of Gilead."
-      },
-      {
-        "n": 10,
-        "text": "During the time of Saul, they fought against the Hagrites and defeated them. They settled in the Hagrites' tents throughout the eastern side of Gilead."
-      },
-      {
-        "n": 11,
-        "text": "The people of Gad lived next to them in the land of Bashan, as far as Salekah."
-      },
-      {
-        "n": 12,
-        "text": "Joel was the chief in Bashan, Shapham was next, then Janai, and Shaphat."
-      },
-      {
-        "n": 13,
-        "text": "Their relatives, listed by families, were: Michael, Meshullam, Sheba, Jorai, Jakan, Zia, and Eber — seven in all."
-      },
-      {
-        "n": 14,
-        "text": "These were the descendants of Abihail son of Huri, son of Jaroah, son of Gilead, son of Michael, son of Jeshishai, son of Jahdo, son of Buz."
-      },
-      {
-        "n": 15,
-        "text": "Ahi son of Abdiel, son of Guni, was the head of their family."
-      },
-      {
-        "n": 16,
-        "text": "They lived in Gilead, in Bashan and its villages, and throughout the pasturelands of Sharon as far as their borders reached."
-      },
-      {
-        "n": 17,
-        "text": "All these were listed in the family records during the reign of Jotham king of Judah and Jeroboam king of Israel."
-      },
-      {
-        "n": 18,
-        "text": "The men of Reuben, Gad, and half the tribe of Manasseh, who were brave warriors able to carry shield and sword, skilled with the bow, and trained for war, numbered forty-four thousand seven hundred sixty ready to go to battle."
-      },
-      {
-        "n": 19,
-        "text": "They fought against the Hagrites, Jetur, Naphish, and Nodab."
-      },
-      {
-        "n": 20,
-        "text": "They received help against them, and the Hagrites and all their allies were handed over to them, because they cried out to God during the battle. God answered their prayer, because they trusted in him."
-      },
-      {
-        "n": 21,
-        "text": "They captured the livestock of the Hagrites — fifty thousand camels, two hundred fifty thousand sheep, two thousand donkeys — and took a hundred thousand people captive."
-      },
-      {
-        "n": 22,
-        "text": "Many were killed, because the battle belonged to God. They settled in the land in place of the Hagrites until the exile."
-      },
-      {
-        "n": 23,
-        "text": "The people of the half-tribe of Manasseh lived in the land from Bashan to Baal Hermon, Senir, and Mount Hermon. They were very numerous."
-      },
-      {
-        "n": 24,
-        "text": "These were the heads of their families: Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, and Jahdiel — brave warriors, famous men, and heads of their families."
-      },
-      {
-        "n": 25,
-        "text": "But they were unfaithful to the God of their ancestors and worshiped the gods of the peoples God had destroyed before them."
-      },
-      {
-        "n": 26,
-        "text": "So the God of Israel stirred up King Pul of Assyria, that is, King Tiglath-Pileser of Assyria, and he took the Reubenites, the Gadites, and the half-tribe of Manasseh into exile. He brought them to Halah, Habor, Hara, and the river of Gozan, where they are to this day."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-5/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter covers the genealogy of the Transjordan tribes -- Reuben, Gad, and half the tribe of Manasseh -- and their eventual exile."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. V1-2 keeps why the birthright went to Joseph. V20 keeps because they put their trust in Him.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-5/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "Now the sons of Reuben the firstborn of Israel. For he was the firstborn. But he defiled (made unclean) his father's bed. So his birthright (firstborn's rights) was given to the sons of Joseph the son of Israel. And the genealogy (family record) is not to be reckoned (counted) after the birthright." },
+      { "n": 2, "text": "For Judah prevailed (became stronger) above his brethren (brothers). And of him came the chief ruler. But the birthright (firstborn's rights) was Joseph's." },
+      { "n": 3, "text": "The sons, I say, of Reuben the firstborn of Israel were: Hanoch, and Pallu, Hezron, and Carmi." },
+      { "n": 4, "text": "The sons of Joel: Shemaiah his son, Gog his son, Shimei his son," },
+      { "n": 5, "text": "Micah his son, Reaia his son, Baal his son," },
+      { "n": 6, "text": "Beerah his son. Tilgathpilneser king of Assyria carried him away captive. He was prince (leader) of the Reubenites." },
+      { "n": 7, "text": "And these were his brethren (relatives) by their families. This was when the genealogy (family record) of their generations was reckoned (counted). The chief were Jeiel, and Zechariah," },
+      { "n": 8, "text": "And Bela the son of Azaz, the son of Shema, the son of Joel. He dwelt (lived) in Aroer, even to Nebo and Baalmeon." },
+      { "n": 9, "text": "And eastward he inhabited (lived) to the entering in of the wilderness (desert). It reached from the river Euphrates. This was because their cattle were multiplied in the land of Gilead." },
+      { "n": 10, "text": "In the days of Saul they made war with the Hagarites. The Hagarites fell by their hand. And they dwelt (lived) in their tents throughout all the east land of Gilead." },
+      { "n": 11, "text": "And the children of Gad dwelt (lived) over against them (across from them). They lived in the land of Bashan to Salchah." },
+      { "n": 12, "text": "Joel the chief, and Shapham the next, and Jaanai, and Shaphat in Bashan." },
+      { "n": 13, "text": "And their brethren (relatives) of the house of their fathers were: Michael, and Meshullam, and Sheba, and Jorai. And Jachan, and Zia, and Heber. They were 7." },
+      { "n": 14, "text": "These are the children of Abihail the son of Huri, the son of Jaroah. Jaroah was the son of Gilead, the son of Michael. Michael was the son of Jeshishai, the son of Jahdo, the son of Buz." },
+      { "n": 15, "text": "Ahi was the son of Abdiel, the son of Guni. Ahi was chief of the house of their fathers." },
+      { "n": 16, "text": "And they dwelt (lived) in Gilead in Bashan, and in her towns. They dwelt in all the suburbs (pasture lands) of Sharon, upon their borders." },
+      { "n": 17, "text": "All these were reckoned (counted) by genealogies (family records) in the days of Jotham king of Judah. They were counted in the days of Jeroboam king of Israel." },
+      { "n": 18, "text": "Reuben's sons, the Gadites, and half the tribe of Manasseh had valiant (brave) men. They were men able to bear (carry) buckler (shield) and sword. They could shoot with bow, and were skilful in war. They were 44,760 that went out to the war." },
+      { "n": 19, "text": "And they made war with the Hagarites, with Jetur, and Nephish, and Nodab." },
+      { "n": 20, "text": "And they were helped against them. And the Hagarites were delivered (handed) into their hand, and all that were with them. For they cried to God in the battle. And He was intreated (moved by prayer) of them, because they put their trust in Him." },
+      { "n": 21, "text": "And they took away their cattle. They took 50,000 of their camels, and 250,000 sheep. They took 2,000 asses (donkeys), and of men 100,000." },
+      { "n": 22, "text": "For there fell down many slain (dead), because the war was of God. And they dwelt (lived) in their steads (places) until the captivity." },
+      { "n": 23, "text": "And the children of the half tribe of Manasseh dwelt (lived) in the land. They increased from Bashan to Baalhermon and Senir, and to mount Hermon." },
+      { "n": 24, "text": "And these were the heads of the house of their fathers: Epher, and Ishi, and Eliel, and Azriel. And Jeremiah, and Hodaviah, and Jahdiel. They were mighty men of valour (courage), famous men. They were heads of the house of their fathers." },
+      { "n": 25, "text": "And they transgressed (sinned) against the God of their fathers. They went a whoring (were unfaithful) after the gods of the people of the land. God destroyed that people before them." },
+      { "n": 26, "text": "And the God of Israel stirred up the spirit of Pul king of Assyria. He stirred up the spirit of Tilgathpilneser king of Assyria. And he carried them away, even the Reubenites, and the Gadites. He carried away the half tribe of Manasseh. He brought them to Halah, and Habor, and Hara, and to the river Gozan. They are there to this day." }
+    ]
   },
   "6": {
-    "verses": [
-      { "n": 1, "text": "Levi's sons were Gershom, Kohath, and Merari." },
-      { "n": 2, "text": "Kohath's sons were Amram, Izhar, Hebron, and Uzziel." },
-      { "n": 3, "text": "Amram's children were Aaron, Moses, and Miriam. Aaron's sons were Nadab, Abihu, Eleazar, and Ithamar." },
-      { "n": 4, "text": "Eleazar was the father of Phinehas, and Phinehas was the father of Abishua," },
-      { "n": 5, "text": "Abishua was the father of Bukki, and Bukki was the father of Uzzi," },
-      { "n": 6, "text": "Uzzi was the father of Zerahiah, and Zerahiah was the father of Meraioth," },
-      { "n": 7, "text": "Meraioth was the father of Amariah, and Amariah was the father of Ahitub," },
-      { "n": 8, "text": "Ahitub was the father of Zadok, and Zadok was the father of Ahimaaz," },
-      { "n": 9, "text": "Ahimaaz was the father of Azariah, and Azariah was the father of Johanan," },
-      { "n": 10, "text": "Johanan was the father of Azariah. This Azariah served as priest in the temple that Solomon built in Jerusalem." },
-      { "n": 11, "text": "Azariah was the father of Amariah, and Amariah was the father of Ahitub," },
-      { "n": 12, "text": "Ahitub was the father of Zadok, and Zadok was the father of Shallum," },
-      { "n": 13, "text": "Shallum was the father of Hilkiah, and Hilkiah was the father of Azariah," },
-      { "n": 14, "text": "Azariah was the father of Seraiah, and Seraiah was the father of Jehozadak," },
-      { "n": 15, "text": "Jehozadak went into captivity when the LORD sent Judah and Jerusalem into exile through Nebuchadnezzar." },
-      { "n": 16, "text": "Levi's sons were Gershom, Kohath, and Merari." },
-      { "n": 17, "text": "Gershom's sons were named Libni and Shimei." },
-      { "n": 18, "text": "Kohath's sons were Amram, Izhar, Hebron, and Uzziel." },
-      { "n": 19, "text": "Merari's sons were Mahli and Mushi. These were the Levite families, listed by their fathers." },
-      { "n": 20, "text": "Gershom's line: Gershom was the father of Libni. Libni was the father of Jahath. Jahath was the father of Zimmah." },
-      { "n": 21, "text": "Zimmah was the father of Joah. Joah was the father of Iddo. Iddo was the father of Zerah. Zerah was the father of Jeaterai." },
-      { "n": 22, "text": "Kohath's line: Kohath was the father of Amminadab. Amminadab was the father of Korah. Korah was the father of Assir." },
-      { "n": 23, "text": "Assir was the father of Elkanah. Elkanah was the father of Ebiasaph. Ebiasaph was the father of Assir." },
-      { "n": 24, "text": "That Assir was the father of Tahath. Tahath was the father of Uriel. Uriel was the father of Uzziah. Uzziah was the father of Shaul." },
-      { "n": 25, "text": "Elkanah's sons were Amasai and Ahimoth." },
-      { "n": 26, "text": "As for the family of Elkanah: Elkanah was the father of Zophai, and Zophai was the father of Nahath," },
-      { "n": 27, "text": "Nahath was the father of Eliab. Eliab was the father of Jeroham. Jeroham was the father of Elkanah." },
-      { "n": 28, "text": "Samuel's sons were Joel the firstborn and Abijah the second son." },
-      { "n": 29, "text": "Merari's line: Merari's son was Mahli. Mahli's son was Libni. Libni's son was Shimei. Shimei's son was Uzza." },
-      { "n": 30, "text": "Uzza's son was Shimea. Shimea's son was Haggiah. Haggiah's son was Asaiah." },
-      { "n": 31, "text": "These were the men David appointed to lead the music in the house of the LORD, after the ark of the covenant came to rest there." },
-      { "n": 32, "text": "They served with singing in front of the tabernacle, the tent of meeting, until Solomon built the house of the LORD in Jerusalem. Then they carried out their duties in the order assigned to them." },
-      { "n": 33, "text": "These were the men who served, along with their sons. From the family of Kohath: Heman the singer, son of Joel, son of Shemuel," },
-      { "n": 34, "text": "son of Elkanah, son of Jeroham, son of Eliel, son of Toah," },
-      { "n": 35, "text": "son of Zuph, son of Elkanah, son of Mahath, son of Amasai," },
-      { "n": 36, "text": "son of Elkanah, son of Joel, son of Azariah, son of Zephaniah," },
-      { "n": 37, "text": "son of Tahath, son of Assir, son of Ebiasaph, son of Korah," },
-      { "n": 38, "text": "son of Izhar, son of Kohath, son of Levi, son of Israel." },
-      { "n": 39, "text": "Heman's relative Asaph stood at Heman's right hand. Asaph was the son of Berachiah, son of Shimea," },
-      { "n": 40, "text": "son of Michael, son of Baaseiah, son of Malchiah," },
-      { "n": 41, "text": "son of Ethni, son of Zerah, son of Adaiah," },
-      { "n": 42, "text": "son of Ethan, son of Zimmah, son of Shimei," },
-      { "n": 43, "text": "son of Jahath, son of Gershom, son of Levi." },
-      { "n": 44, "text": "Their relatives of the family of Merari stood at the left hand: Ethan son of Kishi, son of Abdi, son of Malluch," },
-      { "n": 45, "text": "son of Hashabiah, son of Amaziah, son of Hilkiah," },
-      { "n": 46, "text": "son of Amzi, son of Bani, son of Shamer," },
-      { "n": 47, "text": "son of Mahli, son of Mushi, son of Merari, son of Levi." },
-      { "n": 48, "text": "The rest of their fellow Levites were appointed to all the other work of the tabernacle, the house of God." },
-      { "n": 49, "text": "But Aaron and Aaron's sons offered sacrifices on the altar of burnt offering and on the altar of incense. They were appointed to do all the work of the most holy place and to make atonement for Israel, exactly as Moses, the servant of God, had commanded." },
-      { "n": 50, "text": "Now here again is the line of Aaron: Aaron's son was Eleazar. Eleazar's son was Phinehas. Phinehas's son was Abishua." },
-      { "n": 51, "text": "Abishua's son was Bukki. Bukki's son was Uzzi. Uzzi's son was Zerahiah." },
-      { "n": 52, "text": "Zerahiah's son was Meraioth. Meraioth's son was Amariah. Amariah's son was Ahitub." },
-      { "n": 53, "text": "Ahitub's son was Zadok. Zadok's son was Ahimaaz." },
-      { "n": 54, "text": "Now these were the places where Aaron's descendants lived, within their territories and settlements — the Kohathite families, since the first lot fell to them." },
-      { "n": 55, "text": "The people of Israel gave them Hebron in the land of Judah, along with the pasturelands around it." },
-      { "n": 56, "text": "But the open fields and villages around the city were given to Caleb son of Jephunneh." },
-      { "n": 57, "text": "To the descendants of Aaron they gave these cities of Judah: Hebron, a city of refuge, and Libnah with its pasturelands, and Jattir and Eshtemoa with their pasturelands," },
-      { "n": 58, "text": "and Hilen with its pasturelands, and Debir with its pasturelands," },
-      { "n": 59, "text": "and Ashan with its pasturelands, and Bethshemesh with its pasturelands." },
-      { "n": 60, "text": "From the tribe of Benjamin they were given Geba with its pasturelands, Alemeth with its pasturelands, and Anathoth with its pasturelands. In all, the families of Aaron's descendants received thirteen cities." },
-      { "n": 61, "text": "The rest of Kohath's descendants, from the remaining Kohathite families, were given ten cities by lot from the half-tribe of Manasseh." },
-      { "n": 62, "text": "Gershom's descendants, by their families, received thirteen cities from the tribe of Issachar, the tribe of Asher, the tribe of Naphtali, and the tribe of Manasseh in Bashan." },
-      { "n": 63, "text": "Merari's descendants, by their families, were given twelve cities by lot from the tribe of Reuben, the tribe of Gad, and the tribe of Zebulun." },
-      { "n": 64, "text": "So the people of Israel gave the Levites these cities, along with their pasturelands." },
-      { "n": 65, "text": "They gave by lot, from the tribe of Judah, the tribe of Simeon, and the tribe of Benjamin, the cities already named above." },
-      { "n": 66, "text": "The rest of the Kohathite families received cities from the territory of the tribe of Ephraim." },
-      { "n": 67, "text": "They gave them Shechem in the hill country of Ephraim, a city of refuge, with its pasturelands, and also Gezer with its pasturelands," },
-      { "n": 68, "text": "and Jokmeam with its pasturelands, and Bethhoron with its pasturelands," },
-      { "n": 69, "text": "and Aijalon with its pasturelands, and Gathrimmon with its pasturelands." },
-      { "n": 70, "text": "From the half-tribe of Manasseh, the rest of the Kohathite family received Aner with its pasturelands and Bileam with its pasturelands." },
-      { "n": 71, "text": "Gershom's descendants were given, from the half-tribe of Manasseh, Golan in Bashan with its pasturelands, and Ashtaroth with its pasturelands." },
-      { "n": 72, "text": "From the tribe of Issachar they received Kedesh with its pasturelands, and Daberath with its pasturelands," },
-      { "n": 73, "text": "and Ramoth with its pasturelands, and Anem with its pasturelands." },
-      { "n": 74, "text": "From the tribe of Asher they received Mashal with its pasturelands, and Abdon with its pasturelands," },
-      { "n": 75, "text": "and Hukok with its pasturelands, and Rehob with its pasturelands." },
-      { "n": 76, "text": "From the tribe of Naphtali they received Kedesh in Galilee with its pasturelands, Hammon with its pasturelands, and Kirjathaim with its pasturelands." },
-      { "n": 77, "text": "The rest of Merari's descendants were given, from the tribe of Zebulun, Rimmon with its pasturelands and Tabor with its pasturelands." },
-      { "n": 78, "text": "On the other side of the Jordan from Jericho, on the east side of the Jordan, they were given, from the tribe of Reuben, Bezer in the wilderness with its pasturelands, and Jahzah with its pasturelands," },
-      { "n": 79, "text": "and Kedemoth with its pasturelands, and Mephaath with its pasturelands." },
-      { "n": 80, "text": "From the tribe of Gad they received Ramoth in Gilead with its pasturelands, and Mahanaim with its pasturelands," },
-      { "n": 81, "text": "and Heshbon with its pasturelands, and Jazer with its pasturelands." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-6/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter covers the Levite genealogy (the priestly line through Aaron, and the three Levite clans of Gershom, Kohath, and Merari), David's temple musicians, and the Levitical cities. V10 and v39 name referents that were bare pronouns in the KJV ('he'/'his brother'); v28 restores 'Joel' as Samuel's firstborn, following 1 Samuel 8:2 and the near-universal scholarly reading that KJV's 'Vashni' is a scribal corruption of the Hebrew for 'and the second' with the firstborn's actual name having dropped out; 'Gershon' (KJV's spelling in v1 only) was standardized to 'Gershom,' used elsewhere throughout this chapter and the rest of the book; and KJV's 'suburbs' (Hebrew migrash, open common land around a city) was rendered 'pasturelands' throughout, since 'suburbs' now means something quite different."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. Begat is kept and explained. Suburbs is explained as pasture lands.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-6/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "The sons of Levi: Gershon, Kohath, and Merari." },
+      { "n": 2, "text": "And the sons of Kohath: Amram, Izhar, and Hebron, and Uzziel." },
+      { "n": 3, "text": "And the children of Amram: Aaron, and Moses, and Miriam. The sons also of Aaron: Nadab, and Abihu, Eleazar, and Ithamar." },
+      { "n": 4, "text": "Eleazar begat (became the father of) Phinehas. Phinehas begat Abishua." },
+      { "n": 5, "text": "And Abishua begat (became the father of) Bukki. And Bukki begat Uzzi." },
+      { "n": 6, "text": "And Uzzi begat (became the father of) Zerahiah. And Zerahiah begat Meraioth." },
+      { "n": 7, "text": "Meraioth begat (became the father of) Amariah. And Amariah begat Ahitub." },
+      { "n": 8, "text": "And Ahitub begat (became the father of) Zadok. And Zadok begat Ahimaaz." },
+      { "n": 9, "text": "And Ahimaaz begat (became the father of) Azariah. And Azariah begat Johanan." },
+      { "n": 10, "text": "And Johanan begat (became the father of) Azariah. He is the one that executed (did) the priest's office (work) in the temple. That is the temple that Solomon built in Jerusalem." },
+      { "n": 11, "text": "And Azariah begat (became the father of) Amariah. And Amariah begat Ahitub." },
+      { "n": 12, "text": "And Ahitub begat (became the father of) Zadok. And Zadok begat Shallum." },
+      { "n": 13, "text": "And Shallum begat (became the father of) Hilkiah. And Hilkiah begat Azariah." },
+      { "n": 14, "text": "And Azariah begat (became the father of) Seraiah. And Seraiah begat Jehozadak." },
+      { "n": 15, "text": "And Jehozadak went into captivity (was taken away as a prisoner). That was when the LORD carried away Judah and Jerusalem. He did it by the hand of Nebuchadnezzar." },
+      { "n": 16, "text": "The sons of Levi: Gershom, Kohath, and Merari." },
+      { "n": 17, "text": "And these are the names of the sons of Gershom: Libni, and Shimei." },
+      { "n": 18, "text": "And the sons of Kohath were: Amram, and Izhar, and Hebron, and Uzziel." },
+      { "n": 19, "text": "The sons of Merari: Mahli, and Mushi. And these are the families of the Levites according to their fathers." },
+      { "n": 20, "text": "Of Gershom: Libni his son, Jahath his son, Zimmah his son," },
+      { "n": 21, "text": "Joah his son, Iddo his son, Zerah his son, Jeaterai his son." },
+      { "n": 22, "text": "The sons of Kohath: Amminadab his son, Korah his son, Assir his son," },
+      { "n": 23, "text": "Elkanah his son, and Ebiasaph his son, and Assir his son," },
+      { "n": 24, "text": "Tahath his son, Uriel his son, Uzziah his son, and Shaul his son." },
+      { "n": 25, "text": "And the sons of Elkanah: Amasai, and Ahimoth." },
+      { "n": 26, "text": "As for Elkanah: the sons of Elkanah were Zophai his son, and Nahath his son," },
+      { "n": 27, "text": "Eliab his son, Jeroham his son, Elkanah his son." },
+      { "n": 28, "text": "And the sons of Samuel: the firstborn Vashni, and Abiah." },
+      { "n": 29, "text": "The sons of Merari: Mahli, Libni his son, Shimei his son, Uzza his son," },
+      { "n": 30, "text": "Shimea his son, Haggiah his son, Asaiah his son." },
+      { "n": 31, "text": "And these are the men whom David set over the service of song. They sang in the house of the LORD. This was after the ark (holy box) had rest." },
+      { "n": 32, "text": "And they ministered (served) with singing. They sang before the dwelling place of the tabernacle (holy tent) of the congregation. They did this until Solomon had built the house of the LORD in Jerusalem. And then they waited on their office (duty) according to their order." },
+      { "n": 33, "text": "And these are the men that waited (served) with their children. Of the sons of the Kohathites: Heman a singer, the son of Joel, the son of Shemuel," },
+      { "n": 34, "text": "Shemuel was the son of Elkanah, the son of Jeroham. Jeroham was the son of Eliel, the son of Toah," },
+      { "n": 35, "text": "The son of Zuph. Zuph was the son of Elkanah, the son of Mahath, the son of Amasai," },
+      { "n": 36, "text": "The son of Elkanah. Elkanah was the son of Joel, the son of Azariah, the son of Zephaniah," },
+      { "n": 37, "text": "The son of Tahath. Tahath was the son of Assir, the son of Ebiasaph, the son of Korah," },
+      { "n": 38, "text": "The son of Izhar. Izhar was the son of Kohath, the son of Levi, the son of Israel." },
+      { "n": 39, "text": "And his brother Asaph stood on his right hand. Asaph was the son of Berachiah, the son of Shimea," },
+      { "n": 40, "text": "The son of Michael, the son of Baaseiah, the son of Malchiah," },
+      { "n": 41, "text": "The son of Ethni, the son of Zerah, the son of Adaiah," },
+      { "n": 42, "text": "The son of Ethan, the son of Zimmah, the son of Shimei," },
+      { "n": 43, "text": "The son of Jahath, the son of Gershom, the son of Levi." },
+      { "n": 44, "text": "And their brethren (relatives) the sons of Merari stood on the left hand. Ethan was the son of Kishi, the son of Abdi, the son of Malluch," },
+      { "n": 45, "text": "The son of Hashabiah, the son of Amaziah, the son of Hilkiah," },
+      { "n": 46, "text": "The son of Amzi, the son of Bani, the son of Shamer," },
+      { "n": 47, "text": "The son of Mahli. Mahli was the son of Mushi, the son of Merari, the son of Levi." },
+      { "n": 48, "text": "Their brethren (relatives) the Levites also were appointed (chosen) to all manner (kinds) of service. It was the service of the tabernacle (holy tent) of the house of God." },
+      { "n": 49, "text": "But Aaron and his sons offered upon the altar of the burnt offering. They offered on the altar of incense. They were appointed for all the work of the most holy place. They were to make an atonement (covering for sin) for Israel. This was according to all that Moses the servant of God had commanded." },
+      { "n": 50, "text": "And these are the sons of Aaron: Eleazar his son, Phinehas his son, Abishua his son," },
+      { "n": 51, "text": "Bukki his son, Uzzi his son, Zerahiah his son," },
+      { "n": 52, "text": "Meraioth his son, Amariah his son, Ahitub his son," },
+      { "n": 53, "text": "Zadok his son, Ahimaaz his son." },
+      { "n": 54, "text": "Now these are their dwelling places throughout their castles in their coasts (borders). They were for the sons of Aaron, of the families of the Kohathites. For theirs was the lot (the first lot)." },
+      { "n": 55, "text": "And they gave them Hebron in the land of Judah. They gave the suburbs (pasture lands) round about it." },
+      { "n": 56, "text": "But they gave the fields of the city to Caleb the son of Jephunneh. They gave him the villages of it too." },
+      { "n": 57, "text": "And to the sons of Aaron they gave the cities of Judah. They gave Hebron, the city of refuge (safety). They also gave Libnah with her suburbs (pasture lands). And they gave Jattir, and Eshtemoa, with their suburbs," },
+      { "n": 58, "text": "And Hilen with her suburbs (pasture lands), Debir with her suburbs," },
+      { "n": 59, "text": "And Ashan with her suburbs (pasture lands), and Bethshemesh with her suburbs." },
+      { "n": 60, "text": "And out of the tribe of Benjamin: Geba with her suburbs (pasture lands), and Alemeth with her suburbs, and Anathoth with her suburbs. All their cities throughout their families were 13 cities." },
+      { "n": 61, "text": "And to the sons of Kohath were cities given. They were the ones left of the family of that tribe. Cities were given out of the half tribe. They were given out of the half tribe of Manasseh, by lot, 10 cities." },
+      { "n": 62, "text": "And to the sons of Gershom throughout their families were given 13 cities. They came out of the tribe of Issachar. They came out of the tribe of Asher, and the tribe of Naphtali. And they came out of the tribe of Manasseh in Bashan." },
+      { "n": 63, "text": "To the sons of Merari were given by lot, throughout their families, 12 cities. They came out of the tribe of Reuben. They came out of the tribe of Gad, and the tribe of Zebulun." },
+      { "n": 64, "text": "And the children of Israel gave to the Levites these cities with their suburbs (pasture lands)." },
+      { "n": 65, "text": "And they gave by lot out of the tribe of the children of Judah. They gave out of the tribe of the children of Simeon. They gave out of the tribe of the children of Benjamin. They gave these cities, which are called by their names." },
+      { "n": 66, "text": "And the residue (rest) of the families of Kohath's sons had cities of their coasts (borders). They were out of the tribe of Ephraim." },
+      { "n": 67, "text": "And they gave to them, of the cities of refuge (safety), Shechem in mount Ephraim. They gave it with her suburbs (pasture lands). They gave also Gezer with her suburbs," },
+      { "n": 68, "text": "And Jokmeam with her suburbs (pasture lands), and Bethhoron with her suburbs," },
+      { "n": 69, "text": "And Aijalon with her suburbs (pasture lands), and Gathrimmon with her suburbs." },
+      { "n": 70, "text": "And out of the half tribe of Manasseh: Aner with her suburbs (pasture lands), and Bileam with her suburbs. These were for the family of the remnant (rest) of the sons of Kohath." },
+      { "n": 71, "text": "Some were given to the sons of Gershom. They were out of the family of the half tribe of Manasseh. They were Golan in Bashan with her suburbs (pasture lands), and Ashtaroth with her suburbs." },
+      { "n": 72, "text": "And out of the tribe of Issachar: Kedesh with her suburbs (pasture lands), Daberath with her suburbs," },
+      { "n": 73, "text": "And Ramoth with her suburbs (pasture lands), and Anem with her suburbs." },
+      { "n": 74, "text": "And out of the tribe of Asher: Mashal with her suburbs (pasture lands), and Abdon with her suburbs," },
+      { "n": 75, "text": "And Hukok with her suburbs (pasture lands), and Rehob with her suburbs." },
+      { "n": 76, "text": "And out of the tribe of Naphtali: Kedesh in Galilee with her suburbs (pasture lands). And Hammon with her suburbs, and Kirjathaim with her suburbs." },
+      { "n": 77, "text": "Some were given to the rest of the children of Merari. They were out of the tribe of Zebulun. They were Rimmon with her suburbs (pasture lands), Tabor with her suburbs." },
+      { "n": 78, "text": "And cities were given them on the other side of Jordan by Jericho. That is on the east side of Jordan. They were given out of the tribe of Reuben. They were Bezer in the wilderness (desert) with her suburbs (pasture lands), and Jahzah with her suburbs," },
+      { "n": 79, "text": "Kedemoth also with her suburbs (pasture lands), and Mephaath with her suburbs." },
+      { "n": 80, "text": "And out of the tribe of Gad: Ramoth in Gilead with her suburbs (pasture lands), and Mahanaim with her suburbs," },
+      { "n": 81, "text": "And Heshbon with her suburbs (pasture lands), and Jazer with her suburbs." }
+    ]
   },
   "7": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "The sons of Issachar were: Tola, Puah, Jashub, and Shimron — four in all."
-      },
-      {
-        "n": 2,
-        "text": "The sons of Tola were: Uzzi, Rephaiah, Jeriel, Jahmai, Jibsam, and Shemuel — heads of their families, descended from Tola. They were brave warriors, and in the time of David they numbered twenty-two thousand six hundred."
-      },
-      {
-        "n": 3,
-        "text": "The son of Uzzi was: Izrahiah. The sons of Izrahiah were: Michael, Obadiah, Joel, and Isshiah — five in all, all of them leaders."
-      },
-      {
-        "n": 4,
-        "text": "With them, listed by their families, were military units numbering thirty-six thousand men, because they had many wives and children."
-      },
-      {
-        "n": 5,
-        "text": "Their relatives throughout all the clans of Issachar were brave warriors; all of them listed in the family records numbered eighty-seven thousand."
-      },
-      {
-        "n": 6,
-        "text": "The sons of Benjamin were: Bela, Beker, and Jediael — three in all."
-      },
-      {
-        "n": 7,
-        "text": "The sons of Bela were: Ezbon, Uzzi, Uzziel, Jerimoth, and Iri — five in all, heads of their families, brave warriors, and listed in the family records as twenty-two thousand thirty-four."
-      },
-      {
-        "n": 8,
-        "text": "The sons of Beker were: Zemirah, Joash, Eliezer, Elioenai, Omri, Jeremoth, Abijah, Anathoth, and Alemeth. All these were the sons of Beker."
-      },
-      {
-        "n": 9,
-        "text": "Listed by their family records, the heads of their families and brave warriors numbered twenty thousand two hundred."
-      },
-      {
-        "n": 10,
-        "text": "The son of Jediael was: Bilhan. The sons of Bilhan were: Jeush, Benjamin, Ehud, Kenaanah, Zethan, Tarshish, and Ahishahar."
-      },
-      {
-        "n": 11,
-        "text": "All these sons of Jediael, heads of their families, were brave warriors, seventeen thousand two hundred ready to serve in battle."
-      },
-      {
-        "n": 12,
-        "text": "Shuppim and Huppim were sons of Ir. Hushim was the son of Aher."
-      },
-      {
-        "n": 13,
-        "text": "The sons of Naphtali were: Jahziel, Guni, Jezer, and Shallum — descendants of Bilhah."
-      },
-      {
-        "n": 14,
-        "text": "The son of Manasseh through his Aramean concubine was: Asriel. She also bore Makir, the father of Gilead."
-      },
-      {
-        "n": 15,
-        "text": "Makir found wives for Huppim and Shuppim. His sister's name was Maakah. The second son was named Zelophehad, and Zelophehad had only daughters."
-      },
-      {
-        "n": 16,
-        "text": "Maakah, the wife of Makir, gave birth to a son and named him Peresh. His brother was named Sheresh, and Sheresh's sons were Ulam and Rekem."
-      },
-      {
-        "n": 17,
-        "text": "The son of Ulam was: Bedan. These were the descendants of Gilead son of Makir, son of Manasseh."
-      },
-      {
-        "n": 18,
-        "text": "His sister Hammoleketh gave birth to Ishhod, Abiezer, and Mahlah."
-      },
-      {
-        "n": 19,
-        "text": "The sons of Shemida were: Ahian, Shechem, Likhi, and Aniam."
-      },
-      {
-        "n": 20,
-        "text": "The descendants of Ephraim were: Shuthelah, his son Bered, his son Tahath, his son Eleadah, his son Tahath,"
-      },
-      {
-        "n": 21,
-        "text": "His son Zabad, his son Shuthelah, and also Ezer and Elead, who were killed by the men of Gath, natives of that land, because they came down to steal their livestock."
-      },
-      {
-        "n": 22,
-        "text": "Their father Ephraim mourned for them many days, and his relatives came to comfort him."
-      },
-      {
-        "n": 23,
-        "text": "Then he slept with his wife, and she became pregnant and gave birth to a son. Ephraim named him Beriah, because tragedy had struck his family."
-      },
-      {
-        "n": 24,
-        "text": "(His daughter was Sheerah, who built Lower and Upper Beth Horon, and also Uzzen Sheerah.)"
-      },
-      {
-        "n": 25,
-        "text": "His son was Rephah, then Resheph, then Telah, then Tahan,"
-      },
-      {
-        "n": 26,
-        "text": "Then Ladan, then Ammihud, then Elishama,"
-      },
-      {
-        "n": 27,
-        "text": "Then Nun, then Joshua."
-      },
-      {
-        "n": 28,
-        "text": "Their lands and settlements included Bethel and its villages, Naaran to the east, Gezer and its villages to the west, and Shechem and its villages, as far as Ayyah and its villages."
-      },
-      {
-        "n": 29,
-        "text": "Along the borders of Manasseh were Beth Shean and its villages, Taanach and its villages, Megiddo and its villages, and Dor and its villages. The descendants of Joseph son of Israel lived in these places."
-      },
-      {
-        "n": 30,
-        "text": "The sons of Asher were: Imnah, Ishvah, Ishvi, and Beriah. Their sister was Serah."
-      },
-      {
-        "n": 31,
-        "text": "The sons of Beriah were: Heber and Malkiel, who was the father of Birzaith."
-      },
-      {
-        "n": 32,
-        "text": "Heber was the father of Japhlet, Shomer, and Hotham, and their sister Shua."
-      },
-      {
-        "n": 33,
-        "text": "The sons of Japhlet were: Pasak, Bimhal, and Ashvath. These were the sons of Japhlet."
-      },
-      {
-        "n": 34,
-        "text": "The sons of Shemer were: Ahi, Rohgah, Hubbah, and Aram."
-      },
-      {
-        "n": 35,
-        "text": "The sons of his brother Helem were: Zophah, Imna, Shelesh, and Amal."
-      },
-      {
-        "n": 36,
-        "text": "The sons of Zophah were: Suah, Harnepher, Shual, Beri, Imrah,"
-      },
-      {
-        "n": 37,
-        "text": "Bezer, Hod, Shamma, Shilshah, Ithran, and Beera."
-      },
-      {
-        "n": 38,
-        "text": "The sons of Jether were: Jephunneh, Pispah, and Ara."
-      },
-      {
-        "n": 39,
-        "text": "The sons of Ulla were: Arah, Hanniel, and Rizia."
-      },
-      {
-        "n": 40,
-        "text": "All these were descendants of Asher, heads of their families, chosen men, brave warriors, and leaders among the princes. Listed in the family records as fit for military service, they numbered twenty-six thousand."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-7/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter covers the genealogies of Issachar, Benjamin, Naphtali, Manasseh, Ephraim (including the deaths of Ezer and Elead in a cattle raid, v21-23), and Asher."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. Name spellings follow the KJV.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-7/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "Now the sons of Issachar were: Tola, and Puah, Jashub, and Shimron. They were 4." },
+      { "n": 2, "text": "And the sons of Tola were: Uzzi, and Rephaiah, and Jeriel, and Jahmai, and Jibsam, and Shemuel. They were heads of their father's house, that is, of Tola. They were valiant (brave) men of might in their generations. In the days of David their number was 22,600." },
+      { "n": 3, "text": "And the sons of Uzzi: Izrahiah. And the sons of Izrahiah: Michael, and Obadiah, and Joel, Ishiah. They were 5, all of them chief men." },
+      { "n": 4, "text": "And with them were bands of soldiers for war, by their generations. This was after the house of their fathers. They were 36,000 men. For they had many wives and sons." },
+      { "n": 5, "text": "And their brethren (relatives) among all the families of Issachar were valiant (brave) men of might. They were reckoned (counted) in all by their genealogies (family records) 87,000." },
+      { "n": 6, "text": "The sons of Benjamin: Bela, and Becher, and Jediael. They were 3." },
+      { "n": 7, "text": "And the sons of Bela: Ezbon, and Uzzi, and Uzziel, and Jerimoth, and Iri. They were 5. They were heads of the house of their fathers, mighty men of valour (courage). And they were reckoned (counted) by their genealogies (family records) 22,034." },
+      { "n": 8, "text": "And the sons of Becher: Zemira, and Joash, and Eliezer, and Elioenai, and Omri. And Jerimoth, and Abiah, and Anathoth, and Alameth. All these are the sons of Becher." },
+      { "n": 9, "text": "And the number of them, after their genealogy (family record) by their generations, was 20,200. They were heads of the house of their fathers, mighty men of valour (courage)." },
+      { "n": 10, "text": "The sons also of Jediael: Bilhan. And the sons of Bilhan: Jeush, and Benjamin, and Ehud, and Chenaanah. And Zethan, and Tharshish, and Ahishahar." },
+      { "n": 11, "text": "All these were the sons of Jediael, by the heads of their fathers. They were mighty men of valour (courage). They were 17,200 soldiers, fit to go out for war and battle." },
+      { "n": 12, "text": "Shuppim also, and Huppim, the children of Ir, and Hushim, the sons of Aher." },
+      { "n": 13, "text": "The sons of Naphtali: Jahziel, and Guni, and Jezer, and Shallum, the sons of Bilhah." },
+      { "n": 14, "text": "The sons of Manasseh: Ashriel, whom she bare (gave birth to). But his concubine (second wife) the Aramitess bare Machir the father of Gilead." },
+      { "n": 15, "text": "And Machir took to wife the sister of Huppim and Shuppim. Their sister's name was Maachah. And the name of the second was Zelophehad. And Zelophehad had daughters." },
+      { "n": 16, "text": "And Maachah the wife of Machir bare (gave birth to) a son. She called his name Peresh. And the name of his brother was Sheresh. And his sons were Ulam and Rakem." },
+      { "n": 17, "text": "And the sons of Ulam: Bedan. These were the sons of Gilead, the son of Machir, the son of Manasseh." },
+      { "n": 18, "text": "And his sister Hammoleketh bare (gave birth to) Ishod, and Abiezer, and Mahalah." },
+      { "n": 19, "text": "And the sons of Shemida were: Ahian, and Shechem, and Likhi, and Aniam." },
+      { "n": 20, "text": "And the sons of Ephraim: Shuthelah, and Bered his son, and Tahath his son. And Eladah his son, and Tahath his son," },
+      { "n": 21, "text": "And Zabad his son, and Shuthelah his son, and Ezer, and Elead. The men of Gath that were born in that land slew (killed) them. That was because they came down to take away their cattle." },
+      { "n": 22, "text": "And Ephraim their father mourned many days. And his brethren (relatives) came to comfort him." },
+      { "n": 23, "text": "And when Ephraim went in to his wife, she conceived (became pregnant). She bare (gave birth to) a son. And Ephraim called his name Beriah, because it went evil with his house." },
+      { "n": 24, "text": "And his daughter was Sherah. She built Bethhoron the nether (lower), and the upper, and Uzzensherah." },
+      { "n": 25, "text": "And Rephah was his son, also Resheph. And Telah was his son, and Tahan his son," },
+      { "n": 26, "text": "Laadan his son, Ammihud his son, Elishama his son," },
+      { "n": 27, "text": "Non his son, Jehoshua his son." },
+      { "n": 28, "text": "And their possessions and habitations (homes) were Bethel and the towns of it. Eastward was Naaran, and westward Gezer, with the towns of it. Shechem also and the towns of it, to Gaza and the towns of it." },
+      { "n": 29, "text": "And by the borders of the children of Manasseh were Bethshean and her towns. And Taanach and her towns, Megiddo and her towns, Dor and her towns. In these dwelt (lived) the children of Joseph the son of Israel." },
+      { "n": 30, "text": "The sons of Asher: Imnah, and Isuah, and Ishuai, and Beriah, and Serah their sister." },
+      { "n": 31, "text": "And the sons of Beriah: Heber, and Malchiel, who is the father of Birzavith." },
+      { "n": 32, "text": "And Heber begat (became the father of) Japhlet, and Shomer, and Hotham, and Shua their sister." },
+      { "n": 33, "text": "And the sons of Japhlet: Pasach, and Bimhal, and Ashvath. These are the children of Japhlet." },
+      { "n": 34, "text": "And the sons of Shamer: Ahi, and Rohgah, Jehubbah, and Aram." },
+      { "n": 35, "text": "And the sons of his brother Helem: Zophah, and Imna, and Shelesh, and Amal." },
+      { "n": 36, "text": "The sons of Zophah: Suah, and Harnepher, and Shual, and Beri, and Imrah," },
+      { "n": 37, "text": "Bezer, and Hod, and Shamma, and Shilshah, and Ithran, and Beera." },
+      { "n": 38, "text": "And the sons of Jether: Jephunneh, and Pispah, and Ara." },
+      { "n": 39, "text": "And the sons of Ulla: Arah, and Haniel, and Rezia." },
+      { "n": 40, "text": "All these were the children of Asher, heads of their father's house. They were choice and mighty men of valour (courage), chief of the princes. Those that were apt (ready) to the war and to battle were counted. Their number throughout the genealogy (family record) was 26,000 men." }
+    ]
   },
   "8": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "Benjamin was the father of Bela his firstborn, Ashbel the second son, Aharah the third,"
-      },
-      {
-        "n": 2,
-        "text": "Nohah the fourth, and Rapha the fifth."
-      },
-      {
-        "n": 3,
-        "text": "The sons of Bela were: Addar, Gera, Abihud,"
-      },
-      {
-        "n": 4,
-        "text": "Abishua, Naaman, Ahoah,"
-      },
-      {
-        "n": 5,
-        "text": "Gera, Shephuphan, and Huram."
-      },
-      {
-        "n": 6,
-        "text": "These were the descendants of Ehud, heads of families living in Geba, who were exiled to Manahath:"
-      },
-      {
-        "n": 7,
-        "text": "Naaman, Ahijah, and Gera — Gera exiled them and was the father of Uzza and Ahihud."
-      },
-      {
-        "n": 8,
-        "text": "Shaharaim had children in the land of Moab, after he had divorced his wives Hushim and Baara."
-      },
-      {
-        "n": 9,
-        "text": "By his wife Hodesh he had Jobab, Zibia, Mesha, Malkam,"
-      },
-      {
-        "n": 10,
-        "text": "Jeuz, Sakia, and Mirmah. These were his sons, heads of families."
-      },
-      {
-        "n": 11,
-        "text": "By Hushim he had Abitub and Elpaal."
-      },
-      {
-        "n": 12,
-        "text": "The sons of Elpaal were: Eber, Misham, and Shemed, who built Ono and Lod with their surrounding villages,"
-      },
-      {
-        "n": 13,
-        "text": "And Beriah and Shema, who were heads of families living in Aijalon and who drove out the inhabitants of Gath."
-      },
-      {
-        "n": 14,
-        "text": "There were also Ahio, Shashak, Jeremoth,"
-      },
-      {
-        "n": 15,
-        "text": "Zebadiah, Arad, Eder,"
-      },
-      {
-        "n": 16,
-        "text": "Michael, Ishpah, and Joha, sons of Beriah,"
-      },
-      {
-        "n": 17,
-        "text": "And Zebadiah, Meshullam, Hizki, Heber,"
-      },
-      {
-        "n": 18,
-        "text": "Ishmerai, Izliah, and Jobab, sons of Elpaal."
-      },
-      {
-        "n": 19,
-        "text": "There were Jakim, Zikri, Zabdi,"
-      },
-      {
-        "n": 20,
-        "text": "Elienai, Zillethai, Eliel,"
-      },
-      {
-        "n": 21,
-        "text": "Adaiah, Beraiah, and Shimrath, sons of Shimei."
-      },
-      {
-        "n": 22,
-        "text": "There were Ishpan, Eber, Eliel,"
-      },
-      {
-        "n": 23,
-        "text": "Abdon, Zikri, Hanan,"
-      },
-      {
-        "n": 24,
-        "text": "Hananiah, Elam, Antothijah,"
-      },
-      {
-        "n": 25,
-        "text": "Iphdeiah, and Penuel, sons of Shashak."
-      },
-      {
-        "n": 26,
-        "text": "There were Shamsherai, Shehariah, Athaliah,"
-      },
-      {
-        "n": 27,
-        "text": "Jaareshiah, Elijah, and Zikri, sons of Jeroham."
-      },
-      {
-        "n": 28,
-        "text": "These were heads of families, listed by their generations, chief leaders. They lived in Jerusalem."
-      },
-      {
-        "n": 29,
-        "text": "The father of Gibeon lived in Gibeon; his wife's name was Maakah."
-      },
-      {
-        "n": 30,
-        "text": "His firstborn son was Abdon, then Zur, Kish, Baal, Nadab,"
-      },
-      {
-        "n": 31,
-        "text": "Gedor, Ahio, and Zeker."
-      },
-      {
-        "n": 32,
-        "text": "Mikloth was the father of Shimeah. They also lived near their relatives in Jerusalem."
-      },
-      {
-        "n": 33,
-        "text": "Ner was the father of Kish, Kish was the father of Saul, and Saul was the father of Jonathan, Malki-Shua, Abinadab, and Esh-Baal."
-      },
-      {
-        "n": 34,
-        "text": "The son of Jonathan was Merib-Baal, and Merib-Baal was the father of Micah."
-      },
-      {
-        "n": 35,
-        "text": "The sons of Micah were: Pithon, Melek, Tarea, and Ahaz."
-      },
-      {
-        "n": 36,
-        "text": "Ahaz was the father of Jehoaddah, and Jehoaddah was the father of Alemeth, Azmaveth, and Zimri. Zimri was the father of Moza,"
-      },
-      {
-        "n": 37,
-        "text": "And Moza was the father of Binea. His son was Rapha, his son was Eleasah, and his son was Azel."
-      },
-      {
-        "n": 38,
-        "text": "Azel had six sons, whose names were: Azrikam, Bokeru, Ishmael, Sheariah, Obadiah, and Hanan. All these were the sons of Azel."
-      },
-      {
-        "n": 39,
-        "text": "The sons of his brother Eshek were: Ulam his firstborn, Jeush the second son, and Eliphelet the third."
-      },
-      {
-        "n": 40,
-        "text": "The sons of Ulam were brave warriors, skilled with the bow. They had many sons and grandsons — one hundred fifty in all. All these were descendants of Benjamin."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-8/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter continues Benjamin's genealogy and connects it to Saul's family line (v33-40), setting up the narrative that begins in the next chapter."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. Name spellings follow the KJV.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-8/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "Now Benjamin begat (became the father of) Bela his firstborn, Ashbel the second, and Aharah the third," },
+      { "n": 2, "text": "Nohah the fourth, and Rapha the fifth." },
+      { "n": 3, "text": "And the sons of Bela were: Addar, and Gera, and Abihud," },
+      { "n": 4, "text": "And Abishua, and Naaman, and Ahoah," },
+      { "n": 5, "text": "And Gera, and Shephuphan, and Huram." },
+      { "n": 6, "text": "And these are the sons of Ehud. These are the heads of the fathers of the inhabitants (people) of Geba. And they removed (moved) them to Manahath." },
+      { "n": 7, "text": "And Naaman, and Ahiah, and Gera, he removed (moved) them. And he begat (became the father of) Uzza, and Ahihud." },
+      { "n": 8, "text": "And Shaharaim begat (became the father of) children in the country of Moab. This was after he had sent them away. Hushim and Baara were his wives." },
+      { "n": 9, "text": "And he begat (became the father of) of Hodesh his wife: Jobab, and Zibia, and Mesha, and Malcham," },
+      { "n": 10, "text": "And Jeuz, and Shachia, and Mirma. These were his sons, heads of the fathers." },
+      { "n": 11, "text": "And of Hushim he begat (became the father of) Abitub, and Elpaal." },
+      { "n": 12, "text": "The sons of Elpaal: Eber, and Misham, and Shamed. Shamed built Ono, and Lod, with the towns of it." },
+      { "n": 13, "text": "Beriah also, and Shema. They were heads of the fathers of the inhabitants (people) of Aijalon. They drove away the inhabitants of Gath." },
+      { "n": 14, "text": "And Ahio, Shashak, and Jeremoth," },
+      { "n": 15, "text": "And Zebadiah, and Arad, and Ader," },
+      { "n": 16, "text": "And Michael, and Ispah, and Joha, the sons of Beriah." },
+      { "n": 17, "text": "And Zebadiah, and Meshullam, and Hezeki, and Heber," },
+      { "n": 18, "text": "Ishmerai also, and Jezliah, and Jobab, the sons of Elpaal." },
+      { "n": 19, "text": "And Jakim, and Zichri, and Zabdi," },
+      { "n": 20, "text": "And Elienai, and Zilthai, and Eliel," },
+      { "n": 21, "text": "And Adaiah, and Beraiah, and Shimrath, the sons of Shimhi." },
+      { "n": 22, "text": "And Ishpan, and Heber, and Eliel," },
+      { "n": 23, "text": "And Abdon, and Zichri, and Hanan," },
+      { "n": 24, "text": "And Hananiah, and Elam, and Antothijah," },
+      { "n": 25, "text": "And Iphedeiah, and Penuel, the sons of Shashak." },
+      { "n": 26, "text": "And Shamsherai, and Shehariah, and Athaliah," },
+      { "n": 27, "text": "And Jaresiah, and Eliah, and Zichri, the sons of Jeroham." },
+      { "n": 28, "text": "These were heads of the fathers, by their generations, chief men. These dwelt (lived) in Jerusalem." },
+      { "n": 29, "text": "And at Gibeon dwelt (lived) the father of Gibeon. His wife's name was Maachah." },
+      { "n": 30, "text": "And his firstborn son Abdon, and Zur, and Kish, and Baal, and Nadab," },
+      { "n": 31, "text": "And Gedor, and Ahio, and Zacher." },
+      { "n": 32, "text": "And Mikloth begat (became the father of) Shimeah. And these also dwelt (lived) with their brethren (relatives) in Jerusalem, over against them (near them)." },
+      { "n": 33, "text": "And Ner begat (became the father of) Kish. And Kish begat Saul. And Saul begat Jonathan, and Malchishua, and Abinadab, and Eshbaal." },
+      { "n": 34, "text": "And the son of Jonathan was Meribbaal. And Meribbaal begat (became the father of) Micah." },
+      { "n": 35, "text": "And the sons of Micah were: Pithon, and Melech, and Tarea, and Ahaz." },
+      { "n": 36, "text": "And Ahaz begat (became the father of) Jehoadah. And Jehoadah begat Alemeth, and Azmaveth, and Zimri. And Zimri begat Moza," },
+      { "n": 37, "text": "And Moza begat (became the father of) Binea. Rapha was his son, Eleasah his son, Azel his son." },
+      { "n": 38, "text": "And Azel had 6 sons, whose names are these: Azrikam, Bocheru, and Ishmael, and Sheariah. And Obadiah, and Hanan. All these were the sons of Azel." },
+      { "n": 39, "text": "And the sons of Eshek his brother were: Ulam his firstborn, Jehush the second, and Eliphelet the third." },
+      { "n": 40, "text": "And the sons of Ulam were mighty men of valour (courage), archers. They had many sons, and sons' sons, 150. All these are of the sons of Benjamin." }
+    ]
   },
   "9": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "So all Israel was listed in the family records, written in the Book of the Kings of Israel. The people of Judah were taken into exile in Babylon because of their unfaithfulness."
-      },
-      {
-        "n": 2,
-        "text": "The first people to return and live again in their own towns were priests, Levites, and temple servants."
-      },
-      {
-        "n": 3,
-        "text": "Some of the people of Judah, Benjamin, Ephraim, and Manasseh lived in Jerusalem:"
-      },
-      {
-        "n": 4,
-        "text": "Uthai son of Ammihud, son of Omri, son of Imri, son of Bani, a descendant of Perez son of Judah."
-      },
-      {
-        "n": 5,
-        "text": "Of the Shilonites there were: Asaiah the firstborn, and his sons."
-      },
-      {
-        "n": 6,
-        "text": "Of the descendants of Zerah there was: Jeuel. Their relatives numbered six hundred ninety."
-      },
-      {
-        "n": 7,
-        "text": "Of the people of Benjamin there were: Sallu son of Meshullam, son of Hodaviah, son of Hassenuah,"
-      },
-      {
-        "n": 8,
-        "text": "Ibneiah son of Jeroham, Elah son of Uzzi, son of Micri, and Meshullam son of Shephatiah, son of Reuel, son of Ibnijah."
-      },
-      {
-        "n": 9,
-        "text": "Their relatives, listed by their family records, numbered nine hundred fifty-six. All these men were heads of their families."
-      },
-      {
-        "n": 10,
-        "text": "Of the priests there were: Jedaiah, Jehoiarib, Jakin,"
-      },
-      {
-        "n": 11,
-        "text": "Azariah son of Hilkiah, son of Meshullam, son of Zadok, son of Meraioth, son of Ahitub, the official in charge of God's house;"
-      },
-      {
-        "n": 12,
-        "text": "Adaiah son of Jeroham, son of Pashhur, son of Malkijah; and Maasai son of Adiel, son of Jahzerah, son of Meshullam, son of Meshillemith, son of Immer."
-      },
-      {
-        "n": 13,
-        "text": "Their relatives, heads of their families, numbered one thousand seven hundred sixty — capable men for the work of serving in the house of God."
-      },
-      {
-        "n": 14,
-        "text": "Of the Levites there were: Shemaiah son of Hasshub, son of Azrikam, son of Hashabiah, a descendant of Merari;"
-      },
-      {
-        "n": 15,
-        "text": "Bakbakkar, Heresh, Galal, and Mattaniah son of Mika, son of Zikri, son of Asaph;"
-      },
-      {
-        "n": 16,
-        "text": "Obadiah son of Shemaiah, son of Galal, son of Jeduthun, and Berekiah son of Asa, son of Elkanah, who lived in the villages of the Netophathites."
-      },
-      {
-        "n": 17,
-        "text": "The gatekeepers were: Shallum, Akkub, Talmon, Ahiman, and their relatives. Shallum was their leader."
-      },
-      {
-        "n": 18,
-        "text": "Up to that time they had guarded the King's Gate on the east side. They were gatekeepers among the divisions of the Levites."
-      },
-      {
-        "n": 19,
-        "text": "Shallum son of Kore, son of Ebiasaph, son of Korah, and his relatives from his own family, the Korahites, were in charge of guarding the entrances to the tabernacle, just as their ancestors had guarded the entrance to the camp of the LORD."
-      },
-      {
-        "n": 20,
-        "text": "Phinehas son of Eleazar had been their leader in the past, and the LORD was with him."
-      },
-      {
-        "n": 21,
-        "text": "Zechariah son of Meshelemiah was the gatekeeper at the entrance to the tent of meeting."
-      },
-      {
-        "n": 22,
-        "text": "Altogether there were two hundred twelve men chosen as gatekeepers. They were listed by their family records in their villages. David and Samuel the seer had appointed them to their positions of trust."
-      },
-      {
-        "n": 23,
-        "text": "They and their descendants were responsible for guarding the gates of the house of the LORD, the tent, in shifts."
-      },
-      {
-        "n": 24,
-        "text": "The gatekeepers were stationed on all four sides — east, west, north, and south."
-      },
-      {
-        "n": 25,
-        "text": "Their relatives in their villages had to come and serve with them for seven-day periods, taking turns."
-      },
-      {
-        "n": 26,
-        "text": "But the four main gatekeepers, who were Levites, held a position of trust. They were also in charge of the rooms and treasuries of the house of God."
-      },
-      {
-        "n": 27,
-        "text": "They spent the night stationed around the house of God, because they were responsible for guarding it, and it was their duty to open it every morning."
-      },
-      {
-        "n": 28,
-        "text": "Some of them were in charge of the articles used in worship; they counted them when they were brought in and when they were taken out."
-      },
-      {
-        "n": 29,
-        "text": "Others were assigned to take care of the furnishings and all the articles of the sanctuary, along with the fine flour, the wine, the oil, the incense, and the spices."
-      },
-      {
-        "n": 30,
-        "text": "Some of the priests mixed the spices."
-      },
-      {
-        "n": 31,
-        "text": "Mattithiah, one of the Levites, the firstborn son of Shallum the Korahite, was entrusted with baking the bread for the offerings."
-      },
-      {
-        "n": 32,
-        "text": "Some of their relatives from the Kohathites were responsible for preparing the bread of the presence for every Sabbath."
-      },
-      {
-        "n": 33,
-        "text": "The singers, heads of the Levite families, stayed in the temple rooms and were excused from other duties, because they were busy with their work day and night."
-      },
-      {
-        "n": 34,
-        "text": "These were heads of Levite families, chief men listed in the family records, and they lived in Jerusalem."
-      },
-      {
-        "n": 35,
-        "text": "The father of Gibeon, Jeiel, lived in Gibeon. His wife's name was Maakah."
-      },
-      {
-        "n": 36,
-        "text": "His firstborn son was Abdon, then Zur, Kish, Baal, Ner, Nadab,"
-      },
-      {
-        "n": 37,
-        "text": "Gedor, Ahio, Zechariah, and Mikloth."
-      },
-      {
-        "n": 38,
-        "text": "Mikloth was the father of Shimeam. They also lived near their relatives in Jerusalem, alongside them."
-      },
-      {
-        "n": 39,
-        "text": "Ner was the father of Kish, Kish was the father of Saul, and Saul was the father of Jonathan, Malki-Shua, Abinadab, and Esh-Baal."
-      },
-      {
-        "n": 40,
-        "text": "The son of Jonathan was Merib-Baal, and Merib-Baal was the father of Micah."
-      },
-      {
-        "n": 41,
-        "text": "The sons of Micah were: Pithon, Melek, Tahrea, and Ahaz."
-      },
-      {
-        "n": 42,
-        "text": "Ahaz was the father of Jadah, and Jadah was the father of Alemeth, Azmaveth, and Zimri. Zimri was the father of Moza,"
-      },
-      {
-        "n": 43,
-        "text": "And Moza was the father of Binea. His son was Rephaiah, his son was Eleasah, and his son was Azel."
-      },
-      {
-        "n": 44,
-        "text": "Azel had six sons, whose names were: Azrikam, Bokeru, Ishmael, Sheariah, Obadiah, and Hanan. These were the sons of Azel."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-9/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter lists those who resettled Jerusalem after the Babylonian exile, describes the duties of the temple gatekeepers and servants, and repeats Saul's genealogy (already given in chapter 8) as a bridge into the narrative of Saul's death, which begins in chapter 10."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. Porters is explained as gatekeepers.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-9/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "So all Israel were reckoned (counted) by genealogies (family records). And, look, they were written in the book of the kings. It was the book of the kings of Israel and Judah. They were carried away to Babylon for their transgression (sin)." },
+      { "n": 2, "text": "Now the first inhabitants (people) that dwelt (lived) in their possessions in their cities were these. They were the Israelites, the priests, Levites, and the Nethinims (temple helpers)." },
+      { "n": 3, "text": "And in Jerusalem dwelt (lived) some of the children of Judah. Some of the children of Benjamin dwelt there. And some of the children of Ephraim, and Manasseh dwelt there." },
+      { "n": 4, "text": "Uthai was the son of Ammihud, the son of Omri. Omri was the son of Imri, the son of Bani. He was of the children of Pharez the son of Judah." },
+      { "n": 5, "text": "And of the Shilonites: Asaiah the firstborn, and his sons." },
+      { "n": 6, "text": "And of the sons of Zerah: Jeuel, and their brethren (relatives), 690." },
+      { "n": 7, "text": "And of the sons of Benjamin: Sallu the son of Meshullam. Meshullam was the son of Hodaviah, the son of Hasenuah," },
+      { "n": 8, "text": "And Ibneiah the son of Jeroham. And Elah the son of Uzzi, the son of Michri. And Meshullam the son of Shephathiah. Shephathiah was the son of Reuel, the son of Ibnijah." },
+      { "n": 9, "text": "And their brethren (relatives), according to their generations, were 956. All these men were chief of the fathers in the house of their fathers." },
+      { "n": 10, "text": "And of the priests: Jedaiah, and Jehoiarib, and Jachin," },
+      { "n": 11, "text": "And Azariah the son of Hilkiah, the son of Meshullam. Meshullam was the son of Zadok, the son of Meraioth. Meraioth was the son of Ahitub, the ruler of the house of God." },
+      { "n": 12, "text": "And Adaiah the son of Jeroham, the son of Pashur, the son of Malchijah. And Maasiai the son of Adiel, the son of Jahzerah. Jahzerah was the son of Meshullam, the son of Meshillemith, the son of Immer." },
+      { "n": 13, "text": "And their brethren (relatives), heads of the house of their fathers, were 1,760. They were very able men for the work of the service. It was the service of the house of God." },
+      { "n": 14, "text": "And of the Levites: Shemaiah the son of Hasshub, the son of Azrikam. Azrikam was the son of Hashabiah, of the sons of Merari." },
+      { "n": 15, "text": "And Bakbakkar, Heresh, and Galal. And Mattaniah the son of Micah, the son of Zichri, the son of Asaph." },
+      { "n": 16, "text": "And Obadiah the son of Shemaiah, the son of Galal, the son of Jeduthun. And Berechiah the son of Asa, the son of Elkanah. He dwelt (lived) in the villages of the Netophathites." },
+      { "n": 17, "text": "And the porters (gatekeepers) were: Shallum, and Akkub, and Talmon, and Ahiman, and their brethren (relatives). Shallum was the chief." },
+      { "n": 18, "text": "Until now they waited in the king's gate eastward. They were porters (gatekeepers) in the companies of the children of Levi." },
+      { "n": 19, "text": "And Shallum was the son of Kore. Kore was the son of Ebiasaph, the son of Korah. Shallum and his brethren (relatives), of the house of his father, were the Korahites. They were over the work of the service. They were keepers of the gates of the tabernacle (holy tent). And their fathers were over the host (camp) of the LORD. They were keepers of the entry." },
+      { "n": 20, "text": "And Phinehas the son of Eleazar was the ruler over them in time past. And the LORD was with him." },
+      { "n": 21, "text": "And Zechariah the son of Meshelemiah was porter (gatekeeper) of the door. It was the door of the tabernacle (holy tent) of the congregation." },
+      { "n": 22, "text": "All these which were chosen to be porters (gatekeepers) in the gates were 212. These were reckoned (counted) by their genealogy (family record) in their villages. David and Samuel the seer (prophet) did ordain (appoint) them in their set office (duty)." },
+      { "n": 23, "text": "So they and their children had the oversight of the gates. They were the gates of the house of the LORD. That is, the house of the tabernacle (holy tent), by wards (watches)." },
+      { "n": 24, "text": "The porters (gatekeepers) were in 4 quarters (sides), toward the east, west, north, and south." },
+      { "n": 25, "text": "And their brethren (relatives) were in their villages. They were to come after 7 days from time to time with them." },
+      { "n": 26, "text": "For these Levites, the 4 chief porters (gatekeepers), were in their set office (duty). And they were over the chambers (rooms) and treasuries of the house of God." },
+      { "n": 27, "text": "And they lodged (stayed) round about the house of God. That was because the charge (duty) was upon them. And the opening of it every morning pertained (belonged) to them." },
+      { "n": 28, "text": "And certain of them had the charge (care) of the ministering vessels (serving dishes). They were to bring them in and out by tale (count)." },
+      { "n": 29, "text": "Some of them also were appointed to oversee the vessels (dishes). They oversaw all the instruments of the sanctuary (holy place). They oversaw the fine flour, and the wine, and the oil. And they oversaw the frankincense, and the spices." },
+      { "n": 30, "text": "And some of the sons of the priests made the ointment (perfumed oil) of the spices." },
+      { "n": 31, "text": "And Mattithiah was one of the Levites. He was the firstborn of Shallum the Korahite. He had the set office (duty) over the things that were made in the pans." },
+      { "n": 32, "text": "And others of their brethren (relatives) were of the sons of the Kohathites. They were over the shewbread (holy bread). They prepared it every sabbath." },
+      { "n": 33, "text": "And these are the singers, chief of the fathers of the Levites. They remained in the chambers (rooms) and were free from other work. For they were employed in that work day and night." },
+      { "n": 34, "text": "These chief fathers of the Levites were chief throughout their generations. These dwelt (lived) at Jerusalem." },
+      { "n": 35, "text": "And in Gibeon dwelt (lived) the father of Gibeon, Jehiel. His wife's name was Maachah." },
+      { "n": 36, "text": "And his firstborn son Abdon, then Zur, and Kish. And Baal, and Ner, and Nadab," },
+      { "n": 37, "text": "And Gedor, and Ahio, and Zechariah, and Mikloth." },
+      { "n": 38, "text": "And Mikloth begat (became the father of) Shimeam. And they also dwelt (lived) with their brethren (relatives) at Jerusalem, over against their brethren (near them)." },
+      { "n": 39, "text": "And Ner begat (became the father of) Kish. And Kish begat Saul. And Saul begat Jonathan, and Malchishua, and Abinadab, and Eshbaal." },
+      { "n": 40, "text": "And the son of Jonathan was Meribbaal. And Meribbaal begat (became the father of) Micah." },
+      { "n": 41, "text": "And the sons of Micah were: Pithon, and Melech, and Tahrea, and Ahaz." },
+      { "n": 42, "text": "And Ahaz begat (became the father of) Jarah. And Jarah begat Alemeth, and Azmaveth, and Zimri. And Zimri begat Moza." },
+      { "n": 43, "text": "And Moza begat (became the father of) Binea. And Rephaiah was his son, Eleasah his son, Azel his son." },
+      { "n": 44, "text": "And Azel had 6 sons, whose names are these: Azrikam, Bocheru, and Ishmael, and Sheariah. And Obadiah, and Hanan. These were the sons of Azel." }
+    ]
   },
   "10": {
     "status": "published",
@@ -1475,816 +506,252 @@
       { "n": 10, "text": "And they put his armour in the house of their gods. And they fastened his head in the temple of Dagon." },
       { "n": 11, "text": "And when all Jabeshgilead heard all that the Philistines had done to Saul," },
       { "n": 12, "text": "Then they arose (got up), all the valiant (brave) men. They took away the bodies of Saul and his sons. They brought them to Jabesh. They buried their bones under the oak in Jabesh, and fasted (did not eat) 7 days." },
-      { "n": 13, "text": "So Saul died for his transgression (sin) which he committed against the LORD. It was even against the word of the LORD, which he kept not. He also died for asking counsel (advice) of one that had a familiar spirit (a spirit used to call up the dead). He went to enquire (ask) of it," },
+      { "n": 13, "text": "So Saul died for his transgression (sin) which he committed against the LORD. It was even against the word of the LORD, which he kept not. He also died for asking counsel (advice) of one that had a familiar spirit (a spirit that talks to the dead). He went to enquire (ask) of it," },
       { "n": 14, "text": "And enquired (asked) not of the LORD. Therefore the LORD slew (killed) him. And He turned the kingdom to David the son of Jesse." }
     ]
   },
   "11": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "All Israel gathered together to David at Hebron and said: Look, we are your own flesh and blood."
-      },
-      {
-        "n": 2,
-        "text": "In the past, even while Saul was king, you were the one who led Israel out to battle and brought them back. The LORD your God said to you: You will shepherd my people Israel, and you will become their ruler."
-      },
-      {
-        "n": 3,
-        "text": "So all the elders of Israel came to the king at Hebron, and David made a covenant with them there before the LORD. They anointed David king over Israel, just as the LORD had promised through Samuel."
-      },
-      {
-        "n": 4,
-        "text": "David and all Israel marched to Jerusalem, that is, Jebus, where the Jebusites, the people living in that land, still remained."
-      },
-      {
-        "n": 5,
-        "text": "The people of Jebus said to David: You will not get in here. But David captured the fortress of Zion, which is the City of David."
-      },
-      {
-        "n": 6,
-        "text": "David said: Whoever attacks the Jebusites first will become commander-in-chief. Joab son of Zeruiah went up first, and so he became the commander."
-      },
-      {
-        "n": 7,
-        "text": "David then took up residence in the fortress, and that is why it was called the City of David."
-      },
-      {
-        "n": 8,
-        "text": "He built up the city all around, from the terraces to the surrounding wall, and Joab restored the rest of the city."
-      },
-      {
-        "n": 9,
-        "text": "David grew more and more powerful, because the LORD of Heaven's Armies was with him."
-      },
-      {
-        "n": 10,
-        "text": "These were the chiefs of David's mighty warriors, who gave David strong support in his kingdom, together with all Israel, to make him king, just as the LORD had promised concerning Israel."
-      },
-      {
-        "n": 11,
-        "text": "This is the list of David's mighty warriors: Jashobeam, a Hakmonite, was chief of the officers. He raised his spear against three hundred men and killed them in a single battle."
-      },
-      {
-        "n": 12,
-        "text": "Next was Eleazar son of Dodai the Ahohite, one of the three mightiest warriors."
-      },
-      {
-        "n": 13,
-        "text": "He was with David at Pas Dammim when the Philistines gathered there for battle. There was a field full of barley, and the army fled from the Philistines."
-      },
-      {
-        "n": 14,
-        "text": "But Eleazar and David stood their ground in the middle of the field, defended it, and struck down the Philistines. The LORD gave them a great victory."
-      },
-      {
-        "n": 15,
-        "text": "Three of the thirty chief warriors went down to the rock, to David, at the cave of Adullam, while the Philistine army was camped in the Valley of Rephaim."
-      },
-      {
-        "n": 16,
-        "text": "At that time David was in the stronghold, and a Philistine garrison was in Bethlehem."
-      },
-      {
-        "n": 17,
-        "text": "David longed for water and said: Oh, that someone would bring me water to drink from the well near the gate of Bethlehem!"
-      },
-      {
-        "n": 18,
-        "text": "So the three warriors broke through the Philistine camp, drew water from the well near the gate of Bethlehem, and carried it back to David. But David refused to drink it. Instead, he poured it out to the LORD"
-      },
-      {
-        "n": 19,
-        "text": "And said: God forbid that I should do this! Should I drink the blood of these men who risked their lives? They risked their lives to bring it. So David would not drink it. These were the deeds of the three mightiest warriors."
-      },
-      {
-        "n": 20,
-        "text": "Abishai, the brother of Joab, was the chief of another group of three. He raised his spear against three hundred men and killed them, and he became as famous as the first three."
-      },
-      {
-        "n": 21,
-        "text": "He was more honored than the other two in his group of three and became their commander, but he was not included among the first three."
-      },
-      {
-        "n": 22,
-        "text": "Benaiah son of Jehoiada was a brave warrior from Kabzeel, and he did many great deeds. He struck down two champions of Moab. He also went down into a pit on a snowy day and killed a lion."
-      },
-      {
-        "n": 23,
-        "text": "He also killed an Egyptian who was about seven and a half feet tall. The Egyptian had a spear like a weaver's beam in his hand, but Benaiah went to him with only a club, snatched the spear out of the Egyptian's hand, and killed him with his own spear."
-      },
-      {
-        "n": 24,
-        "text": "These were the deeds of Benaiah son of Jehoiada. He became as famous as the three mightiest warriors."
-      },
-      {
-        "n": 25,
-        "text": "He was more honored than the thirty warriors, but he was not included among the first three. David put him in charge of his bodyguard."
-      },
-      {
-        "n": 26,
-        "text": "The brave warriors also included: Asahel the brother of Joab, Elhanan son of Dodo from Bethlehem,"
-      },
-      {
-        "n": 27,
-        "text": "Shammoth the Harorite, Helez the Pelonite,"
-      },
-      {
-        "n": 28,
-        "text": "Ira son of Ikkesh the Tekoite, Abiezer the Anathothite,"
-      },
-      {
-        "n": 29,
-        "text": "Sibbekai the Hushathite, Ilai the Ahohite,"
-      },
-      {
-        "n": 30,
-        "text": "Maharai the Netophathite, Heled son of Baanah the Netophathite,"
-      },
-      {
-        "n": 31,
-        "text": "Ithai son of Ribai from Gibeah of the Benjaminites, Benaiah the Pirathonite,"
-      },
-      {
-        "n": 32,
-        "text": "Hurai from the ravines of Gaash, Abiel the Arbathite,"
-      },
-      {
-        "n": 33,
-        "text": "Azmaveth the Baharumite, Eliahba the Shaalbonite,"
-      },
-      {
-        "n": 34,
-        "text": "The sons of Hashem the Gizonite, Jonathan son of Shageh the Hararite,"
-      },
-      {
-        "n": 35,
-        "text": "Ahiam son of Sakar the Hararite, Eliphal son of Ur,"
-      },
-      {
-        "n": 36,
-        "text": "Hepher the Mekerathite, Ahijah the Pelonite,"
-      },
-      {
-        "n": 37,
-        "text": "Hezro the Carmelite, Naarai son of Ezbai,"
-      },
-      {
-        "n": 38,
-        "text": "Joel the brother of Nathan, Mibhar son of Hagri,"
-      },
-      {
-        "n": 39,
-        "text": "Zelek the Ammonite, Naharai the Berothite, armor-bearer of Joab son of Zeruiah,"
-      },
-      {
-        "n": 40,
-        "text": "Ira the Ithrite, Gareb the Ithrite,"
-      },
-      {
-        "n": 41,
-        "text": "Uriah the Hittite, Zabad son of Ahlai,"
-      },
-      {
-        "n": 42,
-        "text": "Adina son of Shiza the Reubenite, a leader of the Reubenites, along with thirty men,"
-      },
-      {
-        "n": 43,
-        "text": "Hanan son of Maakah, and Joshaphat the Mithnite,"
-      },
-      {
-        "n": 44,
-        "text": "Uzzia the Ashterathite, Shama and Jeiel the sons of Hotham the Aroerite,"
-      },
-      {
-        "n": 45,
-        "text": "Jediael son of Shimri, and his brother Joha the Tizite,"
-      },
-      {
-        "n": 46,
-        "text": "Eliel the Mahavite, Jeribai and Joshaviah the sons of Elnaam, Ithmah the Moabite,"
-      },
-      {
-        "n": 47,
-        "text": "Eliel, Obed, and Jaasiel the Mezobaite."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-11/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter tells how David was crowned king over all Israel and captured Jerusalem from the Jebusites (v1-9), then lists his mighty warriors and their famous deeds -- including the well of Bethlehem story (v15-19) and Benaiah's exploits against a lion and an Egyptian giant (v22-25)."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. V17-19 keep David's longing for the water of the well of Bethlehem. Covenant is written as agreement, as elsewhere on the site.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-11/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "Then all Israel gathered themselves to David at Hebron, saying: Look, we are your bone and your flesh." },
+      { "n": 2, "text": "And moreover (also) in time past, even when Saul was king, it was you. You were the one that led out and brought in Israel. And the LORD your God said to you: You shall feed (shepherd) My people Israel. And you shall be ruler over My people Israel." },
+      { "n": 3, "text": "Therefore came all the elders of Israel to the king at Hebron. And David made an agreement with them in Hebron before the LORD. And they anointed (poured oil on) David king over Israel. It was according to the word of the LORD by Samuel." },
+      { "n": 4, "text": "And David and all Israel went to Jerusalem, which is Jebus. The Jebusites were there, the inhabitants (people) of the land." },
+      { "n": 5, "text": "And the inhabitants (people) of Jebus said to David: You shall not come here. Nevertheless (but still) David took the castle of Zion, which is the city of David." },
+      { "n": 6, "text": "And David said: Whoever smites (strikes) the Jebusites first shall be chief and captain. So Joab the son of Zeruiah went first up, and was chief." },
+      { "n": 7, "text": "And David dwelt (lived) in the castle. Therefore they called it the city of David." },
+      { "n": 8, "text": "And David built the city round about, even from Millo (the fortress) round about. And Joab repaired the rest of the city." },
+      { "n": 9, "text": "So David waxed (grew) greater and greater. For the LORD of hosts (armies) was with him." },
+      { "n": 10, "text": "These also are the chief of the mighty men whom David had. They strengthened themselves with him in his kingdom, and with all Israel. They did it to make him king. It was according to the word of the LORD concerning Israel." },
+      { "n": 11, "text": "And this is the number of the mighty men whom David had: Jashobeam, an Hachmonite, the chief of the captains. He lifted up his spear against 300. They were slain (killed) by him at one time." },
+      { "n": 12, "text": "And after him was Eleazar the son of Dodo, the Ahohite. He was one of the 3 mighties (mighty men)." },
+      { "n": 13, "text": "Eleazar was with David at Pasdammim. There the Philistines were gathered together to battle. There was a parcel (piece) of ground full of barley. And the people fled from before the Philistines." },
+      { "n": 14, "text": "And they set themselves in the middle of that parcel (piece of ground), and delivered (saved) it. They slew (killed) the Philistines. And the LORD saved them by a great deliverance (rescue)." },
+      { "n": 15, "text": "Now 3 of the 30 captains went down to the rock to David. They went into the cave of Adullam. And the host (army) of the Philistines encamped in the valley of Rephaim." },
+      { "n": 16, "text": "And David was then in the hold (stronghold). And the Philistines' garrison (group of soldiers) was then at Bethlehem." },
+      { "n": 17, "text": "And David longed, and said: Oh that one would give me drink of the water of Bethlehem's well! It is at the gate." },
+      { "n": 18, "text": "And the 3 brake through (broke through) the host (army) of the Philistines. They drew water out of the well of Bethlehem, that was by the gate. They took it, and brought it to David. But David would not drink of it. He poured it out to the LORD," },
+      { "n": 19, "text": "And said: My God forbid it me, that I should do this thing. Shall I drink the blood of these men? They have put their lives in jeopardy (danger). For with the jeopardy (danger) of their lives they brought it. Therefore he would not drink it. These things did these 3 mightiest." },
+      { "n": 20, "text": "And Abishai the brother of Joab, he was chief of the 3. For he lifted up his spear against 300, and he slew (killed) them. And he had a name among the 3." },
+      { "n": 21, "text": "Of the 3, he was more honourable than the 2. For he was their captain. Howbeit (but) he attained not to the first 3." },
+      { "n": 22, "text": "Benaiah was the son of Jehoiada, the son of a valiant (brave) man of Kabzeel. He had done many acts. He slew (killed) 2 lionlike men of Moab. Also he went down and slew a lion in a pit. It was in a snowy day." },
+      { "n": 23, "text": "And he slew (killed) an Egyptian, a man of great stature (height), 5 cubits (about 7 and a half feet) high. And in the Egyptian's hand was a spear like a weaver's beam (a thick wooden pole). And Benaiah went down to him with a staff (stick). He plucked the spear out of the Egyptian's hand. And he slew him with his own spear." },
+      { "n": 24, "text": "These things did Benaiah the son of Jehoiada. And he had the name among the 3 mighties (mighty men)." },
+      { "n": 25, "text": "Look, he was honourable among the 30, but attained not to the first 3. And David set him over his guard." },
+      { "n": 26, "text": "Also the valiant (brave) men of the armies were: Asahel the brother of Joab, Elhanan the son of Dodo of Bethlehem," },
+      { "n": 27, "text": "Shammoth the Harorite, Helez the Pelonite," },
+      { "n": 28, "text": "Ira the son of Ikkesh the Tekoite, Abiezer the Antothite," },
+      { "n": 29, "text": "Sibbecai the Hushathite, Ilai the Ahohite," },
+      { "n": 30, "text": "Maharai the Netophathite, Heled the son of Baanah the Netophathite," },
+      { "n": 31, "text": "Ithai the son of Ribai of Gibeah. He pertained (belonged) to the children of Benjamin. Benaiah the Pirathonite," },
+      { "n": 32, "text": "Hurai of the brooks (streams) of Gaash, Abiel the Arbathite," },
+      { "n": 33, "text": "Azmaveth the Baharumite, Eliahba the Shaalbonite," },
+      { "n": 34, "text": "The sons of Hashem the Gizonite, Jonathan the son of Shage the Hararite," },
+      { "n": 35, "text": "Ahiam the son of Sacar the Hararite, Eliphal the son of Ur," },
+      { "n": 36, "text": "Hepher the Mecherathite, Ahijah the Pelonite," },
+      { "n": 37, "text": "Hezro the Carmelite, Naarai the son of Ezbai," },
+      { "n": 38, "text": "Joel the brother of Nathan, Mibhar the son of Haggeri," },
+      { "n": 39, "text": "Zelek the Ammonite, Naharai the Berothite, the armourbearer (weapon carrier) of Joab the son of Zeruiah," },
+      { "n": 40, "text": "Ira the Ithrite, Gareb the Ithrite," },
+      { "n": 41, "text": "Uriah the Hittite, Zabad the son of Ahlai," },
+      { "n": 42, "text": "Adina the son of Shiza the Reubenite. He was a captain of the Reubenites, and 30 with him," },
+      { "n": 43, "text": "Hanan the son of Maachah, and Joshaphat the Mithnite," },
+      { "n": 44, "text": "Uzzia the Ashterathite, Shama and Jehiel the sons of Hothan the Aroerite," },
+      { "n": 45, "text": "Jediael the son of Shimri, and Joha his brother, the Tizite," },
+      { "n": 46, "text": "Eliel the Mahavite. And Jeribai, and Joshaviah, the sons of Elnaam. And Ithmah the Moabite," },
+      { "n": 47, "text": "Eliel, and Obed, and Jasiel the Mesobaite." }
+    ]
   },
   "12": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "These were the men who came to David at Ziklag, while he was still hiding from Saul son of Kish. They were among the warriors who helped him in battle."
-      },
-      {
-        "n": 2,
-        "text": "They were armed with bows and could shoot arrows or sling stones with either hand. They were relatives of Saul from the tribe of Benjamin."
-      },
-      {
-        "n": 3,
-        "text": "The chief was Ahiezer, then Joash, sons of Shemaah the Gibeathite; Jeziel and Pelet, sons of Azmaveth; Beracah; Jehu the Anathothite;"
-      },
-      {
-        "n": 4,
-        "text": "Ishmaiah the Gibeonite, a mighty warrior among the Thirty and a leader over them; Jeremiah, Jahaziel, Johanan, Jozabad the Gederathite;"
-      },
-      {
-        "n": 5,
-        "text": "Eluzai, Jerimoth, Bealiah, Shemariah, Shephatiah the Haruphite;"
-      },
-      {
-        "n": 6,
-        "text": "Elkanah, Isshiah, Azarel, Joezer, and Jashobeam, the Korahites;"
-      },
-      {
-        "n": 7,
-        "text": "And Joelah and Zebadiah, sons of Jeroham from Gedor."
-      },
-      {
-        "n": 8,
-        "text": "From the tribe of Gad, some brave and experienced warriors joined David at the stronghold in the wilderness. They were trained for battle and skilled with shield and spear. Their faces were like the faces of lions, and they were as fast as gazelles on the mountains."
-      },
-      {
-        "n": 9,
-        "text": "Ezer was the first, Obadiah the second, Eliab the third,"
-      },
-      {
-        "n": 10,
-        "text": "Mishmannah the fourth, Jeremiah the fifth,"
-      },
-      {
-        "n": 11,
-        "text": "Attai the sixth, Eliel the seventh,"
-      },
-      {
-        "n": 12,
-        "text": "Johanan the eighth, Elzabad the ninth,"
-      },
-      {
-        "n": 13,
-        "text": "Jeremiah the tenth, and Makbannai the eleventh."
-      },
-      {
-        "n": 14,
-        "text": "These men of Gad were commanders in the army. The least of them was a match for a hundred, and the greatest for a thousand."
-      },
-      {
-        "n": 15,
-        "text": "These were the men who crossed the Jordan in the first month, when it was overflowing all its banks, and put to flight everyone in the valleys, both to the east and to the west."
-      },
-      {
-        "n": 16,
-        "text": "Some men from Benjamin and Judah also came to David at the stronghold."
-      },
-      {
-        "n": 17,
-        "text": "David went out to meet them and said: If you have come to me in peace, to help me, my heart will be joined to yours. But if you have come to betray me to my enemies, even though my hands are free from wrongdoing, may the God of our ancestors see it and judge you."
-      },
-      {
-        "n": 18,
-        "text": "Then the Spirit came upon Amasai, chief of the Thirty, and he said: We are yours, David! We are with you, son of Jesse! Peace, peace to you, and peace to those who help you, for your God helps you. So David welcomed them and made them leaders of his troops."
-      },
-      {
-        "n": 19,
-        "text": "Some men of Manasseh also joined David when he went with the Philistines to fight against Saul. But David and his men did not actually help the Philistines, because after taking counsel, the Philistine rulers sent David away, saying: He might defect to his master Saul, and that would cost us our heads."
-      },
-      {
-        "n": 20,
-        "text": "As David went to Ziklag, these men of Manasseh joined him: Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zilthai, leaders of the thousands of Manasseh."
-      },
-      {
-        "n": 21,
-        "text": "They helped David fight against raiding bands, because they were all brave warriors and became commanders in his army."
-      },
-      {
-        "n": 22,
-        "text": "Day after day, men kept coming to help David, until his army became as great as the army of God."
-      },
-      {
-        "n": 23,
-        "text": "These are the numbers of the armed troops who came to David at Hebron to turn Saul's kingdom over to him, just as the LORD had said."
-      },
-      {
-        "n": 24,
-        "text": "From Judah, carrying shield and spear, ready for battle: six thousand eight hundred."
-      },
-      {
-        "n": 25,
-        "text": "From Simeon, brave warriors ready for battle: seven thousand one hundred."
-      },
-      {
-        "n": 26,
-        "text": "From Levi: four thousand six hundred."
-      },
-      {
-        "n": 27,
-        "text": "Jehoiada, the leader of the family of Aaron, brought three thousand seven hundred with him,"
-      },
-      {
-        "n": 28,
-        "text": "Along with Zadok, a young man of great courage, and twenty-two officers from his own family."
-      },
-      {
-        "n": 29,
-        "text": "From Benjamin, Saul's own tribe: three thousand, though most of them had until then remained loyal to Saul's house."
-      },
-      {
-        "n": 30,
-        "text": "From Ephraim: twenty thousand eight hundred brave warriors, famous men in their own families."
-      },
-      {
-        "n": 31,
-        "text": "From the half-tribe of Manasseh: eighteen thousand, chosen by name to come and make David king."
-      },
-      {
-        "n": 32,
-        "text": "From Issachar, men who understood the times and knew what Israel should do: two hundred leaders, with all their relatives under their command."
-      },
-      {
-        "n": 33,
-        "text": "From Zebulun, experienced soldiers equipped with every kind of weapon, ready to march in formation with undivided loyalty: fifty thousand."
-      },
-      {
-        "n": 34,
-        "text": "From Naphtali: a thousand officers, along with thirty-seven thousand men carrying shield and spear."
-      },
-      {
-        "n": 35,
-        "text": "From Dan, ready for battle: twenty-eight thousand six hundred."
-      },
-      {
-        "n": 36,
-        "text": "From Asher, experienced soldiers ready for battle: forty thousand."
-      },
-      {
-        "n": 37,
-        "text": "And from across the Jordan — from Reuben, Gad, and the half-tribe of Manasseh — fully equipped for battle: one hundred twenty thousand."
-      },
-      {
-        "n": 38,
-        "text": "All these fighting men, ready to march in formation, came to Hebron with wholehearted commitment to make David king over all Israel. The rest of Israel was likewise united in wanting to make David king."
-      },
-      {
-        "n": 39,
-        "text": "They stayed there with David for three days, eating and drinking, because their relatives had prepared provisions for them."
-      },
-      {
-        "n": 40,
-        "text": "Their neighbors, from as far away as Issachar, Zebulun, and Naphtali, brought food on donkeys, camels, mules, and oxen — flour, fig cakes, raisin cakes, wine, olive oil, cattle, and sheep in abundance, because there was great joy in Israel."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-12/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter lists the warriors who joined David first at Ziklag (while he was fleeing Saul) and later at Hebron from every tribe of Israel, culminating in a joyful three-day coronation feast (v38-40)."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. V18 keeps Amasai's Thine are we, David. V32 keeps men that had understanding of the times.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-12/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "Now these are they that came to David to Ziklag. They came while he kept himself close (hidden) because of Saul the son of Kish. And they were among the mighty men, helpers of the war." },
+      { "n": 2, "text": "They were armed with bows. They could use both the right hand and the left. They could hurl stones and shoot arrows out of a bow. They were of Saul's brethren (relatives) of Benjamin." },
+      { "n": 3, "text": "The chief was Ahiezer, then Joash, the sons of Shemaah the Gibeathite. And there was Jeziel, and Pelet, the sons of Azmaveth. And there was Berachah, and Jehu the Antothite," },
+      { "n": 4, "text": "And Ismaiah the Gibeonite, a mighty man among the 30, and over the 30. And Jeremiah, and Jahaziel, and Johanan, and Josabad the Gederathite," },
+      { "n": 5, "text": "Eluzai, and Jerimoth, and Bealiah, and Shemariah, and Shephatiah the Haruphite," },
+      { "n": 6, "text": "Elkanah, and Jesiah, and Azareel, and Joezer, and Jashobeam, the Korhites," },
+      { "n": 7, "text": "And Joelah, and Zebadiah, the sons of Jeroham of Gedor." },
+      { "n": 8, "text": "And some of the Gadites separated themselves to David. They came into the hold (stronghold) in the wilderness (desert). They were men of might, and men of war fit for the battle. They could handle shield and buckler (small shield). Their faces were like the faces of lions. They were as swift (fast) as the roes (gazelles) upon the mountains." },
+      { "n": 9, "text": "Ezer the first, Obadiah the second, Eliab the third," },
+      { "n": 10, "text": "Mishmannah the fourth, Jeremiah the fifth," },
+      { "n": 11, "text": "Attai the sixth, Eliel the seventh," },
+      { "n": 12, "text": "Johanan the eighth, Elzabad the ninth," },
+      { "n": 13, "text": "Jeremiah the tenth, Machbanai the eleventh." },
+      { "n": 14, "text": "These were of the sons of Gad, captains of the host (army). One of the least was over 100. And the greatest was over 1,000." },
+      { "n": 15, "text": "These are they that went over Jordan in the first month. It was when the river had overflown all its banks. And they put to flight (chased away) all them of the valleys. They chased them both toward the east, and toward the west." },
+      { "n": 16, "text": "Some of the children of Benjamin and Judah came to the hold (stronghold) to David." },
+      { "n": 17, "text": "And David went out to meet them, and answered and said to them: If you come peaceably to help me, my heart shall be knit (joined) to you. But you may be come to betray (hand) me to my enemies. If so, seeing there is no wrong in my hands: The God of our fathers look on it, and rebuke (punish) it." },
+      { "n": 18, "text": "Then the spirit came upon Amasai, who was chief of the captains. And he said: We are Yours, David, and on your side, you son of Jesse. Peace, peace be to you, and peace be to your helpers. For your God helps you. Then David received them. He made them captains of the band (troop)." },
+      { "n": 19, "text": "And there fell (went over) some of Manasseh to David. It was when he came with the Philistines against Saul to battle. But they helped them not. For the lords of the Philistines upon advisement (after talking it over) sent him away. They said: He will fall (go back) to his master Saul to the jeopardy (danger) of our heads." },
+      { "n": 20, "text": "As David went to Ziklag, there fell (went over) to him some of Manasseh. They were Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zilthai. They were captains of the thousands that were of Manasseh." },
+      { "n": 21, "text": "And they helped David against the band of the rovers (raiders). For they were all mighty men of valour (courage), and were captains in the host (army)." },
+      { "n": 22, "text": "For at that time, day by day, men came to David to help him. They came until it was a great host (army), like the host of God." },
+      { "n": 23, "text": "These are the numbers of the bands that were ready armed to the war. They came to David to Hebron, to turn the kingdom of Saul to him. It was according to the word of the LORD." },
+      { "n": 24, "text": "The children of Judah that bare (carried) shield and spear were 6,800. They were ready armed to the war." },
+      { "n": 25, "text": "Of the children of Simeon, mighty men of valour (courage) for the war, 7,100." },
+      { "n": 26, "text": "Of the children of Levi 4,600." },
+      { "n": 27, "text": "And Jehoiada was the leader of the Aaronites. And with him were 3,700." },
+      { "n": 28, "text": "And Zadok, a young man mighty of valour (courage), came. And of his father's house (family) came 22 captains." },
+      { "n": 29, "text": "And of the children of Benjamin, the kindred (relatives) of Saul, 3,000. For hitherto (until then) most of them had kept the ward (guard) of the house of Saul." },
+      { "n": 30, "text": "And of the children of Ephraim 20,800, mighty men of valour (courage). They were famous throughout the house of their fathers." },
+      { "n": 31, "text": "And of the half tribe of Manasseh 18,000. They were expressed (named) by name, to come and make David king." },
+      { "n": 32, "text": "And of the children of Issachar came men that had understanding of the times. They knew what Israel ought to do. The heads (leaders) of them were 200. And all their brethren (relatives) were at their commandment." },
+      { "n": 33, "text": "Of Zebulun came 50,000, such as went forth (out) to battle, expert in war. They had all instruments (weapons) of war. They could keep rank (stay in line). They were not of double heart (they were loyal)." },
+      { "n": 34, "text": "And of Naphtali 1,000 captains. And with them with shield and spear came 37,000." },
+      { "n": 35, "text": "And of the Danites expert in war 28,600." },
+      { "n": 36, "text": "And of Asher, such as went forth (out) to battle, expert in war, 40,000." },
+      { "n": 37, "text": "And on the other side of Jordan, there came 120,000. They were Reubenites, and Gadites, and of the half tribe of Manasseh. They came with all manner of instruments (weapons) of war for the battle." },
+      { "n": 38, "text": "All these men of war that could keep rank (stay in line) came to Hebron. They came with a perfect heart. They came to make David king over all Israel. And all the rest of Israel were of one heart to make David king." },
+      { "n": 39, "text": "And there they were with David 3 days, eating and drinking. For their brethren (relatives) had prepared for them." },
+      { "n": 40, "text": "Moreover (also) those that were nigh (near) them brought food. Even those as far as Issachar and Zebulun and Naphtali brought it. They brought bread on asses (donkeys), and on camels, and on mules, and on oxen. They brought meat, meal (flour), cakes of figs, and bunches of raisins. They brought wine, and oil, and oxen, and sheep abundantly (in great amounts). For there was joy in Israel." }
+    ]
   },
   "13": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "David consulted with the commanders of thousands and hundreds, and with every leader."
-      },
-      {
-        "n": 2,
-        "text": "David said to the whole assembly of Israel: If it seems good to you, and if it is from the LORD our God, let us send word far and wide to our relatives who remain in all the territory of Israel, and also to the priests and Levites in their cities and pasturelands, so that they may join us."
-      },
-      {
-        "n": 3,
-        "text": "Let us bring back the ark of our God to be with us, because we did not seek it during the days of Saul."
-      },
-      {
-        "n": 4,
-        "text": "The whole assembly agreed to do this, because it seemed right to all the people."
-      },
-      {
-        "n": 5,
-        "text": "So David gathered all Israel together, from the Shihor River in Egypt to Lebo Hamath, to bring the ark of God from Kiriath Jearim."
-      },
-      {
-        "n": 6,
-        "text": "David and all Israel went up to Baalah, that is, Kiriath Jearim, which belonged to Judah, to bring up from there the ark of God the LORD, who is enthroned between the cherubim, whose name is called on it."
-      },
-      {
-        "n": 7,
-        "text": "They carried the ark of God on a new cart, out from the house of Abinadab. Uzza and Ahio were guiding the cart."
-      },
-      {
-        "n": 8,
-        "text": "David and all Israel celebrated before God with all their strength, singing and playing harps, lyres, tambourines, cymbals, and trumpets."
-      },
-      {
-        "n": 9,
-        "text": "When they came to the threshing floor of Kidon, Uzza reached out his hand to steady the ark, because the oxen had stumbled."
-      },
-      {
-        "n": 10,
-        "text": "The LORD's anger burned against Uzza, and the LORD struck him down because he had touched the ark. So Uzza died there before God."
-      },
-      {
-        "n": 11,
-        "text": "David was angry because the LORD had broken out in anger against Uzza. That place is still called Perez Uzza to this day."
-      },
-      {
-        "n": 12,
-        "text": "David was afraid of God that day and said: How can I ever bring the ark of God home to me?"
-      },
-      {
-        "n": 13,
-        "text": "So David did not bring the ark home to himself, to the City of David. Instead, he took it to the house of Obed-Edom the Gittite."
-      },
-      {
-        "n": 14,
-        "text": "The ark of God remained with the family of Obed-Edom in his house for three months, and the LORD blessed the household of Obed-Edom and everything he had."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-13/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter tells of David's first attempt to bring the ark of the covenant to Jerusalem, which ends in tragedy when Uzza touches the ark and dies -- a story resolved later in chapter 15, when the ark is carried correctly according to the Law."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. V9-11 keep the KJV's account of Uzza and Perezuzza.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-13/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "And David consulted (talked) with the captains of thousands and hundreds, and with every leader." },
+      { "n": 2, "text": "And David said to all the congregation (gathering) of Israel: If it seem good to you, and be of the LORD our God: Let us send abroad (out). Let us send to our brethren (relatives) every where. They are left in all the land of Israel. And let us send with them to the priests and Levites. They are in their cities and suburbs (pasture lands). Let us send so that they may gather themselves to us." },
+      { "n": 3, "text": "And let us bring again the ark (holy box) of our God to us. For we enquired (asked) not at it in the days of Saul." },
+      { "n": 4, "text": "And all the congregation (gathering) said that they would do so. For the thing was right in the eyes of all the people." },
+      { "n": 5, "text": "So David gathered all Israel together. They came from Shihor of Egypt even to the entering of Hemath. He gathered them to bring the ark (holy box) of God from Kirjathjearim." },
+      { "n": 6, "text": "And David went up, and all Israel, to Baalah, that is, to Kirjathjearim. It belonged to Judah. They went to bring up from there the ark (holy box) of God the LORD. He dwells (lives) between the cherubims (angels on the lid). His name is called on it." },
+      { "n": 7, "text": "They carried the ark (holy box) of God out of the house of Abinadab. They carried it in a new cart. And Uzza and Ahio drave (drove) the cart." },
+      { "n": 8, "text": "And David and all Israel played before God with all their might. They played with singing, and with harps, and with psalteries (stringed instruments). They played with timbrels (tambourines), and with cymbals, and with trumpets." },
+      { "n": 9, "text": "And when they came to the threshingfloor of Chidon: Uzza put forth (out) his hand to hold the ark (holy box). For the oxen stumbled." },
+      { "n": 10, "text": "And the anger of the LORD was kindled (burned) against Uzza. And He smote (struck) him, because he put his hand to the ark (holy box). And there Uzza died before God." },
+      { "n": 11, "text": "And David was displeased, because the LORD had made a breach (broken out) upon Uzza. Therefore that place is called Perezuzza (the breaking out on Uzza) to this day." },
+      { "n": 12, "text": "And David was afraid of God that day, saying: How shall I bring the ark (holy box) of God home to me?" },
+      { "n": 13, "text": "So David brought not the ark (holy box) home to himself to the city of David. But he carried it aside into the house of Obededom the Gittite." },
+      { "n": 14, "text": "The ark (holy box) of God remained with the family of Obededom. It was in his house 3 months. And the LORD blessed the house of Obededom, and all that he had." }
+    ]
   },
   "14": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "Hiram king of Tyre sent messengers to David, along with cedar logs, and stonemasons and carpenters to build him a palace."
-      },
-      {
-        "n": 2,
-        "text": "David realized that the LORD had confirmed him as king over Israel, because his kingdom had been highly exalted for the sake of his people Israel."
-      },
-      {
-        "n": 3,
-        "text": "David took more wives in Jerusalem, and he had more sons and daughters."
-      },
-      {
-        "n": 4,
-        "text": "These are the names of the children he had in Jerusalem: Shammua, Shobab, Nathan, Solomon,"
-      },
-      {
-        "n": 5,
-        "text": "Ibhar, Elishua, Elpelet,"
-      },
-      {
-        "n": 6,
-        "text": "Nogah, Nepheg, Japhia,"
-      },
-      {
-        "n": 7,
-        "text": "Elishama, Beeliada, and Eliphelet."
-      },
-      {
-        "n": 8,
-        "text": "When the Philistines heard that David had been anointed king over all Israel, all the Philistines went up to search for David. David heard about it and went out to face them."
-      },
-      {
-        "n": 9,
-        "text": "The Philistines came and spread out in the Valley of Rephaim."
-      },
-      {
-        "n": 10,
-        "text": "David asked God: Should I go up against the Philistines? Will you hand them over to me? The LORD said to him: Go up. I will hand them over to you."
-      },
-      {
-        "n": 11,
-        "text": "So they went up to Baal Perazim, and David defeated them there. David said: God has broken through my enemies by my hand, like a bursting flood of water. That is why they named that place Baal Perazim."
-      },
-      {
-        "n": 12,
-        "text": "The Philistines left their gods behind there, and David gave orders for them to be burned in the fire."
-      },
-      {
-        "n": 13,
-        "text": "But the Philistines spread out again in the valley."
-      },
-      {
-        "n": 14,
-        "text": "So David asked God again, and God said to him: Do not go straight up after them. Instead, circle around them and attack from in front of the balsam trees."
-      },
-      {
-        "n": 15,
-        "text": "As soon as you hear the sound of marching in the tops of the balsam trees, then go out to fight, because God will have already gone out ahead of you to strike the army of the Philistines."
-      },
-      {
-        "n": 16,
-        "text": "David did exactly as God commanded him, and they struck down the Philistine army all the way from Gibeon to Gezer."
-      },
-      {
-        "n": 17,
-        "text": "David's fame spread throughout every land, and the LORD made all the nations afraid of him."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-14/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter tells of Hiram's alliance with David, lists the children born to David in Jerusalem, and describes two victories over the Philistines in the Valley of Rephaim, in which David carefully asked God for guidance before each battle."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. V15 keeps the sound of going in the tops of the mulberry trees.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-14/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "Now Hiram king of Tyre sent messengers to David. He sent timber of cedars, with masons (stone builders) and carpenters, to build him an house." },
+      { "n": 2, "text": "And David perceived (understood) that the LORD had confirmed him king over Israel. For his kingdom was lifted up on high, because of His people Israel." },
+      { "n": 3, "text": "And David took more wives at Jerusalem. And David begat (became the father of) more sons and daughters." },
+      { "n": 4, "text": "Now these are the names of his children which he had in Jerusalem: Shammua, and Shobab, Nathan, and Solomon," },
+      { "n": 5, "text": "And Ibhar, and Elishua, and Elpalet," },
+      { "n": 6, "text": "And Nogah, and Nepheg, and Japhia," },
+      { "n": 7, "text": "And Elishama, and Beeliada, and Eliphalet." },
+      { "n": 8, "text": "And the Philistines heard that David was anointed (made) king over all Israel. When they heard it, all the Philistines went up to seek (look for) David. And David heard of it, and went out against them." },
+      { "n": 9, "text": "And the Philistines came and spread themselves in the valley of Rephaim." },
+      { "n": 10, "text": "And David enquired (asked) of God, saying: Shall I go up against the Philistines? And will You deliver (hand) them into my hand? And the LORD said to him: Go up. For I will deliver (hand) them into your hand." },
+      { "n": 11, "text": "So they came up to Baalperazim, and David smote (struck) them there. Then David said: God has broken in upon my enemies by my hand. It was like the breaking forth (out) of waters. Therefore they called the name of that place Baalperazim (lord of breaking out)." },
+      { "n": 12, "text": "And when they had left their gods there, David gave a commandment. And they were burned with fire." },
+      { "n": 13, "text": "And the Philistines yet again spread themselves abroad in the valley." },
+      { "n": 14, "text": "Therefore David enquired (asked) again of God. And God said to him: Go not up after them. Turn away from them, and come upon them over against (in front of) the mulberry trees." },
+      { "n": 15, "text": "You shall hear a sound of going (marching) in the tops of the mulberry trees. When you hear it, then you shall go out to battle. For God is gone forth (out) before you to smite (strike) the host (army) of the Philistines." },
+      { "n": 16, "text": "David therefore did as God commanded him. And they smote (struck) the host (army) of the Philistines from Gibeon even to Gazer." },
+      { "n": 17, "text": "And the fame of David went out into all lands. And the LORD brought the fear of him upon all nations." }
+    ]
   },
   "15": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "David built houses for himself in the City of David. He prepared a place for the ark of God and set up a tent for it."
-      },
-      {
-        "n": 2,
-        "text": "Then David said: No one may carry the ark of God except the Levites, because the LORD chose them to carry the ark of God and to serve him forever."
-      },
-      {
-        "n": 3,
-        "text": "David gathered all Israel together to Jerusalem, to bring up the ark of the LORD to the place he had prepared for it."
-      },
-      {
-        "n": 4,
-        "text": "David assembled the descendants of Aaron and the Levites:"
-      },
-      {
-        "n": 5,
-        "text": "From the descendants of Kohath: Uriel the chief, and one hundred twenty of his relatives."
-      },
-      {
-        "n": 6,
-        "text": "From the descendants of Merari: Asaiah the chief, and two hundred twenty of his relatives."
-      },
-      {
-        "n": 7,
-        "text": "From the descendants of Gershom: Joel the chief, and one hundred thirty of his relatives."
-      },
-      {
-        "n": 8,
-        "text": "From the descendants of Elizaphan: Shemaiah the chief, and two hundred of his relatives."
-      },
-      {
-        "n": 9,
-        "text": "From the descendants of Hebron: Eliel the chief, and eighty of his relatives."
-      },
-      {
-        "n": 10,
-        "text": "From the descendants of Uzziel: Amminadab the chief, and one hundred twelve of his relatives."
-      },
-      {
-        "n": 11,
-        "text": "David called for the priests Zadok and Abiathar, and for the Levites Uriel, Asaiah, Joel, Shemaiah, Eliel, and Amminadab,"
-      },
-      {
-        "n": 12,
-        "text": "And said to them: You are the heads of the Levite families. Purify yourselves, you and your relatives, so that you may bring up the ark of the LORD, the God of Israel, to the place I have prepared for it."
-      },
-      {
-        "n": 13,
-        "text": "Because you did not carry it the first time, the LORD our God broke out in anger against us, because we did not seek him in the proper way."
-      },
-      {
-        "n": 14,
-        "text": "So the priests and the Levites purified themselves to bring up the ark of the LORD, the God of Israel."
-      },
-      {
-        "n": 15,
-        "text": "The Levites carried the ark of God on their shoulders with the poles, just as Moses had commanded, according to the word of the LORD."
-      },
-      {
-        "n": 16,
-        "text": "David told the leaders of the Levites to appoint their relatives as singers, with musical instruments — lyres, harps, and cymbals — to raise their voices in joyful song."
-      },
-      {
-        "n": 17,
-        "text": "So the Levites appointed Heman son of Joel; from his relatives, Asaph son of Berekiah; and from their relatives the Merarites, Ethan son of Kushaiah;"
-      },
-      {
-        "n": 18,
-        "text": "And with them their fellow Levites of second rank: Zechariah, Jaaziel, Shemiramoth, Jehiel, Unni, Eliab, Benaiah, Maaseiah, Mattithiah, Eliphelehu, Mikneiah, and Obed-Edom and Jeiel, who were gatekeepers."
-      },
-      {
-        "n": 19,
-        "text": "The singers Heman, Asaph, and Ethan were appointed to sound bronze cymbals."
-      },
-      {
-        "n": 20,
-        "text": "Zechariah, Aziel, Shemiramoth, Jehiel, Unni, Eliab, Maaseiah, and Benaiah were to play harps according to Alamoth,"
-      },
-      {
-        "n": 21,
-        "text": "While Mattithiah, Eliphelehu, Mikneiah, Obed-Edom, Jeiel, and Azaziah led with lyres according to Sheminith."
-      },
-      {
-        "n": 22,
-        "text": "Kenaniah, leader of the Levites in music, was in charge of the singing. He gave instructions about the singing, because he was skilled at it."
-      },
-      {
-        "n": 23,
-        "text": "Berekiah and Elkanah were gatekeepers for the ark."
-      },
-      {
-        "n": 24,
-        "text": "The priests Shebaniah, Joshaphat, Nethanel, Amasai, Zechariah, Benaiah, and Eliezer blew trumpets in front of the ark of God, and Obed-Edom and Jehiah were also gatekeepers for the ark."
-      },
-      {
-        "n": 25,
-        "text": "So David, the elders of Israel, and the commanders of thousands went to bring up the ark of the covenant of the LORD from the house of Obed-Edom, with great joy."
-      },
-      {
-        "n": 26,
-        "text": "Because God helped the Levites who were carrying the ark of the covenant of the LORD, they sacrificed seven bulls and seven rams."
-      },
-      {
-        "n": 27,
-        "text": "David was dressed in a robe of fine linen, as were all the Levites carrying the ark, the singers, and Kenaniah, who directed the singing. David also wore a linen ephod."
-      },
-      {
-        "n": 28,
-        "text": "So all Israel brought up the ark of the covenant of the LORD with shouting, the sound of horns and trumpets, and cymbals, and the music of harps and lyres."
-      },
-      {
-        "n": 29,
-        "text": "As the ark of the covenant of the LORD entered the City of David, Michal, the daughter of Saul, looked out of a window and saw King David dancing and celebrating, and she despised him in her heart."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-15/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter resolves the tragedy of chapter 13: David corrects his earlier mistake and has the Levites carry the ark on their shoulders with poles, exactly as the Law of Moses required, rather than on a cart. The joyful procession ends with Michal's contempt for David's uninhibited dancing, setting up the conflict resolved in chapter 17."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. V29 keeps Michal looking out at a window. Covenant is written as agreement, as elsewhere on the site.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-15/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "And David made himself houses in the city of David. He prepared a place for the ark (holy box) of God. He pitched (set up) a tent for it." },
+      { "n": 2, "text": "Then David said: None ought to carry the ark (holy box) of God but the Levites. For the LORD has chosen them to carry the ark of God. He chose them to minister (serve) to Him for ever." },
+      { "n": 3, "text": "And David gathered all Israel together to Jerusalem. It was to bring up the ark (holy box) of the LORD to its place. David had prepared that place for it." },
+      { "n": 4, "text": "And David assembled (gathered) the children of Aaron, and the Levites:" },
+      { "n": 5, "text": "Of the sons of Kohath: Uriel the chief, and his brethren (relatives) 120." },
+      { "n": 6, "text": "Of the sons of Merari: Asaiah the chief, and his brethren (relatives) 220." },
+      { "n": 7, "text": "Of the sons of Gershom: Joel the chief, and his brethren (relatives) 130." },
+      { "n": 8, "text": "Of the sons of Elizaphan: Shemaiah the chief, and his brethren (relatives) 200." },
+      { "n": 9, "text": "Of the sons of Hebron: Eliel the chief, and his brethren (relatives) fourscore (80)." },
+      { "n": 10, "text": "Of the sons of Uzziel: Amminadab the chief, and his brethren (relatives) 112." },
+      { "n": 11, "text": "And David called for Zadok and Abiathar the priests, and for the Levites. He called for Uriel, Asaiah, and Joel, Shemaiah, and Eliel, and Amminadab," },
+      { "n": 12, "text": "And said to them: You are the chief of the fathers of the Levites. Sanctify (set apart as holy) yourselves, both you and your brethren (relatives). So you may bring up the ark (holy box) of the LORD God of Israel. Bring it to the place that I have prepared for it." },
+      { "n": 13, "text": "For you did it not at the first. Because of that, the LORD our God made a breach (broke out) upon us. It was because we sought (looked to) Him not after the due order (the right way)." },
+      { "n": 14, "text": "So the priests and the Levites sanctified (set apart as holy) themselves. They did it to bring up the ark (holy box) of the LORD God of Israel." },
+      { "n": 15, "text": "And the children of the Levites bare (carried) the ark (holy box) of God upon their shoulders. They carried it with the staves (poles) on it. It was as Moses commanded, according to the word of the LORD." },
+      { "n": 16, "text": "David spoke to the chief of the Levites. He told them to appoint their brethren (relatives) to be the singers. They were to sing with instruments of music, psalteries (stringed instruments) and harps and cymbals. They were to sound by lifting up the voice with joy." },
+      { "n": 17, "text": "So the Levites appointed Heman the son of Joel. And of his brethren (relatives), they appointed Asaph the son of Berechiah. Of their brethren the sons of Merari, they appointed Ethan the son of Kushaiah." },
+      { "n": 18, "text": "And with them were their brethren (relatives) of the second degree (rank): Zechariah, Ben, and Jaaziel, and Shemiramoth, and Jehiel, and Unni. And Eliab, and Benaiah, and Maaseiah, and Mattithiah, and Elipheleh, and Mikneiah. And Obededom, and Jeiel, the porters (gatekeepers)." },
+      { "n": 19, "text": "So the singers Heman, Asaph, and Ethan were appointed. They were to sound with cymbals of brass (bronze)." },
+      { "n": 20, "text": "And Zechariah, and Aziel, and Shemiramoth, and Jehiel, and Unni, and Eliab. And Maaseiah, and Benaiah. They were with psalteries (stringed instruments) on Alamoth (a high pitch)." },
+      { "n": 21, "text": "And Mattithiah, and Elipheleh, and Mikneiah, and Obededom, and Jeiel, and Azaziah. They were with harps on the Sheminith (a low pitch) to excel (lead)." },
+      { "n": 22, "text": "And Chenaniah, chief of the Levites, was for song. He instructed (taught) about the song, because he was skilful." },
+      { "n": 23, "text": "And Berechiah and Elkanah were doorkeepers for the ark (holy box)." },
+      { "n": 24, "text": "And Shebaniah, and Jehoshaphat, and Nethaneel, and Amasai, were priests. Zechariah, and Benaiah, and Eliezer, were priests too. They did blow with the trumpets before the ark (holy box) of God. And Obededom and Jehiah were doorkeepers for the ark." },
+      { "n": 25, "text": "So David went with joy. The elders of Israel and the captains over thousands went too. They went to bring up the ark (holy box) of the agreement of the LORD. They brought it out of the house of Obededom." },
+      { "n": 26, "text": "And it came to pass, when God helped the Levites that bare (carried) the ark (holy box): It was the ark of the agreement of the LORD. Then they offered 7 bullocks (young bulls) and 7 rams." },
+      { "n": 27, "text": "And David was clothed with a robe of fine linen. So were all the Levites that bare (carried) the ark (holy box), and the singers. So was Chenaniah the master of the song with the singers. David also had upon him an ephod (priest's vest) of linen." },
+      { "n": 28, "text": "Thus all Israel brought up the ark (holy box) of the LORD's agreement with shouting. They brought it with sound of the cornet (horn), and with trumpets, and with cymbals. They made a noise with psalteries (stringed instruments) and harps." },
+      { "n": 29, "text": "As the ark (holy box) of the LORD's agreement came to the city of David: Michal the daughter of Saul looked out at a window. She saw king David dancing and playing. And she despised (looked down on) him in her heart." }
+    ]
   },
   "16": {
-    "verses": [
-      {
-        "n": 1,
-        "text": "They brought the ark of God and set it inside the tent that David had pitched for it. Then they offered burnt offerings and peace offerings before God."
-      },
-      {
-        "n": 2,
-        "text": "When David had finished offering the burnt offerings and the peace offerings, he blessed the people in the name of the LORD."
-      },
-      {
-        "n": 3,
-        "text": "He gave to every person in Israel, both men and women, a loaf of bread, a portion of meat, and a cake of raisins."
-      },
-      {
-        "n": 4,
-        "text": "David appointed some of the Levites to minister before the ark of the LORD, to make petition, to give thanks, and to praise the LORD, the God of Israel."
-      },
-      {
-        "n": 5,
-        "text": "Asaph was the chief, and next to him were Zechariah, Jeiel, Shemiramoth, Jehiel, Mattithiah, Eliab, Benaiah, and Obed-Edom. Jeiel played the harps and lyres, and Asaph sounded the cymbals."
-      },
-      {
-        "n": 6,
-        "text": "The priests Benaiah and Jahaziel blew the trumpets regularly before the ark of the covenant of God."
-      },
-      {
-        "n": 7,
-        "text": "That day David first appointed that thanks be given to the LORD, through Asaph and his relatives, in this song:"
-      },
-      {
-        "n": 8,
-        "text": "Give thanks to the LORD, call on his name; make known his deeds among the peoples."
-      },
-      {
-        "n": 9,
-        "text": "Sing to him, sing praises to him; tell of all his wonderful deeds."
-      },
-      {
-        "n": 10,
-        "text": "Glory in his holy name; let the hearts of those who seek the LORD rejoice."
-      },
-      {
-        "n": 11,
-        "text": "Seek the LORD and his strength; seek his face always."
-      },
-      {
-        "n": 12,
-        "text": "Remember the wonders he has done, his miracles, and the judgments he has spoken,"
-      },
-      {
-        "n": 13,
-        "text": "You descendants of Israel his servant, you children of Jacob, his chosen ones."
-      },
-      {
-        "n": 14,
-        "text": "He is the LORD our God; his judgments cover the whole earth."
-      },
-      {
-        "n": 15,
-        "text": "Remember his covenant always, the word he commanded, for a thousand generations —"
-      },
-      {
-        "n": 16,
-        "text": "The covenant he made with Abraham, and his oath to Isaac."
-      },
-      {
-        "n": 17,
-        "text": "He confirmed it to Jacob as a decree, to Israel as an everlasting covenant,"
-      },
-      {
-        "n": 18,
-        "text": "Saying: To you I will give the land of Canaan as the portion of your inheritance."
-      },
-      {
-        "n": 19,
-        "text": "When they were few in number, only a handful, strangers in the land,"
-      },
-      {
-        "n": 20,
-        "text": "They wandered from nation to nation, from one kingdom to another."
-      },
-      {
-        "n": 21,
-        "text": "He let no one oppress them; for their sake he warned kings,"
-      },
-      {
-        "n": 22,
-        "text": "Saying: Do not touch my anointed ones; do my prophets no harm."
-      },
-      {
-        "n": 23,
-        "text": "Sing to the LORD, all the earth; proclaim his salvation day after day."
-      },
-      {
-        "n": 24,
-        "text": "Declare his glory among the nations, his wonderful deeds among all peoples."
-      },
-      {
-        "n": 25,
-        "text": "For the LORD is great and greatly to be praised; he is to be feared above all gods."
-      },
-      {
-        "n": 26,
-        "text": "For all the gods of the peoples are idols, but the LORD made the heavens."
-      },
-      {
-        "n": 27,
-        "text": "Splendor and majesty are before him; strength and joy are in his dwelling place."
-      },
-      {
-        "n": 28,
-        "text": "Ascribe to the LORD, all you families of the peoples, ascribe to the LORD glory and strength."
-      },
-      {
-        "n": 29,
-        "text": "Ascribe to the LORD the glory due his name; bring an offering and come before him. Worship the LORD in the splendor of his holiness."
-      },
-      {
-        "n": 30,
-        "text": "Tremble before him, all the earth. The world stands firm; it cannot be shaken."
-      },
-      {
-        "n": 31,
-        "text": "Let the heavens rejoice, let the earth be glad; let them say among the nations: The LORD reigns!"
-      },
-      {
-        "n": 32,
-        "text": "Let the sea roar, and everything in it; let the fields rejoice, and everything in them."
-      },
-      {
-        "n": 33,
-        "text": "Then the trees of the forest will sing for joy before the LORD, because he comes to judge the earth."
-      },
-      {
-        "n": 34,
-        "text": "Give thanks to the LORD, for he is good; his faithful love endures forever."
-      },
-      {
-        "n": 35,
-        "text": "Say: Save us, God our Savior. Gather us together and rescue us from the nations, so that we may give thanks to your holy name and glory in your praise."
-      },
-      {
-        "n": 36,
-        "text": "Praise be to the LORD, the God of Israel, from everlasting to everlasting. Then all the people said, Amen, and praised the LORD."
-      },
-      {
-        "n": 37,
-        "text": "David left Asaph and his relatives there before the ark of the covenant of the LORD, to minister regularly before the ark, according to each day's requirements."
-      },
-      {
-        "n": 38,
-        "text": "He also left Obed-Edom and his sixty-eight relatives to serve with them. Obed-Edom son of Jeduthun, and Hosah, were gatekeepers."
-      },
-      {
-        "n": 39,
-        "text": "David left the priest Zadok and his fellow priests before the tabernacle of the LORD at the high place in Gibeon,"
-      },
-      {
-        "n": 40,
-        "text": "To offer burnt offerings to the LORD on the altar of burnt offering regularly, morning and evening, following everything written in the Law of the LORD, which he had commanded Israel to keep."
-      },
-      {
-        "n": 41,
-        "text": "With them were Heman and Jeduthun, and the rest chosen and appointed by name to give thanks to the LORD, because his faithful love endures forever."
-      },
-      {
-        "n": 42,
-        "text": "Heman and Jeduthun were in charge of the trumpets and cymbals for the musicians and the instruments used for sacred song. The sons of Jeduthun were stationed at the gate."
-      },
-      {
-        "n": 43,
-        "text": "Then all the people went home, each to his own house, and David went home to bless his own household."
-      }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-16/",
     "status": "published",
     "generated": true,
-    "source": "Drafted from the public-domain King James Version, checked verse-by-verse against the Hebrew text (Strong's Concordance / Blue Letter Bible) for word accuracy. This chapter records the ark's arrival in Jerusalem and David's great psalm of thanksgiving (v8-36), which closely parallels Psalms 105, 96, and 106 -- rendered consistently with those psalms as already published elsewhere on this site."
+    "source": "Rewritten 2026-11-30 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that changed KJV wording and names, e.g. 'fell dead' for 'fell down slain' and 'Malki-Shua' for 'Malchishua'), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, and no sentence over 14 words. Compared verse by verse against the KJV. V8-36 is David's psalm of thanks, kept close to the KJV. V22 keeps Touch not mine anointed. Covenant is written as agreement, as elsewhere on the site.",
+    "sourceUrl": "https://kjvdeaf.com/old-testament/1-chronicles/1-chronicles-chapter-16/",
+    "videos": [],
+    "verses": [
+      { "n": 1, "text": "So they brought the ark (holy box) of God. They set it in the middle of the tent. David had pitched (set up) the tent for it. And they offered burnt sacrifices and peace offerings before God." },
+      { "n": 2, "text": "David finished offering the burnt offerings and the peace offerings. Then he blessed the people. He blessed them in the name of the LORD." },
+      { "n": 3, "text": "And he dealt (gave out) to every one of Israel, both man and woman. He gave every one a loaf of bread, and a good piece of flesh (meat). And to every one he gave a flagon (jug) of wine." },
+      { "n": 4, "text": "He appointed some of the Levites to minister (serve) before the ark (holy box) of the LORD. They were to record, and to thank and praise the LORD God of Israel:" },
+      { "n": 5, "text": "Asaph the chief, and next to him Zechariah, Jeiel, and Shemiramoth, and Jehiel. And Mattithiah, and Eliab, and Benaiah, and Obededom. And Jeiel was with psalteries (stringed instruments) and with harps. But Asaph made a sound with cymbals." },
+      { "n": 6, "text": "Benaiah also and Jahaziel the priests were there with trumpets. They were continually before the ark (holy box) of the agreement of God." },
+      { "n": 7, "text": "Then on that day David delivered (gave) first this psalm to thank the LORD. He gave it into the hand of Asaph and his brethren (relatives)." },
+      { "n": 8, "text": "Give thanks to the LORD, call upon His name. Make known His deeds among the people." },
+      { "n": 9, "text": "Sing to Him, sing psalms to Him. Talk of all His wondrous (amazing) works." },
+      { "n": 10, "text": "Glory in His holy name. Let the heart of them rejoice that seek the LORD." },
+      { "n": 11, "text": "Seek the LORD and His strength. Seek His face continually (always)." },
+      { "n": 12, "text": "Remember His marvellous (wonderful) works that He has done. Remember His wonders, and the judgments of His mouth," },
+      { "n": 13, "text": "O you seed (children) of Israel His servant, you children of Jacob, His chosen ones." },
+      { "n": 14, "text": "He is the LORD our God. His judgments are in all the earth." },
+      { "n": 15, "text": "Be mindful (remember) always of His agreement. Remember the word which He commanded to 1,000 generations." },
+      { "n": 16, "text": "It is the agreement which He made with Abraham, and His oath to Isaac." },
+      { "n": 17, "text": "And He has confirmed the same to Jacob for a law. He confirmed it to Israel for an everlasting agreement," },
+      { "n": 18, "text": "Saying: To you will I give the land of Canaan, the lot (portion) of your inheritance (family land)." },
+      { "n": 19, "text": "It was when you were but few, even a few, and strangers in it." },
+      { "n": 20, "text": "And when they went from nation to nation, from one kingdom to another people," },
+      { "n": 21, "text": "He suffered (allowed) no man to do them wrong. Yes, He reproved (scolded) kings for their sakes," },
+      { "n": 22, "text": "Saying: Touch not My anointed (chosen ones), and do My prophets no harm." },
+      { "n": 23, "text": "Sing to the LORD, all the earth. Show forth (out) His salvation from day to day." },
+      { "n": 24, "text": "Declare His glory among the heathen (nations), His marvellous (wonderful) works among all nations." },
+      { "n": 25, "text": "For great is the LORD, and greatly to be praised. He also is to be feared above all gods." },
+      { "n": 26, "text": "For all the gods of the people are idols. But the LORD made the heavens." },
+      { "n": 27, "text": "Glory and honour are in His presence. Strength and gladness are in His place." },
+      { "n": 28, "text": "Give to the LORD, you kindreds (families) of the people. Give to the LORD glory and strength." },
+      { "n": 29, "text": "Give to the LORD the glory due to His name. Bring an offering, and come before Him. Worship the LORD in the beauty of holiness." },
+      { "n": 30, "text": "Fear before Him, all the earth. The world also shall be stable, that it be not moved." },
+      { "n": 31, "text": "Let the heavens be glad, and let the earth rejoice. And let men say among the nations: The LORD reigns." },
+      { "n": 32, "text": "Let the sea roar, and the fulness of it. Let the fields rejoice, and all that is in them." },
+      { "n": 33, "text": "Then shall the trees of the wood (forest) sing out at the LORD's presence. For He comes to judge the earth." },
+      { "n": 34, "text": "O give thanks to the LORD, for He is good. For His mercy endures for ever." },
+      { "n": 35, "text": "And say: Save us, O God of our salvation. Gather us together, and deliver (rescue) us from the heathen (nations). So we may give thanks to Your holy name, and glory in Your praise." },
+      { "n": 36, "text": "Blessed be the LORD God of Israel for ever and ever. And all the people said: Amen. And they praised the LORD." },
+      { "n": 37, "text": "So David left Asaph and his brethren (relatives) there before the ark (holy box). It was the ark of the agreement of the LORD. They were to minister (serve) before the ark continually (always). They did as every day's work required," },
+      { "n": 38, "text": "And Obededom with their brethren (relatives), threescore and eight (68). Obededom also the son of Jeduthun and Hosah were to be porters (gatekeepers)," },
+      { "n": 39, "text": "And Zadok the priest and his brethren (relatives) the priests were there. They were before the tabernacle (tent) of the LORD. It was in the high place that was at Gibeon." },
+      { "n": 40, "text": "They were there to offer burnt offerings to the LORD. They offered them on the altar of burnt offering. They offered continually (always), morning and evening. They were to do all that is written in the law of the LORD. He commanded it to Israel." },
+      { "n": 41, "text": "And with them were Heman and Jeduthun, and the rest that were chosen. They were expressed (named) by name, to give thanks to the LORD. For His mercy endures for ever." },
+      { "n": 42, "text": "And with them Heman and Jeduthun had trumpets and cymbals. These were for those that should make a sound. They had musical instruments of God. And the sons of Jeduthun were porters (gatekeepers)." },
+      { "n": 43, "text": "And all the people departed (went) every man to his house. And David returned to bless his house (family)." }
+    ]
   }
 }
