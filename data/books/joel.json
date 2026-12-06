@@ -1,30 +1,30 @@
 {
   "1": {
-    "status": "needs-review",
+    "status": "published",
     "verses": [
       {"n": 1, "text": "The word of the LORD came to Joel the son of Pethuel."},
-      {"n": 2, "text": "Hear this, you old men. Give ear (listen), all you inhabitants (people) of the land. Has this been in your days? Has it been even in the days of your fathers?"},
-      {"n": 3, "text": "Tell your children of it. Let your children tell their children. Let their children tell another generation."},
-      {"n": 4, "text": "What the palmerworm (chewing locust) has left, the locust has eaten. What the locust has left, the cankerworm (young locust) has eaten. What the cankerworm (young locust) has left, the caterpiller (stripping locust) has eaten."},
-      {"n": 5, "text": "Awake, you drunkards, and weep. Howl, all you drinkers of wine, because of the new wine. For it is cut off from your mouth."},
-      {"n": 6, "text": "For a nation has come up upon My land. It is strong, and without number. Its teeth are the teeth of a lion. He has the cheek teeth (jaw teeth) of a great lion."},
-      {"n": 7, "text": "He has laid My vine waste (ruined). He has barked (stripped) My fig tree. He has made it clean bare, and cast it away. Its branches are made white."},
+      {"n": 2, "text": "Hear this, you old men. Give ear (listen), all you inhabitants (people) of the land. Has this plague happened in your days? Has it happened even in the days of your fathers?"},
+      {"n": 3, "text": "Tell your children of this plague. Let your children tell their children. Let their children tell another generation."},
+      {"n": 4, "text": "What the palmerworm (chewing locust) has left, the locust has eaten. What the locust has left, the cankerworm (young locust) has eaten. What the cankerworm (young locust) has left, the caterpillar (stripping locust) has eaten."},
+      {"n": 5, "text": "Awake, you drunkards, and weep. Howl, all you drinkers of wine, because of the new wine. For the new wine is cut off from your mouth."},
+      {"n": 6, "text": "For a nation has come up upon My land. It is strong, and without number. That nation's teeth are the teeth of a lion. That nation has the cheek teeth (jaw teeth) of a great lion."},
+      {"n": 7, "text": "That nation has laid My vine waste (ruined). That nation has barked (stripped) My fig tree. That nation has made My fig tree clean bare, and cast it away. The fig tree's branches are made white."},
       {"n": 8, "text": "Lament (weep) like a virgin girded (dressed) with sackcloth (rough mourning cloth). She weeps for the husband of her youth."},
       {"n": 9, "text": "The meat offering (grain offering) and drink offering are cut off. They are cut off from the LORD's house. The priests, the LORD's ministers (servants), mourn."},
-      {"n": 10, "text": "The field is wasted. The land mourns. For the corn (grain) is wasted. The new wine is dried up. The oil languishes (fails)."},
+      {"n": 10, "text": "The field is wasted (ruined). The land mourns. For the corn (grain) is wasted. The new wine is dried up. The oil languishes (fails)."},
       {"n": 11, "text": "Be ashamed, O you husbandmen (farmers). Howl, O you vinedressers (grape growers), for the wheat and for the barley. For the harvest of the field has perished (is lost)."},
       {"n": 12, "text": "The vine is dried up. The fig tree languishes (fails). The pomegranate tree, the palm tree, and the apple tree are withered. All the trees of the field are withered. For joy is withered away from the sons of men."},
       {"n": 13, "text": "Gird (dress) yourselves, and lament (weep), you priests. Howl, you ministers (servants) of the altar. Come, lie all night in sackcloth (rough mourning cloth), you ministers (servants) of my God. For the meat offering (grain offering) and drink offering are withholden (kept back). They are kept from the house of your God."},
-      {"n": 14, "text": "Sanctify (set apart) a fast. Call a solemn (holy) assembly. Gather the elders and all the inhabitants (people) of the land. Gather them into the house of the LORD your God. And cry to the LORD."},
-      {"n": 15, "text": "Alas (oh no) for the day! For the day of the LORD is at hand (near). It shall come as a destruction from the Almighty."},
+      {"n": 14, "text": "Sanctify (set apart) a fast. Call a solemn (holy) assembly. Gather the elders and all the inhabitants (people) of the land. Gather the elders and the people into the house of the LORD your God. And cry to the LORD."},
+      {"n": 15, "text": "Alas (oh no) for the day. For the day of the LORD is at hand (near). It shall come as a destruction from the Almighty."},
       {"n": 16, "text": "Is not the meat (food) cut off before our eyes? Yes, joy and gladness are cut off from the house of our God."},
-      {"n": 17, "text": "The seed is rotten under their clods (lumps of dirt). The garners (storehouses) are laid desolate (empty). The barns are broken down. For the corn (grain) is withered."},
-      {"n": 18, "text": "How the beasts groan! The herds of cattle are perplexed (confused), because they have no pasture. Yes, the flocks of sheep are made desolate (ruined)."},
+      {"n": 17, "text": "The seed is rotten under the clods (lumps of dirt). The garners (storehouses) are laid desolate (empty). The barns are broken down. For the corn (grain) is withered."},
+      {"n": 18, "text": "How the beasts groan. The herds of cattle are perplexed (confused), because they have no pasture. Yes, the flocks of sheep are made desolate (ruined)."},
       {"n": 19, "text": "O LORD, I will cry to You. For the fire has devoured (eaten up) the pastures of the wilderness. The flame has burned all the trees of the field."},
       {"n": 20, "text": "The beasts of the field also cry to You. For the rivers of waters are dried up. The fire has devoured (eaten up) the pastures of the wilderness."}
     ],
     "generated": true,
-    "source": "Drafted 2026-12-05 from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level: sentences of 14 words or fewer, hard KJV words explained in parentheses every time they appear, and divine pronouns capitalized. Draft: needs review."
+    "source": "Drafted 2026-12-05 from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level: sentences of 14 words or fewer, hard KJV words explained in parentheses every time they appear, and divine pronouns capitalized. Reviewed 2026-12-06 against the editorial guidelines: unclear pronouns replaced with the nouns they mean, no exclamation points, caterpillar spelling, and wasted (ruined) in v10."
   },
   "2": {
     "status": "needs-review",
