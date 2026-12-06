@@ -1,4 +1,45 @@
 {
+  "1": {
+    "status": "needs-review",
+    "verses": [
+      {"n": 1, "text": "Now the word of the LORD came to Jonah the son of Amittai, saying:"},
+      {"n": 2, "text": "Arise (get up), go to Nineveh, that great city. Cry against it. For their wickedness has come up before Me."},
+      {"n": 3, "text": "But Jonah rose up to flee to Tarshish from the presence of the LORD. He went down to Joppa. He found a ship going to Tarshish. So he paid the fare, and went down into it. He went with them to Tarshish, from the presence of the LORD."},
+      {"n": 4, "text": "But the LORD sent out a great wind into the sea. There was a mighty tempest (storm) in the sea. The ship was about to be broken."},
+      {"n": 5, "text": "Then the mariners (sailors) were afraid. Every man cried to his god. They cast forth the wares (cargo) in the ship into the sea, to lighten it. But Jonah had gone down into the sides of the ship. He lay there, and was fast asleep."},
+      {"n": 6, "text": "So the shipmaster (captain) came to him, and said to him: What do you mean, O sleeper? Arise (get up), call upon your God. Perhaps God will think upon us, so that we do not perish (die)."},
+      {"n": 7, "text": "They said every one to his fellow (friend): Come, let us cast lots (throw dice). Then we may know for whose cause this evil is upon us. So they cast lots (threw dice), and the lot fell upon Jonah."},
+      {"n": 8, "text": "Then they said to him: Tell us, we pray you, for whose cause this evil is upon us. What is your occupation (work)? Where do you come from? What is your country? Of what people are you?"},
+      {"n": 9, "text": "He said to them: I am a Hebrew. I fear the LORD, the God of heaven. He has made the sea and the dry land."},
+      {"n": 10, "text": "Then the men were exceedingly (very) afraid. They said to him: Why have you done this? For the men knew he fled from the presence of the LORD. He had told them."},
+      {"n": 11, "text": "Then they said to him: What shall we do to you, so the sea may be calm for us? For the sea wrought (grew rough), and was tempestuous (stormy)."},
+      {"n": 12, "text": "He said to them: Take me up, and cast me forth into the sea. Then the sea shall be calm for you. For I know that this great tempest (storm) is upon you for my sake."},
+      {"n": 13, "text": "Nevertheless (even so) the men rowed hard to bring it to the land. But they could not. For the sea wrought (grew rough), and was tempestuous (stormy) against them."},
+      {"n": 14, "text": "So they cried to the LORD, and said: We beseech (beg) You, O LORD, we beseech (beg) You. Do not let us perish (die) for this man's life. Do not lay innocent blood upon us. For You, O LORD, have done as it pleased You."},
+      {"n": 15, "text": "So they took up Jonah, and cast him forth into the sea. And the sea ceased (stopped) from her raging."},
+      {"n": 16, "text": "Then the men feared the LORD exceedingly (very much). They offered a sacrifice to the LORD, and made vows (promises)."},
+      {"n": 17, "text": "Now the LORD had prepared a great fish to swallow up Jonah. Jonah was in the belly of the fish 3 days and 3 nights."}
+    ],
+    "generated": true,
+    "source": "Drafted 2026-12-06 from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level: sentences of 14 words or fewer, hard KJV words explained in parentheses every time they appear, and divine pronouns capitalized. Draft: needs review."
+  },
+  "2": {
+    "status": "needs-review",
+    "verses": [
+      {"n": 1, "text": "Then Jonah prayed to the LORD his God out of the fish's belly."},
+      {"n": 2, "text": "He said: I cried to the LORD because of my affliction (trouble), and He heard me. Out of the belly of hell (the grave) I cried. And You heard my voice."},
+      {"n": 3, "text": "For You had cast me into the deep, in the middle of the seas. The floods compassed (surrounded) me. All Your billows (big waves) and Your waves passed over me."},
+      {"n": 4, "text": "Then I said: I am cast out of Your sight. Yet I will look again toward Your holy temple."},
+      {"n": 5, "text": "The waters compassed (surrounded) me, even to the soul. The depth closed me all around. The weeds were wrapped around my head."},
+      {"n": 6, "text": "I went down to the bottoms of the mountains. The earth with her bars was around me forever. Yet You have brought up my life from corruption (the pit), O LORD my God."},
+      {"n": 7, "text": "When my soul fainted within me, I remembered the LORD. My prayer came in to You, into Your holy temple."},
+      {"n": 8, "text": "Those who observe (follow) lying vanities (empty idols) forsake (leave) their own mercy."},
+      {"n": 9, "text": "But I will sacrifice to You with the voice of thanksgiving. I will pay what I have vowed (promised). Salvation is of the LORD."},
+      {"n": 10, "text": "And the LORD spoke to the fish. It vomited out Jonah upon the dry land."}
+    ],
+    "generated": true,
+    "source": "Drafted 2026-12-06 from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level: sentences of 14 words or fewer, hard KJV words explained in parentheses every time they appear, and divine pronouns capitalized. Draft: needs review."
+  },
   "3": {
     "status": "published",
     "generated": true,
