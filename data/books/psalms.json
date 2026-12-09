@@ -7230,6 +7230,88 @@
     "generated": true,
     "source": "Drafted from the public-domain King James Version. Revised 2026-11-22 to stay close to the KJV wording, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses and divine pronouns capitalized. Selah is written 'Selah (pause and think).'"
   },
+  "123": {
+    "status": "needs-review",
+    "generated": true,
+    "source": "Drafted 2026-12-09 fresh from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, divine pronouns capitalized, and no sentence over 14 words. Selah is written 'Selah (pause and think).'",
+    "verses": [
+      { "n": 1, "text": "To You I lift up my eyes, O You who dwell (live) in the heavens." },
+      { "n": 2, "text": "Look, as the eyes of servants look to the hand of their masters. As the eyes of a maiden (servant girl) look to the hand of her mistress. So our eyes wait on the LORD our God. They wait until He has mercy on us." },
+      { "n": 3, "text": "Have mercy on us, O LORD, have mercy on us. For we are exceedingly filled with contempt (scorn)." },
+      { "n": 4, "text": "Our soul is exceedingly filled with the scorning of those who are at ease. It is filled with the contempt (scorn) of the proud." }
+    ],
+    "videos": []
+  },
+  "124": {
+    "status": "needs-review",
+    "generated": true,
+    "source": "Drafted 2026-12-09 fresh from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, divine pronouns capitalized, and no sentence over 14 words. Selah is written 'Selah (pause and think).'",
+    "verses": [
+      { "n": 1, "text": "Now may Israel say: If it had not been the LORD who was on our side," },
+      { "n": 2, "text": "Men rose up against us. If it had not been the LORD who was on our side," },
+      { "n": 3, "text": "Then they had swallowed us up quick (alive), when their wrath (anger) was kindled (burned) against us." },
+      { "n": 4, "text": "Then the waters had overwhelmed us. The stream had gone over our soul." },
+      { "n": 5, "text": "Then the proud waters had gone over our soul." },
+      { "n": 6, "text": "Blessed be the LORD. He has not given us as a prey to their teeth." },
+      { "n": 7, "text": "Our soul has escaped as a bird out of the snare (trap) of the fowlers (bird hunters). The snare (trap) is broken, and we have escaped." },
+      { "n": 8, "text": "Our help is in the name of the LORD, who made heaven and earth." }
+    ],
+    "videos": []
+  },
+  "125": {
+    "status": "needs-review",
+    "generated": true,
+    "source": "Drafted 2026-12-09 fresh from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, divine pronouns capitalized, and no sentence over 14 words. Selah is written 'Selah (pause and think).'",
+    "verses": [
+      { "n": 1, "text": "Those who trust in the LORD will be as mount Zion. It cannot be removed, but abides (stays) forever." },
+      { "n": 2, "text": "The mountains are all around Jerusalem. So the LORD is all around His people from this time forth, even forever." },
+      { "n": 3, "text": "The rod of the wicked will not rest on the lot (land) of the righteous (people right with God). Otherwise the righteous (people right with God) might put forth their hands to iniquity (sin)." },
+      { "n": 4, "text": "Do good, O LORD, to those who are good. Do good to those who are upright (honest) in their hearts." },
+      { "n": 5, "text": "Some turn aside to their crooked ways. The LORD will lead them forth with the workers of iniquity (sin). But peace will be on Israel." }
+    ],
+    "videos": []
+  },
+  "126": {
+    "status": "needs-review",
+    "generated": true,
+    "source": "Drafted 2026-12-09 fresh from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, divine pronouns capitalized, and no sentence over 14 words. Selah is written 'Selah (pause and think).'",
+    "verses": [
+      { "n": 1, "text": "The LORD turned again the captivity (captives) of Zion. Then we were like those who dream." },
+      { "n": 2, "text": "Then our mouth was filled with laughter, and our tongue with singing. Then they said among the heathen (people who are not Jews): The LORD has done great things for them." },
+      { "n": 3, "text": "The LORD has done great things for us. So we are glad." },
+      { "n": 4, "text": "Turn again our captivity (captives), O LORD, as the streams in the south." },
+      { "n": 5, "text": "Those who sow in tears will reap in joy." },
+      { "n": 6, "text": "He who goes forth and weeps, bearing precious seed, will doubtless come again. He will come again with rejoicing, bringing his sheaves (bundles of grain) with him." }
+    ],
+    "videos": []
+  },
+  "127": {
+    "status": "needs-review",
+    "generated": true,
+    "source": "Drafted 2026-12-09 fresh from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, divine pronouns capitalized, and no sentence over 14 words. Selah is written 'Selah (pause and think).'",
+    "verses": [
+      { "n": 1, "text": "Except the LORD build the house, those who build it labor in vain (for nothing). Except the LORD keep the city, the watchman wakes but in vain (for nothing)." },
+      { "n": 2, "text": "It is vain (useless) for you to rise up early, and to sit up late. It is vain to eat the bread of sorrows. For so He gives His beloved sleep." },
+      { "n": 3, "text": "Look, children are an heritage (gift) of the LORD. The fruit of the womb is His reward." },
+      { "n": 4, "text": "Children of the youth are like arrows in the hand of a mighty man." },
+      { "n": 5, "text": "Happy is the man who has his quiver (arrow holder) full of them. They will not be ashamed. But they will speak with the enemies in the gate." }
+    ],
+    "videos": []
+  },
+  "128": {
+    "status": "needs-review",
+    "generated": true,
+    "source": "Drafted 2026-12-09 fresh from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, divine pronouns capitalized, and no sentence over 14 words. Selah is written 'Selah (pause and think).'",
+    "verses": [
+      { "n": 1, "text": "Blessed is every one who fears the LORD, who walks in His ways." },
+      { "n": 2, "text": "For you will eat the labor of your hands. You will be happy, and it will be well with you." },
+      { "n": 3, "text": "Your wife will be as a fruitful vine by the sides of your house. Your children will be like olive plants around your table." },
+      { "n": 4, "text": "Look, this is how the man will be blessed who fears the LORD." },
+      { "n": 5, "text": "The LORD will bless you out of Zion. You will see the good of Jerusalem all the days of your life." },
+      { "n": 6, "text": "Yes, you will see your children's children, and peace on Israel." }
+    ],
+    "videos": []
+  },
   "137": {
     "verses": [
       {
