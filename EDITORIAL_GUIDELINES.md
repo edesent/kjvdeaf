@@ -108,7 +108,7 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
   - dissimulation (pretending); fervent (on fire); hospitality (welcoming strangers)
   - avenge (pay back); vengeance (paying back)
   - election (choosing)
-  - remnant (a small part)
+  - remnant (people still left) -- STANDARD FOR EVERY BOOK from 2026-12-12, chosen with ASL in mind: "still" keeps "left" from being read as the direction or as "went away." Replaces the older "(a small part)," "(rest)," "(the rest)" and "(last ones left)"; books done before this date switch over in a later sweep
   - Lord of Sabaoth (the Lord of all armies)
   - concluded (shut up) -- Romans 11:32
   - slumber (sleepiness)
