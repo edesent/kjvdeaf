@@ -212,12 +212,22 @@ export function ChapterReader({
 
       {!hide && verses.length > 0 ? (
         <div className="scripture">
-          {verses.map((v) => (
-            <p key={v.n} id={`v${v.n}`}>
-              <span className="v">{v.n}</span>
-              {v.text}
-            </p>
-          ))}
+          {verses.map((v) => {
+            const heading = sectionHeading(bookName, chapter, v.n);
+            return (
+              <Fragment key={v.n}>
+                {heading && (
+                  <h3 className="mb-2 mt-6 font-sans text-[13px] font-semibold uppercase tracking-wide text-accent">
+                    {heading}
+                  </h3>
+                )}
+                <p id={`v${v.n}`}>
+                  <span className="v">{v.n}</span>
+                  {v.text}
+                </p>
+              </Fragment>
+            );
+          })}
         </div>
       ) : (
         <div className="rounded-xl border border-dashed border-line px-5 py-10 text-center">
