@@ -212,7 +212,7 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
   - repented (changed his mind) -- Matthew 21:29; harlots (prostitutes); hedged (fenced); winepress (place to crush grapes); let it out (rented it); husbandmen (farmers)
   - reverence (respect); heir (the one who will own it all); slew (killed); render (give); head of the corner (the most important stone); sought (tried)
   - marriage (wedding feast) -- Matthew 22; bidden / bid (invited / invite); fatlings (fattened animals); made light of it (did not care); merchandise (business)
-  - remnant (the rest); entreated them spitefully (treated them cruelly); highways (main roads); furnished (filled); bind (tie) -- of a person
+  - remnant (people still left -- see the standard above; was "the rest"); entreated them spitefully (treated them cruelly); highways (main roads); furnished (filled); bind (tie) -- of a person
   - took counsel (made plans); entangle (trap); Herodians (followers of King Herod); regard not the person of men (do not favor anyone); penny (a coin worth a day's pay) -- Matthew 22:19
   - image (picture); superscription (writing); resurrection (rising from the dead); seed (children); deceased (died); issue (children); err (are wrong)
   - lawyer (expert in God's law); hang (depend); in spirit (moved by the Spirit); footstool (a place to rest Your feet); durst (dared)
