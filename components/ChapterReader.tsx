@@ -1,9 +1,22 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { useDrafts } from "./DraftsProvider";
 import { StatusBanner } from "./StatusBanner";
 import type { Verse, ChapterStatus } from "@/lib/bible";
+
+// Psalm 119 has 22 sections of 8 verses, one for each Hebrew letter (KJV spellings).
+const PSALM_119_LETTERS = [
+  "Aleph", "Beth", "Gimel", "Daleth", "He", "Vau", "Zain", "Cheth", "Teth", "Jod", "Caph",
+  "Lamed", "Mem", "Nun", "Samech", "Ain", "Pe", "Tzaddi", "Koph", "Resh", "Schin", "Tau",
+];
+
+function sectionHeading(bookName: string, chapter: number, n: number): string | null {
+  if (bookName !== "Psalms" || chapter !== 119 || (n - 1) % 8 !== 0) return null;
+  const i = (n - 1) / 8;
+  const name = PSALM_119_LETTERS[i];
+  return name ? `${name.toUpperCase()} (Hebrew letter ${i + 1})` : null;
+}
 
 type EditStatus = "published" | "needs-review";
 
