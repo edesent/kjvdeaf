@@ -6975,7 +6975,7 @@
   "119": {
     "status": "needs-review",
     "generated": true,
-    "source": "Drafted 2026-12-06 fresh from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, divine pronouns capitalized, and no sentence over 14 words. The Hebrew letter headings (Aleph, Beth and so on) are left out, as psalm titles are elsewhere on the site. Law words are explained the same way every time: statutes (laws), precepts (rules), testimonies (teachings), judgments (rulings).",
+    "source": "Drafted 2026-12-06 fresh from the public-domain King James Version, following the KJV's Hebrew text (Ben Chayyim Masoretic), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, divine pronouns capitalized, and no sentence over 14 words. The Hebrew letter headings (Aleph, Beth and so on) are shown by the site above every eighth verse. Law words are explained the same way every time: statutes (laws), precepts (rules), testimonies (teachings), judgments (rulings).",
     "verses": [
       { "n": 1, "text": "Blessed are the undefiled (pure) in the way. They walk in the law of the LORD." },
       { "n": 2, "text": "Blessed are those who keep His testimonies (teachings). They seek Him with the whole heart." },
