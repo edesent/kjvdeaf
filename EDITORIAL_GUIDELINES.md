@@ -307,8 +307,8 @@ Do NOT capitalize pronouns referring to ordinary people (Peter, Pilate, Herod, "
 - **Lord** (capital L only): a title for God or Jesus (Greek *Kyrios*). This is the normal NT usage -- "the Lord Jesus," "Lord, have mercy on me," etc.
 - **lord** (lowercase): an ordinary human master or authority -- a servant's master in a parable, or addressing a king/ruler as "my lord." Not a divine reference.
 
-## Gender-neutral language
-Convert generic "he/his/him" (referring to "anyone," "whoever," "a person," "a prophet," etc.) to gender-neutral phrasing ("that person," "they/their," or restructuring). Exception: gendered passages that are textually specific (e.g. husband/wife qualifications, "husband of one wife," household codes) stay gendered.
+## Generic "he/him" -- keep the KJV (replaces the old gender-neutral rule, 2026-12-13)
+The old rule that changed the KJV's generic "he/his/him" ("whoever... let him," "every one... his") into gender-neutral wording ("that person," "they/their") is **retired**. It broke the top rule (the KJV wins). Keep the KJV's "he/him/his" (e.g. Ezra 1:3 "His God be with him. And let him go up"). Do not use vague "that person" or "those people" as a stand-in for a pronoun. When a pronoun is unclear, name the real noun from the verse (the priests, the porters, Cyrus, the kinsman), never "that person."
 
 ## Capitalization
 Every verse must start with a capital letter, including continuation verses that begin mid-sentence in the KJV (e.g. "and," "who," "for").
