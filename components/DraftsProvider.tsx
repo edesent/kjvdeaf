@@ -7,9 +7,10 @@ const KEY = "kjvdeaf:showDrafts";
 interface DraftsCtx {
   showDrafts: boolean;
   setShowDrafts: (v: boolean) => void;
+  editor: boolean;
 }
 
-const Ctx = createContext<DraftsCtx>({ showDrafts: false, setShowDrafts: () => {} });
+const Ctx = createContext<DraftsCtx>({ showDrafts: false, setShowDrafts: () => {}, editor: false });
 
 export function useDrafts() {
   return useContext(Ctx);
@@ -17,13 +18,21 @@ export function useDrafts() {
 
 export function DraftsProvider({ children }: { children: React.ReactNode }) {
   // Default OFF — matches the server render, so no hydration mismatch.
-  const [showDrafts, setShow] = useState(false);
+  // Drafts are for signed-in editors only: the public never sees them.
+  const [pref, setShow] = useState(false);
+  const [editor, setEditor] = useState(false);
 
   useEffect(() => {
     try {
       if (localStorage.getItem(KEY) === "1") setShow(true);
     } catch {}
+    fetch("/api/auth/me", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : { editor: false }))
+      .then((d) => setEditor(!!d.editor))
+      .catch(() => setEditor(false));
   }, []);
+
+  const showDrafts = editor && pref;
 
   const setShowDrafts = (v: boolean) => {
     setShow(v);
@@ -32,7 +41,7 @@ export function DraftsProvider({ children }: { children: React.ReactNode }) {
     } catch {}
   };
 
-  return <Ctx.Provider value={{ showDrafts, setShowDrafts }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ showDrafts, setShowDrafts, editor }}>{children}</Ctx.Provider>;
 }
 
 export function DraftNote() {
@@ -48,7 +57,8 @@ export function DraftNote() {
 }
 
 export function DraftsToggle() {
-  const { showDrafts, setShowDrafts } = useDrafts();
+  const { showDrafts, setShowDrafts, editor } = useDrafts();
+  if (!editor) return null;
   return (
     <button
       type="button"
