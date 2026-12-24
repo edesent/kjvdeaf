@@ -1,5 +1,7 @@
 import data from "@/data/bible-data";
 import { BOOKS, BOOKS_BY_SLUG } from "@/lib/books";
+import { cookies } from "next/headers";
+import { SESSION_COOKIE, sessionEmail } from "@/lib/auth";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -57,7 +59,10 @@ function parseRef(q: string) {
 export async function GET(req: Request) {
   const url = new URL(req.url);
   const q = (url.searchParams.get("q") || "").trim();
-  const includeDrafts = url.searchParams.get("drafts") === "1";
+  // Drafts are only searchable by signed-in editors.
+  const wantDrafts = url.searchParams.get("drafts") === "1";
+  const jar = await cookies();
+  const includeDrafts = wantDrafts && !!(await sessionEmail(jar.get(SESSION_COOKIE)?.value));
   if (q.length < 2) return Response.json({ results: [], ref: null });
 
   const ref = parseRef(q);
