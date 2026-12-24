@@ -30,6 +30,7 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
   - archangel (chief angel)
   - falling away (many people turning away from God); son of perdition (one headed for destruction)
   - iniquity (twisted sin) / iniquities (twisted sins) -- Hebrew avon (crooked, twisted wrong with guilt); Greek anomia. Kept distinct from transgression and sin (decided 2026-12-23)
+  - sin (not doing God's will) -- Greek hamartia / Hebrew chata: missing the mark; even a "good" act outside God's will is sin (user's definition, 2026-12-23). Forms: sins (times of not doing God's will); verb sin (fail to do God's will) / sins (fails to do God's will) / sinned (failed to do God's will) / sinning (failing to do God's will); sinner (one who does not do God's will); sinners (people who do not do God's will); sinful (not doing God's will). Not added to "sin offering(s)" or the place name "wilderness of Sin", or where sin already sits inside another explanation
   - transgression (rebellion against God's law) / transgressions (rebellions against God's law) / transgress (rebel against God's law) / transgressed (rebelled against God's law) -- Hebrew pesha, Greek parabasis: willful breaking of God's law. Where a man's command is broken (Esther 3:3, Matthew 15:2-3), keep "(break)"
   - repentance (a change of heart)
   - quench (put out)
