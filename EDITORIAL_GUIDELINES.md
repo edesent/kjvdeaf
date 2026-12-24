@@ -129,7 +129,7 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
   - pinnacle (high point)
   - tempt (test) -- when God is the one tested
   - ministered to (served)
-  - synagogues (meeting houses)
+  - synagogue (Jewish house of prayer and Scripture teaching); synagogues (Jewish houses of prayer and Scripture teaching) -- from Greek synagoge (Strong's G4864, Blue Letter Bible): Jews gathered for prayer and hearing the Scriptures read and explained, and the building where they met. Replaces the old "(meeting houses)" (2026-12-23). Psalm 74:8 keeps "synagogues (meeting places)" because there the Hebrew is mo'ed, not the Greek word
   - devils (demons); lunatic (had seizures); palsy (could not move their bodies)
   - poor in spirit (humble before God); mourn (are very sad); meek (gentle)
   - revile (insult); savor (taste); bushel (basket); candlestick (lamp stand)
