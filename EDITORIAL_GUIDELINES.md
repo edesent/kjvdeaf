@@ -29,7 +29,8 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
   - sanctification (being made holy); sanctify (make holy)
   - archangel (chief angel)
   - falling away (many people turning away from God); son of perdition (one headed for destruction)
-  - iniquity (sin)
+  - iniquity (twisted sin) / iniquities (twisted sins) -- Hebrew avon (crooked, twisted wrong with guilt); Greek anomia. Kept distinct from transgression and sin (decided 2026-12-23)
+  - transgression (rebellion against God's law) / transgressions (rebellions against God's law) / transgress (rebel against God's law) / transgressed (rebelled against God's law) -- Hebrew pesha, Greek parabasis: willful breaking of God's law. Where a man's command is broken (Esther 3:3, Matthew 15:2-3), keep "(break)"
   - repentance (a change of heart)
   - quench (put out)
   - saints (holy people)
