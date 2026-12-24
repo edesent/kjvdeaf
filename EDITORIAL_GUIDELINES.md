@@ -43,7 +43,9 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
   - Gentiles (people who are not Jews)
   - bishop (church leader)
   - perdition (destruction)
-  - curse (God's punishment); cursed / accursed (punished by God); made a curse (took God's punishment) -- Galatians 3:13. Always explain it, so Deaf readers do not read "curse" as a swear word
+  - curse (God's punishment); cursed / accursed (punished by God); made a curse (took God's punishment) -- Galatians 3:13. Always explain it, so Deaf readers do not read "curse" as a swear word. In the Bible "cursed" is the opposite of "blessed". Explained by meaning in every verse (2026-12-24): God's curse = (punished by God) / (God's punishment) / (punish); people cursing someone = curse (wish bad on), curses (wishes bad on), cursed (wished bad on), cursing (words wishing bad on people); Job and Isaiah 8:21 cursing God or a day = (speak against); the ground = cursed (made hard to farm); "a curse" among nations (Jeremiah) = (example of disaster); oath-curses = Acts 23:12, 14 (an oath asking God to punish them if they failed), Peter = (call God's punishment on himself)
+  - reveal by meaning (2026-12-24, replaces "show" everywhere): God tells someone = revealed (made known) / reveal (make known); hidden or secret things come out = revealed (uncovered) / reveals (uncovers) / revealer (one who uncovers); appears for all to see = revealed (shown openly); a gossip = reveals (tells) secrets
+  - Explanation words must themselves be easy (2026-12-24): hypocrite (fake who pretends to be good); isles (lands by the sea); conceit (thinking too highly of himself); prudent (wise and careful); heritage (what is given to keep / God's own people / God's own land / family land); hold (strong safe place); captivity (prisoners taken away); groves (idols of the goddess Asherah); proverb (someone people make fun of). Never use hard words like "summon", "byword", "pretender", "coastlands" inside parentheses
   - contention (fighting)
   - moderation (gentle self-control)
   - of no reputation (nothing important)
