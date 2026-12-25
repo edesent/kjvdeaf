@@ -6,86 +6,314 @@
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "In the beginning was (already and always) the Word, and the Word was (already and always) with God, and the Word was (already and always) God." },
-      { "n": 2, "text": "The same was (already and always) in the beginning with God." },
-      { "n": 3, "text": "All things were made by Him. And without Him was not any thing made that was made." },
-      { "n": 4, "text": "In Him was life. And the life was the light of men." },
-      { "n": 5, "text": "And the light shines in darkness. And the darkness comprehended it not (did not understand it)." },
-      { "n": 6, "text": "There was a man sent from God, whose name was John." },
-      { "n": 7, "text": "The same came for a witness, to bear witness of the Light, that all men through him might believe." },
-      { "n": 8, "text": "John was not that Light, but was sent to bear witness of that Light." },
-      { "n": 9, "text": "That was the true Light, which lights every man that comes into the world." },
-      { "n": 10, "text": "He was in the world, and the world was made by Him, and the world did not know Him." },
-      { "n": 11, "text": "He came unto His own, and His own did not receive Him." },
-      { "n": 12, "text": "But as many as received Him, to them He gave power to become the sons of God, even (that is) to those who believe on His name." },
-      { "n": 13, "text": "They were born, not of blood, nor of the will (desire) of the flesh (a human father), nor of the will (desire) of man, but of God." },
-      { "n": 14, "text": "And the Word was made (became) flesh (a man), and dwelt (lived) among us. And we beheld (saw) His glory, the glory as of the only begotten (one and only) of the Father, full of grace and truth." },
-      { "n": 15, "text": "John bore witness of Him, and cried, saying: This was He of whom I spoke: He who comes after me is preferred (ranked) before me. For He was (already and always) before me." },
-      { "n": 16, "text": "And of His fulness have all we received, and grace for grace." },
-      { "n": 17, "text": "For the law was given by Moses, but grace and truth came by Jesus Christ." },
-      { "n": 18, "text": "No man has seen God at any time. The only begotten (one and only) Son, who is in the bosom (close to the heart) of the Father, He has declared (shown) Him." },
-      { "n": 19, "text": "And this is the record (witness) of John, when the Jews sent priests and Levites (temple helpers) from Jerusalem to ask him: Who are you?" },
-      { "n": 20, "text": "And John confessed (said openly), and did not deny, but confessed: I am not the Christ." },
-      { "n": 21, "text": "And they asked him: What then? Are you Elias (Elijah)? And he said: I am not. Are you that prophet? And he answered: No." },
-      { "n": 22, "text": "Then they said to him: Who are you? So we may give an answer to those who sent us. What do you say of yourself?" },
-      { "n": 23, "text": "John said: I am the voice of one crying in the wilderness (desert): Make straight the way of the Lord, as said the prophet Esaias (Isaiah)." },
-      { "n": 24, "text": "And those who were sent were of the Pharisees." },
-      { "n": 25, "text": "And they asked him, and said to him: Why do you baptize then, if you are not that Christ, nor Elias (Elijah), neither that prophet?" },
-      { "n": 26, "text": "John answered them, saying: I baptize with water. But there stands One among you, whom you do not know." },
-      { "n": 27, "text": "He it is, who coming after me is preferred (ranked) before me, whose shoe's latchet (sandal strap) I am not worthy to unloose (untie)." },
-      { "n": 28, "text": "These things were done in Bethabara beyond Jordan, where John was baptizing." },
-      { "n": 29, "text": "The next day John saw Jesus coming to him, and said: Look, the Lamb of God, who takes away the sin (not doing what God wants) of the world." },
-      { "n": 30, "text": "This is He of whom I said: After me comes a Man who is preferred (ranked) before me. For He was (already and always) before me." },
-      { "n": 31, "text": "And I did not know Him. But that He should be made manifest (shown) to Israel, therefore (because of this) am I come baptizing with water." },
-      { "n": 32, "text": "And John bore record (witness), saying: I saw the Spirit descending (coming down) from heaven like a dove, and it abode (stayed) upon Him." },
-      { "n": 33, "text": "And I did not know Him. But He who sent me to baptize with water, the same said to me: Upon whom you see the Spirit descending (coming down), and remaining on Him, the same is He who baptizes with the Holy Spirit." },
-      { "n": 34, "text": "And I saw, and bore record (witness) that this is the Son of God." },
-      { "n": 35, "text": "Again the next day after, John stood, and 2 of his disciples." },
-      { "n": 36, "text": "And looking upon Jesus as He walked, John said: Look, the Lamb of God." },
-      { "n": 37, "text": "And the 2 disciples heard him speak, and they followed Jesus." },
-      { "n": 38, "text": "Then Jesus turned, and saw them following, and said to them: What do you seek? They said to Him: Rabbi, which is to say, being interpreted, Master (Teacher), where do You dwell (live)?" },
-      { "n": 39, "text": "Jesus said to them: Come and see. They came and saw where He dwelt (lived), and abode (stayed) with Him that day. For it was about the tenth hour (4 in the afternoon)." },
-      { "n": 40, "text": "One of the 2 who heard John speak, and followed Jesus, was Andrew, Simon Peter's brother." },
-      { "n": 41, "text": "Andrew first found his own brother Simon, and said to him: We have found the Messias (Messiah), which is, being interpreted, the Christ." },
-      { "n": 42, "text": "And Andrew brought him to Jesus. And when Jesus beheld (looked at) him, He said: You are Simon the son of Jona. You will be called (named) Cephas, which is by interpretation, A stone." },
-      { "n": 43, "text": "The day following Jesus would go forth into Galilee, and found Philip, and said to him: Follow Me." },
-      { "n": 44, "text": "Now Philip was of Bethsaida, the city of Andrew and Peter." },
-      { "n": 45, "text": "Philip found Nathanael, and said to him: We have found Him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph." },
-      { "n": 46, "text": "And Nathanael said to him: Can there any good thing come out of Nazareth? Philip said to him: Come and see." },
-      { "n": 47, "text": "Jesus saw Nathanael coming to Him, and said of him: Look, an Israelite indeed, in whom is no guile (lying)." },
-      { "n": 48, "text": "Nathanael said to Him: From where do You know me? Jesus answered and said to him: Before Philip called (told to come) you, when you were under the fig tree, I saw you." },
-      { "n": 49, "text": "Nathanael answered and said to Him: Rabbi (Teacher), You are the Son of God. You are the King of Israel." },
-      { "n": 50, "text": "Jesus answered and said to him: Because I said to you, I saw you under the fig tree, do you believe? You will see greater things than these." },
-      { "n": 51, "text": "And Jesus said to him: Verily, verily (truly, truly), I say to you: Hereafter you will see heaven open, and the angels of God ascending (going up) and descending (coming down) upon the Son of man." }
+      {
+        "n": 1,
+        "text": "In the beginning was (already and always) the Word, and the Word was (already and always) with God, and the Word was (already and always) God."
+      },
+      {
+        "n": 2,
+        "text": "The same was (already and always) in the beginning with God."
+      },
+      {
+        "n": 3,
+        "text": "All things were made by Him. And without Him was not any thing made that was made."
+      },
+      {
+        "n": 4,
+        "text": "In Him was life. And the life was the light of men."
+      },
+      {
+        "n": 5,
+        "text": "And the light shines in darkness. And the darkness comprehended it not (did not understand it)."
+      },
+      {
+        "n": 6,
+        "text": "There was a man sent from God, whose name was John."
+      },
+      {
+        "n": 7,
+        "text": "The same came for a witness, to bear witness of the Light, that all men through him might believe."
+      },
+      {
+        "n": 8,
+        "text": "John was not that Light, but was sent to bear witness of that Light."
+      },
+      {
+        "n": 9,
+        "text": "That was the true Light, which lights every man that comes into the world."
+      },
+      {
+        "n": 10,
+        "text": "He was in the world, and the world was made by Him, and the world did not know Him."
+      },
+      {
+        "n": 11,
+        "text": "He came unto His own, and His own did not receive Him."
+      },
+      {
+        "n": 12,
+        "text": "But as many as received Him, to them He gave power to become the sons of God, even (that is) to those who believe on His name."
+      },
+      {
+        "n": 13,
+        "text": "They were born, not of blood, nor of the will (desire) of the flesh (a human father), nor of the will (desire) of man, but of God."
+      },
+      {
+        "n": 14,
+        "text": "And the Word was made (became) flesh (a man), and dwelt (lived) among us. And we beheld (saw) His glory, the glory as of the only begotten (one and only) of the Father, full of grace and truth."
+      },
+      {
+        "n": 15,
+        "text": "John bore witness of Him, and cried, saying: This was He of whom I spoke: He who comes after me is preferred (ranked) before me. For He was (already and always) before me."
+      },
+      {
+        "n": 16,
+        "text": "And of His fulness have all we received, and grace for grace."
+      },
+      {
+        "n": 17,
+        "text": "For the law was given by Moses, but grace and truth came by Jesus Christ."
+      },
+      {
+        "n": 18,
+        "text": "No man has seen God at any time. The only begotten (one and only) Son, who is in the bosom (close to the heart) of the Father, He has declared (shown) Him."
+      },
+      {
+        "n": 19,
+        "text": "And this is the record (witness) of John, when the Jews sent priests and Levites (temple helpers) from Jerusalem to ask him: Who are thou (you)?"
+      },
+      {
+        "n": 20,
+        "text": "And John confessed (said openly), and did not deny, but confessed: I am not the Christ."
+      },
+      {
+        "n": 21,
+        "text": "And they asked him: What then? Are thou (you) Elias (Elijah)? And he said: I am not. Are thou (you) that prophet? And he answered: No."
+      },
+      {
+        "n": 22,
+        "text": "Then they said to him: Who are thou (you)? So we may give an answer to those who sent us. What do thou (you) say of thyself (yourself)?"
+      },
+      {
+        "n": 23,
+        "text": "John said: I am the voice of one crying in the wilderness (desert): Make straight the way of the Lord, as said the prophet Esaias (Isaiah)."
+      },
+      {
+        "n": 24,
+        "text": "And those who were sent were of the Pharisees."
+      },
+      {
+        "n": 25,
+        "text": "And they asked him, and said to him: Why do thou (you) baptize then, if thou (you) are not that Christ, nor Elias (Elijah), neither that prophet?"
+      },
+      {
+        "n": 26,
+        "text": "John answered them, saying: I baptize with water. But there stands One among you, whom ye (you all) do not know."
+      },
+      {
+        "n": 27,
+        "text": "He it is, who coming after me is preferred (ranked) before me, whose shoe's latchet (sandal strap) I am not worthy to unloose (untie)."
+      },
+      {
+        "n": 28,
+        "text": "These things were done in Bethabara beyond Jordan, where John was baptizing."
+      },
+      {
+        "n": 29,
+        "text": "The next day John saw Jesus coming to him, and said: Look, the Lamb of God, who takes away the sin (not doing what God wants) of the world."
+      },
+      {
+        "n": 30,
+        "text": "This is He of whom I said: After me comes a Man who is preferred (ranked) before me. For He was (already and always) before me."
+      },
+      {
+        "n": 31,
+        "text": "And I did not know Him. But that He should be made manifest (shown) to Israel, therefore (because of this) am I come baptizing with water."
+      },
+      {
+        "n": 32,
+        "text": "And John bore record (witness), saying: I saw the Spirit descending (coming down) from heaven like a dove, and it abode (stayed) upon Him."
+      },
+      {
+        "n": 33,
+        "text": "And I did not know Him. But He who sent me to baptize with water, the same said to me: Upon whom thou (you) see the Spirit descending (coming down), and remaining on Him, the same is He who baptizes with the Holy Spirit."
+      },
+      {
+        "n": 34,
+        "text": "And I saw, and bore record (witness) that this is the Son of God."
+      },
+      {
+        "n": 35,
+        "text": "Again the next day after, John stood, and 2 of his disciples."
+      },
+      {
+        "n": 36,
+        "text": "And looking upon Jesus as He walked, John said: Look, the Lamb of God."
+      },
+      {
+        "n": 37,
+        "text": "And the 2 disciples heard him speak, and they followed Jesus."
+      },
+      {
+        "n": 38,
+        "text": "Then Jesus turned, and saw them following, and said to them: What do ye (you all) seek? They said to Him: Rabbi, which is to say, being interpreted, Master (Teacher), where do Thou (You) dwell (live)?"
+      },
+      {
+        "n": 39,
+        "text": "Jesus said to them: Come and see. They came and saw where He dwelt (lived), and abode (stayed) with Him that day. For it was about the tenth hour (4 in the afternoon)."
+      },
+      {
+        "n": 40,
+        "text": "One of the 2 who heard John speak, and followed Jesus, was Andrew, Simon Peter's brother."
+      },
+      {
+        "n": 41,
+        "text": "Andrew first found his own brother Simon, and said to him: We have found the Messias (Messiah), which is, being interpreted, the Christ."
+      },
+      {
+        "n": 42,
+        "text": "And Andrew brought him to Jesus. And when Jesus beheld (looked at) him, He said: Thou (You) are Simon the son of Jona. Thou (You) will be called (named) Cephas, which is by interpretation, A stone."
+      },
+      {
+        "n": 43,
+        "text": "The day following Jesus would go forth into Galilee, and found Philip, and said to him: Follow Me."
+      },
+      {
+        "n": 44,
+        "text": "Now Philip was of Bethsaida, the city of Andrew and Peter."
+      },
+      {
+        "n": 45,
+        "text": "Philip found Nathanael, and said to him: We have found Him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph."
+      },
+      {
+        "n": 46,
+        "text": "And Nathanael said to him: Can there any good thing come out of Nazareth? Philip said to him: Come and see."
+      },
+      {
+        "n": 47,
+        "text": "Jesus saw Nathanael coming to Him, and said of him: Look, an Israelite indeed, in whom is no guile (lying)."
+      },
+      {
+        "n": 48,
+        "text": "Nathanael said to Him: From where do Thou (You) know me? Jesus answered and said to him: Before Philip called (told to come) thee (you), when thou (you) were under the fig tree, I saw thee (you)."
+      },
+      {
+        "n": 49,
+        "text": "Nathanael answered and said to Him: Rabbi (Teacher), Thou (You) are the Son of God. Thou (You) are the King of Israel."
+      },
+      {
+        "n": 50,
+        "text": "Jesus answered and said to him: Because I said to thee (you), I saw thee (you) under the fig tree, do thou (you) believe? Thou (You) will see greater things than these."
+      },
+      {
+        "n": 51,
+        "text": "And Jesus said to him: Verily, verily (truly, truly), I say to you: Hereafter ye (you all) will see heaven open, and the angels of God ascending (going up) and descending (coming down) upon the Son of man."
+      }
     ]
   },
   "2": {
     "verses": [
-      { "n": 1, "text": "And the third day there was a marriage in Cana of Galilee. And the mother of Jesus was there." },
-      { "n": 2, "text": "And both Jesus was called (invited), and His disciples, to the marriage." },
-      { "n": 3, "text": "And when they wanted wine, the mother of Jesus said to Him: They have no wine." },
-      { "n": 4, "text": "Jesus said to her: Woman, what have I to do with you? My hour has not yet come." },
-      { "n": 5, "text": "His mother said to the servants: Whatever He says to you, do it." },
-      { "n": 6, "text": "And there were set there 6 waterpots of stone, after the manner of the purifying (washing) of the Jews, holding 2 or 3 firkins (about 20 or 30 gallons) apiece." },
-      { "n": 7, "text": "Jesus said to them: Fill the waterpots with water. And they filled them up to the brim (top)." },
-      { "n": 8, "text": "And He said to them: Draw out now, and bear (carry it) to the governor of the feast. And they bore it." },
-      { "n": 9, "text": "When the ruler of the feast had tasted the water that was made wine, and did not know where it came from (but the servants who drew the water knew), the governor of the feast called (told to come) the bridegroom (the man getting married)," },
-      { "n": 10, "text": "And said to him: Every man at the beginning sets forth good wine. And when men have well drunk, then that which is worse. But you have kept the good wine until now." },
-      { "n": 11, "text": "This beginning of miracles Jesus did in Cana of Galilee, and manifested (showed) His glory. And His disciples believed on Him." },
-      { "n": 12, "text": "After this Jesus went down to Capernaum, He, and His mother, and His brothers, and His disciples. And they continued there not many days." },
-      { "n": 13, "text": "And the Jews' passover was at hand (near), and Jesus went up to Jerusalem." },
-      { "n": 14, "text": "And Jesus found in the temple those who sold oxen and sheep and doves, and the changers of money sitting." },
-      { "n": 15, "text": "And when Jesus had made a scourge (whip) of small cords (ropes), He drove them all out of the temple, and the sheep, and the oxen. And He poured out the changers' money, and overthrew the tables." },
-      { "n": 16, "text": "And Jesus said to those who sold doves: Take these things from here. Make not My Father's house a house of merchandise (a market)." },
-      { "n": 17, "text": "And His disciples remembered that it was written: The zeal (strong love) of Your house has eaten Me up." },
-      { "n": 18, "text": "Then answered the Jews and said to Him: What sign do You show to us, seeing that You do these things?" },
-      { "n": 19, "text": "Jesus answered and said to them: Destroy this temple, and in 3 days I will raise it up." },
-      { "n": 20, "text": "Then said the Jews: 46 years was this temple in building, and will You rear it up (build it) in 3 days?" },
-      { "n": 21, "text": "But Jesus spoke of the temple of His body." },
-      { "n": 22, "text": "So when Jesus was risen from the dead, His disciples remembered that He had said this to them. And they believed the scripture, and the word which Jesus had said." },
-      { "n": 23, "text": "Now when Jesus was in Jerusalem at the passover, in the feast day, many believed in His name, when they saw the miracles which He did." },
-      { "n": 24, "text": "But Jesus did not commit (trust) Himself to them, because He knew all men," },
-      { "n": 25, "text": "And needed not that any should testify (tell) of man. For Jesus knew what was in man." }
+      {
+        "n": 1,
+        "text": "And the third day there was a marriage in Cana of Galilee. And the mother of Jesus was there."
+      },
+      {
+        "n": 2,
+        "text": "And both Jesus was called (invited), and His disciples, to the marriage."
+      },
+      {
+        "n": 3,
+        "text": "And when they wanted wine, the mother of Jesus said to Him: They have no wine."
+      },
+      {
+        "n": 4,
+        "text": "Jesus said to her: Woman, what have I to do with thee (you)? My hour has not yet come."
+      },
+      {
+        "n": 5,
+        "text": "His mother said to the servants: Whatever He says to you, do it."
+      },
+      {
+        "n": 6,
+        "text": "And there were set there 6 waterpots of stone, after the manner of the purifying (washing) of the Jews, holding 2 or 3 firkins (about 20 or 30 gallons) apiece."
+      },
+      {
+        "n": 7,
+        "text": "Jesus said to them: Fill the waterpots with water. And they filled them up to the brim (top)."
+      },
+      {
+        "n": 8,
+        "text": "And He said to them: Draw out now, and bear (carry it) to the governor of the feast. And they bore it."
+      },
+      {
+        "n": 9,
+        "text": "When the ruler of the feast had tasted the water that was made wine, and did not know where it came from (but the servants who drew the water knew), the governor of the feast called (told to come) the bridegroom (the man getting married),"
+      },
+      {
+        "n": 10,
+        "text": "And said to him: Every man at the beginning sets forth good wine. And when men have well drunk, then that which is worse. But thou (you) have kept the good wine until now."
+      },
+      {
+        "n": 11,
+        "text": "This beginning of miracles Jesus did in Cana of Galilee, and manifested (showed) His glory. And His disciples believed on Him."
+      },
+      {
+        "n": 12,
+        "text": "After this Jesus went down to Capernaum, He, and His mother, and His brothers, and His disciples. And they continued there not many days."
+      },
+      {
+        "n": 13,
+        "text": "And the Jews' passover was at hand (near), and Jesus went up to Jerusalem."
+      },
+      {
+        "n": 14,
+        "text": "And Jesus found in the temple those who sold oxen and sheep and doves, and the changers of money sitting."
+      },
+      {
+        "n": 15,
+        "text": "And when Jesus had made a scourge (whip) of small cords (ropes), He drove them all out of the temple, and the sheep, and the oxen. And He poured out the changers' money, and overthrew the tables."
+      },
+      {
+        "n": 16,
+        "text": "And Jesus said to those who sold doves: Take these things from here. Make not My Father's house a house of merchandise (a market)."
+      },
+      {
+        "n": 17,
+        "text": "And His disciples remembered that it was written: The zeal (strong love) of Thine (Your) house has eaten Me up."
+      },
+      {
+        "n": 18,
+        "text": "Then answered the Jews and said to Him: What sign do Thou (You) show to us, seeing that Thou (You) do these things?"
+      },
+      {
+        "n": 19,
+        "text": "Jesus answered and said to them: Destroy this temple, and in 3 days I will raise it up."
+      },
+      {
+        "n": 20,
+        "text": "Then said the Jews: 46 years was this temple in building, and will Thou (You) rear it up (build it) in 3 days?"
+      },
+      {
+        "n": 21,
+        "text": "But Jesus spoke of the temple of His body."
+      },
+      {
+        "n": 22,
+        "text": "So when Jesus was risen from the dead, His disciples remembered that He had said this to them. And they believed the scripture, and the word which Jesus had said."
+      },
+      {
+        "n": 23,
+        "text": "Now when Jesus was in Jerusalem at the passover, in the feast day, many believed in His name, when they saw the miracles which He did."
+      },
+      {
+        "n": 24,
+        "text": "But Jesus did not commit (trust) Himself to them, because He knew all men,"
+      },
+      {
+        "n": 25,
+        "text": "And needed not that any should testify (tell) of man. For Jesus knew what was in man."
+      }
     ],
     "sourceUrl": "https://kjvdeaf.com/john-chapter-2/",
     "status": "published",
@@ -95,42 +323,150 @@
   },
   "3": {
     "verses": [
-      { "n": 1, "text": "There was a man of the Pharisees, named Nicodemus, a ruler of the Jews." },
-      { "n": 2, "text": "The same came to Jesus by night, and said to Him: Rabbi (Teacher), we know that You are a teacher come from God. For no man can do these miracles that You do, unless God is with him." },
-      { "n": 3, "text": "Jesus answered and said to him: Verily, verily (truly, truly), I say to you: Except a man be born again, he cannot see the kingdom of God." },
-      { "n": 4, "text": "Nicodemus said to Him: How can a man be born when he is old? Can he enter the second time into his mother's womb, and be born?" },
-      { "n": 5, "text": "Jesus answered: Verily, verily (truly, truly), I say to you: Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God." },
-      { "n": 6, "text": "That which is born of the flesh is flesh. And that which is born of the Spirit is spirit." },
-      { "n": 7, "text": "Marvel not (do not be amazed) that I said to you: You must be born again." },
-      { "n": 8, "text": "The wind blows where it wants to, and you hear the sound of it, but cannot tell where it comes from, and where it goes. So is every one who is born of the Spirit." },
-      { "n": 9, "text": "Nicodemus answered and said to Him: How can these things be?" },
-      { "n": 10, "text": "Jesus answered and said to him: Are you a master (teacher) of Israel, and do not know these things?" },
-      { "n": 11, "text": "Verily, verily (truly, truly), I say to you: We speak what we know, and testify (tell) what we have seen. And you do not receive our witness." },
-      { "n": 12, "text": "If I have told you earthly things, and you do not believe, how will you believe, if I tell you of heavenly things?" },
-      { "n": 13, "text": "And no man has ascended up (gone up) to heaven, but He who came down from heaven, even (that is) the Son of man who is in heaven." },
-      { "n": 14, "text": "And as Moses lifted up the serpent (snake) in the wilderness (desert), even so (in the same way) must the Son of man be lifted up," },
-      { "n": 15, "text": "That whoever believes in Him should not perish (be destroyed), but have eternal life." },
-      { "n": 16, "text": "For God so loved the world, that He gave His only begotten (one and only) Son, that whoever believes in Him should not perish (be destroyed), but have everlasting life." },
-      { "n": 17, "text": "For God sent not His Son into the world to condemn (judge guilty) the world. But that the world through Him might be saved." },
-      { "n": 18, "text": "The one who believes on Him is not condemned (judged guilty). But the one who does not believe is condemned already, because he has not believed in the name of the only begotten (one and only) Son of God." },
-      { "n": 19, "text": "And this is the condemnation (being judged guilty), that light has come into the world, and men loved darkness rather than light, because their deeds were evil." },
-      { "n": 20, "text": "For every one who does evil hates the light, and does not come to the light, lest (or else) his deeds should be reproved (shown to be wrong)." },
-      { "n": 21, "text": "But the one who does truth comes to the light, that his deeds may be made manifest (shown), that they are wrought (done) in God." },
-      { "n": 22, "text": "After these things came Jesus and His disciples into the land of Judea. And there He tarried (stayed) with them, and baptized." },
-      { "n": 23, "text": "And John also was baptizing in Aenon near to Salim, because there was much water there. And they came, and were baptized." },
-      { "n": 24, "text": "For John was not yet cast into prison." },
-      { "n": 25, "text": "Then there arose a question between some of John's disciples and the Jews about purifying (washing)." },
-      { "n": 26, "text": "And they came to John, and said to him: Rabbi (Teacher), He who was with you beyond Jordan, to whom you bore witness, look, the same baptizes, and all men come to Him." },
-      { "n": 27, "text": "John answered and said: A man can receive nothing, except it be given him from heaven." },
-      { "n": 28, "text": "You yourselves bear me witness, that I said: I am not the Christ, but that I am sent before Him." },
-      { "n": 29, "text": "The one who has the bride is the bridegroom (the man getting married). But the friend of the bridegroom, who stands and hears him, rejoices greatly because of the bridegroom's voice. So this my joy is fulfilled." },
-      { "n": 30, "text": "He must increase, but I must decrease." },
-      { "n": 31, "text": "He who comes from above is above all. The one who is of the earth is earthly, and speaks of the earth. He who comes from heaven is above all." },
-      { "n": 32, "text": "And what He has seen and heard, that He testifies (tells). And no man receives His testimony (witness)." },
-      { "n": 33, "text": "The one who has received His testimony (witness) has set to his seal (has agreed) that God is true." },
-      { "n": 34, "text": "For He whom God has sent speaks the words of God. For God gives not the Spirit by measure (in a limited amount) unto Him." },
-      { "n": 35, "text": "The Father loves the Son, and has given all things into His hand." },
-      { "n": 36, "text": "The one who believes on the Son has everlasting life. And the one who does not believe the Son will not see life. But the wrath (anger) of God abides (stays) on him." }
+      {
+        "n": 1,
+        "text": "There was a man of the Pharisees, named Nicodemus, a ruler of the Jews."
+      },
+      {
+        "n": 2,
+        "text": "The same came to Jesus by night, and said to Him: Rabbi (Teacher), we know that Thou (You) are a teacher come from God. For no man can do these miracles that Thou (You) do, unless God is with him."
+      },
+      {
+        "n": 3,
+        "text": "Jesus answered and said to him: Verily, verily (truly, truly), I say to thee (you): Except a man be born again, he cannot see the kingdom of God."
+      },
+      {
+        "n": 4,
+        "text": "Nicodemus said to Him: How can a man be born when he is old? Can he enter the second time into his mother's womb, and be born?"
+      },
+      {
+        "n": 5,
+        "text": "Jesus answered: Verily, verily (truly, truly), I say to thee (you): Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God."
+      },
+      {
+        "n": 6,
+        "text": "That which is born of the flesh is flesh. And that which is born of the Spirit is spirit."
+      },
+      {
+        "n": 7,
+        "text": "Marvel not (do not be amazed) that I said to thee (you): Ye (You all) must be born again."
+      },
+      {
+        "n": 8,
+        "text": "The wind blows where it wants to, and thou (you) hear the sound of it, but cannot tell where it comes from, and where it goes. So is every one who is born of the Spirit."
+      },
+      {
+        "n": 9,
+        "text": "Nicodemus answered and said to Him: How can these things be?"
+      },
+      {
+        "n": 10,
+        "text": "Jesus answered and said to him: Are thou (you) a master (teacher) of Israel, and do not know these things?"
+      },
+      {
+        "n": 11,
+        "text": "Verily, verily (truly, truly), I say to thee (you): We speak what we know, and testify (tell) what we have seen. And ye (you all) do not receive our witness."
+      },
+      {
+        "n": 12,
+        "text": "If I have told you earthly things, and ye (you all) do not believe, how will ye (you all) believe, if I tell you of heavenly things?"
+      },
+      {
+        "n": 13,
+        "text": "And no man has ascended up (gone up) to heaven, but He who came down from heaven, even (that is) the Son of man who is in heaven."
+      },
+      {
+        "n": 14,
+        "text": "And as Moses lifted up the serpent (snake) in the wilderness (desert), even so (in the same way) must the Son of man be lifted up,"
+      },
+      {
+        "n": 15,
+        "text": "That whoever believes in Him should not perish (be destroyed), but have eternal life."
+      },
+      {
+        "n": 16,
+        "text": "For God so loved the world, that He gave His only begotten (one and only) Son, that whoever believes in Him should not perish (be destroyed), but have everlasting life."
+      },
+      {
+        "n": 17,
+        "text": "For God sent not His Son into the world to condemn (judge guilty) the world. But that the world through Him might be saved."
+      },
+      {
+        "n": 18,
+        "text": "The one who believes on Him is not condemned (judged guilty). But the one who does not believe is condemned already, because he has not believed in the name of the only begotten (one and only) Son of God."
+      },
+      {
+        "n": 19,
+        "text": "And this is the condemnation (being judged guilty), that light has come into the world, and men loved darkness rather than light, because their deeds were evil."
+      },
+      {
+        "n": 20,
+        "text": "For every one who does evil hates the light, and does not come to the light, lest (or else) his deeds should be reproved (shown to be wrong)."
+      },
+      {
+        "n": 21,
+        "text": "But the one who does truth comes to the light, that his deeds may be made manifest (shown), that they are wrought (done) in God."
+      },
+      {
+        "n": 22,
+        "text": "After these things came Jesus and His disciples into the land of Judea. And there He tarried (stayed) with them, and baptized."
+      },
+      {
+        "n": 23,
+        "text": "And John also was baptizing in Aenon near to Salim, because there was much water there. And they came, and were baptized."
+      },
+      {
+        "n": 24,
+        "text": "For John was not yet cast into prison."
+      },
+      {
+        "n": 25,
+        "text": "Then there arose a question between some of John's disciples and the Jews about purifying (washing)."
+      },
+      {
+        "n": 26,
+        "text": "And they came to John, and said to him: Rabbi (Teacher), He who was with thee (you) beyond Jordan, to whom thou (you) bore witness, look, the same baptizes, and all men come to Him."
+      },
+      {
+        "n": 27,
+        "text": "John answered and said: A man can receive nothing, except it be given him from heaven."
+      },
+      {
+        "n": 28,
+        "text": "Ye (You all) yourselves bear me witness, that I said: I am not the Christ, but that I am sent before Him."
+      },
+      {
+        "n": 29,
+        "text": "The one who has the bride is the bridegroom (the man getting married). But the friend of the bridegroom, who stands and hears him, rejoices greatly because of the bridegroom's voice. So this my joy is fulfilled."
+      },
+      {
+        "n": 30,
+        "text": "He must increase, but I must decrease."
+      },
+      {
+        "n": 31,
+        "text": "He who comes from above is above all. The one who is of the earth is earthly, and speaks of the earth. He who comes from heaven is above all."
+      },
+      {
+        "n": 32,
+        "text": "And what He has seen and heard, that He testifies (tells). And no man receives His testimony (witness)."
+      },
+      {
+        "n": 33,
+        "text": "The one who has received His testimony (witness) has set to his seal (has agreed) that God is true."
+      },
+      {
+        "n": 34,
+        "text": "For He whom God has sent speaks the words of God. For God gives not the Spirit by measure (in a limited amount) unto Him."
+      },
+      {
+        "n": 35,
+        "text": "The Father loves the Son, and has given all things into His hand."
+      },
+      {
+        "n": 36,
+        "text": "The one who believes on the Son has everlasting life. And the one who does not believe the Son will not see life. But the wrath (anger) of God abides (stays) on him."
+      }
     ],
     "sourceUrl": "https://kjvdeaf.com/john-chapter-3/",
     "status": "published",
@@ -140,60 +476,222 @@
   },
   "4": {
     "verses": [
-      { "n": 1, "text": "When therefore (because of this) the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John," },
-      { "n": 2, "text": "Though Jesus Himself did not baptize, but His disciples," },
-      { "n": 3, "text": "He left Judea, and departed again into Galilee." },
-      { "n": 4, "text": "And He must needs (had to) go through Samaria." },
-      { "n": 5, "text": "Then He came to a city of Samaria, which is called (named) Sychar, near to the parcel (piece) of ground that Jacob gave to his son Joseph." },
-      { "n": 6, "text": "Now Jacob's well was there. Jesus therefore (because of this), being wearied (tired) with His journey, sat on the well. And it was about the sixth hour (noon)." },
-      { "n": 7, "text": "There came a woman of Samaria to draw water. Jesus said to her: Give Me to drink." },
-      { "n": 8, "text": "For His disciples were gone away into the city to buy meat (food)." },
-      { "n": 9, "text": "Then the woman of Samaria said to Him: How is it that You, being a Jew, ask drink of me, who am a woman of Samaria? For the Jews have no dealings with the Samaritans." },
-      { "n": 10, "text": "Jesus answered and said to her: If you knew the gift of God, and who it is who says to you, Give Me to drink, you would have asked of Him, and He would have given you living water." },
-      { "n": 11, "text": "The woman said to Him: Sir, You have nothing to draw with, and the well is deep. From where then have You that living water?" },
-      { "n": 12, "text": "Are You greater than our father Jacob, who gave us the well, and drank of it himself, and his children, and his cattle?" },
-      { "n": 13, "text": "Jesus answered and said to her: Whoever drinks of this water will thirst again." },
-      { "n": 14, "text": "But whoever drinks of the water that I will give him will never thirst. But the water that I will give him will be in him a well of water springing up into everlasting life." },
-      { "n": 15, "text": "The woman said to Him: Sir, give me this water, that I thirst not, neither come here to draw." },
-      { "n": 16, "text": "Jesus said to her: Go, call (tell to come) your husband, and come here." },
-      { "n": 17, "text": "The woman answered and said: I have no husband. Jesus said to her: You have well said, I have no husband." },
-      { "n": 18, "text": "For you have had 5 husbands. And he whom you now have is not your husband. In that you said truly." },
-      { "n": 19, "text": "The woman said to Him: Sir, I perceive (see) that You are a prophet." },
-      { "n": 20, "text": "Our fathers worshipped in this mountain. And you say, that in Jerusalem is the place where men ought to worship." },
-      { "n": 21, "text": "Jesus said to her: Woman, believe Me, the hour comes, when you will neither in this mountain, nor yet at Jerusalem, worship the Father." },
-      { "n": 22, "text": "You worship you know not what. We know what we worship. For salvation is of the Jews." },
-      { "n": 23, "text": "But the hour comes, and now is, when the true worshippers will worship the Father in spirit and in truth. For the Father seeks such to worship Him." },
-      { "n": 24, "text": "God is a Spirit. And those who worship Him must worship Him in spirit and in truth." },
-      { "n": 25, "text": "The woman said to Him: I know that Messias (Messiah) comes, which is called (named) Christ. When He comes, He will tell us all things." },
-      { "n": 26, "text": "Jesus said to her: I who speak to you am He." },
-      { "n": 27, "text": "And upon this came His disciples, and marvelled (were amazed) that He talked with the woman. Yet no man said: What do You seek? Or: Why do You talk with her?" },
-      { "n": 28, "text": "The woman then left her waterpot, and went her way into the city, and said to the men," },
-      { "n": 29, "text": "Come, see a man who told me all things that ever I did. Is not this the Christ?" },
-      { "n": 30, "text": "Then they went out of the city, and came to Him." },
-      { "n": 31, "text": "In the mean while His disciples begged Him, saying: Master (Teacher), eat." },
-      { "n": 32, "text": "But Jesus said to them: I have meat (food) to eat that you do not know of." },
-      { "n": 33, "text": "So the disciples said one to another: Has any man brought Him anything to eat?" },
-      { "n": 34, "text": "Jesus said to them: My meat (food) is to do the will (desire) of Him who sent Me, and to finish His work." },
-      { "n": 35, "text": "Do you not say: There are yet 4 months, and then comes harvest? Look, I say to you: Lift up your eyes, and look on the fields. For they are white already to harvest." },
-      { "n": 36, "text": "And the one who reaps receives wages (payment), and gathers fruit unto life eternal. So both the one who sows and the one who reaps may rejoice together." },
-      { "n": 37, "text": "And herein is that saying true: One sows, and another reaps." },
-      { "n": 38, "text": "I sent you to reap that on which you bestowed (gave) no labor (work). Other men labored, and you have entered into their labors." },
-      { "n": 39, "text": "And many of the Samaritans of that city believed on Him for the saying of the woman, who testified (said): He told me all that ever I did." },
-      { "n": 40, "text": "So when the Samaritans had come to Him, they asked Him to tarry (stay) with them. And He abode (stayed) there 2 days." },
-      { "n": 41, "text": "And many more believed because of His own word," },
-      { "n": 42, "text": "And said to the woman: Now we believe, not because of your saying. For we have heard Him ourselves, and know that this is indeed the Christ, the Savior of the world." },
-      { "n": 43, "text": "Now after 2 days Jesus departed from there, and went into Galilee." },
-      { "n": 44, "text": "For Jesus Himself testified (said), that a prophet has no honor in his own country." },
-      { "n": 45, "text": "Then when He had come into Galilee, the Galileans received Him, having seen all the things that He did at Jerusalem at the feast. For they also went to the feast." },
-      { "n": 46, "text": "So Jesus came again into Cana of Galilee, where He made the water wine. And there was a certain nobleman (king's officer), whose son was sick at Capernaum." },
-      { "n": 47, "text": "When he heard that Jesus had come out of Judea into Galilee, he went to Him, and begged Him that He would come down, and heal his son. For he was at the point of death." },
-      { "n": 48, "text": "Then said Jesus to him: Except you see signs and wonders, you will not believe." },
-      { "n": 49, "text": "The nobleman said to Him: Sir, come down before my child dies." },
-      { "n": 50, "text": "Jesus said to him: Go your way. Your son lives. And the man believed the word that Jesus had spoken to him, and he went his way." },
-      { "n": 51, "text": "And as he was now going down, his servants met him, and told him, saying: Your son lives." },
-      { "n": 52, "text": "Then he asked them the hour when he began to amend (get better). And they said to him: Yesterday at the seventh hour (1 in the afternoon) the fever left him." },
-      { "n": 53, "text": "So the father knew that it was at the same hour, in which Jesus said to him: Your son lives. And he himself believed, and his whole house." },
-      { "n": 54, "text": "This is again the second miracle that Jesus did, when He had come out of Judea into Galilee." }
+      {
+        "n": 1,
+        "text": "When therefore (because of this) the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John,"
+      },
+      {
+        "n": 2,
+        "text": "Though Jesus Himself did not baptize, but His disciples,"
+      },
+      {
+        "n": 3,
+        "text": "He left Judea, and departed again into Galilee."
+      },
+      {
+        "n": 4,
+        "text": "And He must needs (had to) go through Samaria."
+      },
+      {
+        "n": 5,
+        "text": "Then He came to a city of Samaria, which is called (named) Sychar, near to the parcel (piece) of ground that Jacob gave to his son Joseph."
+      },
+      {
+        "n": 6,
+        "text": "Now Jacob's well was there. Jesus therefore (because of this), being wearied (tired) with His journey, sat on the well. And it was about the sixth hour (noon)."
+      },
+      {
+        "n": 7,
+        "text": "There came a woman of Samaria to draw water. Jesus said to her: Give Me to drink."
+      },
+      {
+        "n": 8,
+        "text": "For His disciples were gone away into the city to buy meat (food)."
+      },
+      {
+        "n": 9,
+        "text": "Then the woman of Samaria said to Him: How is it that Thou (You), being a Jew, ask drink of me, who am a woman of Samaria? For the Jews have no dealings with the Samaritans."
+      },
+      {
+        "n": 10,
+        "text": "Jesus answered and said to her: If thou (you) knew the gift of God, and who it is who says to thee (you), Give Me to drink, thou (you) would have asked of Him, and He would have given thee (you) living water."
+      },
+      {
+        "n": 11,
+        "text": "The woman said to Him: Sir, Thou (You) have nothing to draw with, and the well is deep. From where then have Thou (You) that living water?"
+      },
+      {
+        "n": 12,
+        "text": "Are Thou (You) greater than our father Jacob, who gave us the well, and drank of it himself, and his children, and his cattle?"
+      },
+      {
+        "n": 13,
+        "text": "Jesus answered and said to her: Whoever drinks of this water will thirst again."
+      },
+      {
+        "n": 14,
+        "text": "But whoever drinks of the water that I will give him will never thirst. But the water that I will give him will be in him a well of water springing up into everlasting life."
+      },
+      {
+        "n": 15,
+        "text": "The woman said to Him: Sir, give me this water, that I thirst not, neither come here to draw."
+      },
+      {
+        "n": 16,
+        "text": "Jesus said to her: Go, call (tell to come) thy (your) husband, and come here."
+      },
+      {
+        "n": 17,
+        "text": "The woman answered and said: I have no husband. Jesus said to her: Thou (You) have well said, I have no husband."
+      },
+      {
+        "n": 18,
+        "text": "For thou (you) have had 5 husbands. And he whom thou (you) now have is not thy (your) husband. In that thou (you) said truly."
+      },
+      {
+        "n": 19,
+        "text": "The woman said to Him: Sir, I perceive (see) that Thou (You) are a prophet."
+      },
+      {
+        "n": 20,
+        "text": "Our fathers worshipped in this mountain. And ye (you all) say, that in Jerusalem is the place where men ought to worship."
+      },
+      {
+        "n": 21,
+        "text": "Jesus said to her: Woman, believe Me, the hour comes, when ye (you all) will neither in this mountain, nor yet at Jerusalem, worship the Father."
+      },
+      {
+        "n": 22,
+        "text": "Ye (You all) worship ye (you all) know not what. We know what we worship. For salvation is of the Jews."
+      },
+      {
+        "n": 23,
+        "text": "But the hour comes, and now is, when the true worshippers will worship the Father in spirit and in truth. For the Father seeks such to worship Him."
+      },
+      {
+        "n": 24,
+        "text": "God is a Spirit. And those who worship Him must worship Him in spirit and in truth."
+      },
+      {
+        "n": 25,
+        "text": "The woman said to Him: I know that Messias (Messiah) comes, which is called (named) Christ. When He comes, He will tell us all things."
+      },
+      {
+        "n": 26,
+        "text": "Jesus said to her: I who speak to thee (you) am He."
+      },
+      {
+        "n": 27,
+        "text": "And upon this came His disciples, and marvelled (were amazed) that He talked with the woman. Yet no man said: What do Thou (You) seek? Or: Why do Thou (You) talk with her?"
+      },
+      {
+        "n": 28,
+        "text": "The woman then left her waterpot, and went her way into the city, and said to the men,"
+      },
+      {
+        "n": 29,
+        "text": "Come, see a man who told me all things that ever I did. Is not this the Christ?"
+      },
+      {
+        "n": 30,
+        "text": "Then they went out of the city, and came to Him."
+      },
+      {
+        "n": 31,
+        "text": "In the mean while His disciples begged Him, saying: Master (Teacher), eat."
+      },
+      {
+        "n": 32,
+        "text": "But Jesus said to them: I have meat (food) to eat that ye (you all) do not know of."
+      },
+      {
+        "n": 33,
+        "text": "So the disciples said one to another: Has any man brought Him anything to eat?"
+      },
+      {
+        "n": 34,
+        "text": "Jesus said to them: My meat (food) is to do the will (desire) of Him who sent Me, and to finish His work."
+      },
+      {
+        "n": 35,
+        "text": "Do ye (you all) not say: There are yet 4 months, and then comes harvest? Look, I say to you: Lift up your eyes, and look on the fields. For they are white already to harvest."
+      },
+      {
+        "n": 36,
+        "text": "And the one who reaps receives wages (payment), and gathers fruit unto life eternal. So both the one who sows and the one who reaps may rejoice together."
+      },
+      {
+        "n": 37,
+        "text": "And herein is that saying true: One sows, and another reaps."
+      },
+      {
+        "n": 38,
+        "text": "I sent you to reap that on which ye (you all) bestowed (gave) no labor (work). Other men labored, and ye (you all) have entered into their labors."
+      },
+      {
+        "n": 39,
+        "text": "And many of the Samaritans of that city believed on Him for the saying of the woman, who testified (said): He told me all that ever I did."
+      },
+      {
+        "n": 40,
+        "text": "So when the Samaritans had come to Him, they asked Him to tarry (stay) with them. And He abode (stayed) there 2 days."
+      },
+      {
+        "n": 41,
+        "text": "And many more believed because of His own word,"
+      },
+      {
+        "n": 42,
+        "text": "And said to the woman: Now we believe, not because of thy (your) saying. For we have heard Him ourselves, and know that this is indeed the Christ, the Savior of the world."
+      },
+      {
+        "n": 43,
+        "text": "Now after 2 days Jesus departed from there, and went into Galilee."
+      },
+      {
+        "n": 44,
+        "text": "For Jesus Himself testified (said), that a prophet has no honor in his own country."
+      },
+      {
+        "n": 45,
+        "text": "Then when He had come into Galilee, the Galileans received Him, having seen all the things that He did at Jerusalem at the feast. For they also went to the feast."
+      },
+      {
+        "n": 46,
+        "text": "So Jesus came again into Cana of Galilee, where He made the water wine. And there was a certain nobleman (king's officer), whose son was sick at Capernaum."
+      },
+      {
+        "n": 47,
+        "text": "When he heard that Jesus had come out of Judea into Galilee, he went to Him, and begged Him that He would come down, and heal his son. For he was at the point of death."
+      },
+      {
+        "n": 48,
+        "text": "Then said Jesus to him: Except ye (you all) see signs and wonders, ye (you all) will not believe."
+      },
+      {
+        "n": 49,
+        "text": "The nobleman said to Him: Sir, come down before my child dies."
+      },
+      {
+        "n": 50,
+        "text": "Jesus said to him: Go thy (your) way. Thy (Your) son lives. And the man believed the word that Jesus had spoken to him, and he went his way."
+      },
+      {
+        "n": 51,
+        "text": "And as he was now going down, his servants met him, and told him, saying: Thy (Your) son lives."
+      },
+      {
+        "n": 52,
+        "text": "Then he asked them the hour when he began to amend (get better). And they said to him: Yesterday at the seventh hour (1 in the afternoon) the fever left him."
+      },
+      {
+        "n": 53,
+        "text": "So the father knew that it was at the same hour, in which Jesus said to him: Thy (Your) son lives. And he himself believed, and his whole house."
+      },
+      {
+        "n": 54,
+        "text": "This is again the second miracle that Jesus did, when He had come out of Judea into Galilee."
+      }
     ],
     "sourceUrl": "https://kjvdeaf.com/john-chapter-4/",
     "status": "published",
@@ -203,53 +701,194 @@
   },
   "5": {
     "verses": [
-      { "n": 1, "text": "After this there was a feast of the Jews. And Jesus went up to Jerusalem." },
-      { "n": 2, "text": "Now there is at Jerusalem by the sheep market a pool, which is called (named) in the Hebrew tongue (language) Bethesda, having 5 porches." },
-      { "n": 3, "text": "In these lay a great crowd of impotent folk (sick people), of blind, halt (lame), withered (with shrunken limbs), waiting for the moving of the water." },
-      { "n": 4, "text": "For an angel went down at a certain season (time) into the pool, and troubled (stirred up) the water. Whoever then first stepped in after the troubling (stirring up) of the water was made whole (healed) of whatever disease he had." },
-      { "n": 5, "text": "And a certain man was there, who had an infirmity (sickness) 38 years." },
-      { "n": 6, "text": "When Jesus saw him lying there, and knew that he had been now a long time in that case, He said to him: Will you be made whole (healed)?" },
-      { "n": 7, "text": "The impotent (sick) man answered Him: Sir, I have no man, when the water is troubled (stirred up), to put me into the pool. But while I am coming, another steps down before me." },
-      { "n": 8, "text": "Jesus said to him: Rise, take up your bed, and walk." },
-      { "n": 9, "text": "And right away the man was made whole (healed), and took up his bed, and walked. And on the same day was the sabbath." },
-      { "n": 10, "text": "So the Jews said to him who was cured: It is the sabbath day. It is not lawful for you to carry your bed." },
-      { "n": 11, "text": "He answered them: He who made me whole (healed), the same said to me: Take up your bed, and walk." },
-      { "n": 12, "text": "Then they asked him: What man is that who said to you: Take up your bed, and walk?" },
-      { "n": 13, "text": "And he who was healed did not know who it was. For Jesus had conveyed Himself away (slipped away), a crowd being in that place." },
-      { "n": 14, "text": "Afterward Jesus found him in the temple, and said to him: Look, you are made whole (healed). Sin (fail to do what God wants) no more, lest (or else) a worse thing come to you." },
-      { "n": 15, "text": "The man departed, and told the Jews that it was Jesus who had made him whole (healed)." },
-      { "n": 16, "text": "And therefore (because of this) did the Jews persecute (attack) Jesus, and sought to slay (kill) Him, because He had done these things on the sabbath day." },
-      { "n": 17, "text": "But Jesus answered them: My Father works until now, and I work." },
-      { "n": 18, "text": "Therefore (because of this) the Jews sought the more to kill Him, because He not only had broken the sabbath, but said also that God was His Father, making Himself equal with God." },
-      { "n": 19, "text": "Then answered Jesus and said to them: Verily, verily (truly, truly), I say to you: The Son can do nothing of Himself, but what He sees the Father do. For what things soever (whatever) He does, these also does the Son likewise." },
-      { "n": 20, "text": "For the Father loves the Son, and shows Him all things that He Himself does. And He will show Him greater works than these, that you may marvel (be amazed)." },
-      { "n": 21, "text": "For as the Father raises up the dead, and quickens (makes alive) them, even so (in the same way) the Son quickens (makes alive) whom He will." },
-      { "n": 22, "text": "For the Father judges no man, but has committed (given) all judgment to the Son," },
-      { "n": 23, "text": "That all men should honor the Son, even as (just as) they honor the Father. The one who does not honor the Son does not honor the Father who has sent Him." },
-      { "n": 24, "text": "Verily, verily (truly, truly), I say to you: The one who hears My word, and believes on Him who sent Me, has everlasting life, and will not come into condemnation (being judged guilty). But he is passed from death unto life." },
-      { "n": 25, "text": "Verily, verily (truly, truly), I say to you: The hour is coming, and now is, when the dead will hear the voice of the Son of God. And those who hear will live." },
-      { "n": 26, "text": "For as the Father has life in Himself, so has He given to the Son to have life in Himself." },
-      { "n": 27, "text": "And has given Him authority to execute (carry out) judgment also, because He is the Son of man." },
-      { "n": 28, "text": "Marvel not (do not be amazed) at this. For the hour is coming, in which all who are in the graves will hear His voice," },
-      { "n": 29, "text": "And will come forth: those who have done good, unto the resurrection (rising) of life. And those who have done evil, unto the resurrection (rising) of damnation (being condemned)." },
-      { "n": 30, "text": "I can of My own self do nothing. As I hear, I judge. And My judgment is just (fair), because I seek not My own will (desire), but the will (desire) of the Father who has sent Me." },
-      { "n": 31, "text": "If I bear witness of Myself, My witness is not true." },
-      { "n": 32, "text": "There is another who bears witness of Me. And I know that the witness which He witnesses of Me is true." },
-      { "n": 33, "text": "You sent to John, and he bore witness to the truth." },
-      { "n": 34, "text": "But I receive not testimony (witness) from man. But I say these things, that you might be saved." },
-      { "n": 35, "text": "He was a burning and a shining light. And you were willing for a season (a while) to rejoice in his light." },
-      { "n": 36, "text": "But I have greater witness than that of John. For the works which the Father has given Me to finish, the same works that I do, bear witness of Me, that the Father has sent Me." },
-      { "n": 37, "text": "And the Father Himself, who has sent Me, has borne witness of Me. You have neither heard His voice at any time, nor seen His shape." },
-      { "n": 38, "text": "And you do not have His word abiding (staying) in you. For whom He has sent, Him you do not believe." },
-      { "n": 39, "text": "Search the scriptures. For in them you think you have eternal life. And they are they which testify (tell) of Me." },
-      { "n": 40, "text": "And you will not come to Me, that you might have life." },
-      { "n": 41, "text": "I receive not honor from men." },
-      { "n": 42, "text": "But I know you, that you do not have the love of God in you." },
-      { "n": 43, "text": "I am come in My Father's name, and you do not receive Me. If another will come in his own name, him you will receive." },
-      { "n": 44, "text": "How can you believe, who receive honor one of another, and do not seek the honor that comes from God only?" },
-      { "n": 45, "text": "Do not think that I will accuse you to the Father. There is one who accuses you, even (that is) Moses, in whom you trust." },
-      { "n": 46, "text": "For had you believed Moses, you would have believed Me. For he wrote of Me." },
-      { "n": 47, "text": "But if you do not believe his writings, how will you believe My words?" }
+      {
+        "n": 1,
+        "text": "After this there was a feast of the Jews. And Jesus went up to Jerusalem."
+      },
+      {
+        "n": 2,
+        "text": "Now there is at Jerusalem by the sheep market a pool, which is called (named) in the Hebrew tongue (language) Bethesda, having 5 porches."
+      },
+      {
+        "n": 3,
+        "text": "In these lay a great crowd of impotent folk (sick people), of blind, halt (lame), withered (with shrunken limbs), waiting for the moving of the water."
+      },
+      {
+        "n": 4,
+        "text": "For an angel went down at a certain season (time) into the pool, and troubled (stirred up) the water. Whoever then first stepped in after the troubling (stirring up) of the water was made whole (healed) of whatever disease he had."
+      },
+      {
+        "n": 5,
+        "text": "And a certain man was there, who had an infirmity (sickness) 38 years."
+      },
+      {
+        "n": 6,
+        "text": "When Jesus saw him lying there, and knew that he had been now a long time in that case, He said to him: Will thou (you) be made whole (healed)?"
+      },
+      {
+        "n": 7,
+        "text": "The impotent (sick) man answered Him: Sir, I have no man, when the water is troubled (stirred up), to put me into the pool. But while I am coming, another steps down before me."
+      },
+      {
+        "n": 8,
+        "text": "Jesus said to him: Rise, take up thy (your) bed, and walk."
+      },
+      {
+        "n": 9,
+        "text": "And right away the man was made whole (healed), and took up his bed, and walked. And on the same day was the sabbath."
+      },
+      {
+        "n": 10,
+        "text": "So the Jews said to him who was cured: It is the sabbath day. It is not lawful for thee (you) to carry thy (your) bed."
+      },
+      {
+        "n": 11,
+        "text": "He answered them: He who made me whole (healed), the same said to me: Take up thy (your) bed, and walk."
+      },
+      {
+        "n": 12,
+        "text": "Then they asked him: What man is that who said to thee (you): Take up thy (your) bed, and walk?"
+      },
+      {
+        "n": 13,
+        "text": "And he who was healed did not know who it was. For Jesus had conveyed Himself away (slipped away), a crowd being in that place."
+      },
+      {
+        "n": 14,
+        "text": "Afterward Jesus found him in the temple, and said to him: Look, thou (you) are made whole (healed). Sin (fail to do what God wants) no more, lest (or else) a worse thing come to thee (you)."
+      },
+      {
+        "n": 15,
+        "text": "The man departed, and told the Jews that it was Jesus who had made him whole (healed)."
+      },
+      {
+        "n": 16,
+        "text": "And therefore (because of this) did the Jews persecute (attack) Jesus, and sought to slay (kill) Him, because He had done these things on the sabbath day."
+      },
+      {
+        "n": 17,
+        "text": "But Jesus answered them: My Father works until now, and I work."
+      },
+      {
+        "n": 18,
+        "text": "Therefore (because of this) the Jews sought the more to kill Him, because He not only had broken the sabbath, but said also that God was His Father, making Himself equal with God."
+      },
+      {
+        "n": 19,
+        "text": "Then answered Jesus and said to them: Verily, verily (truly, truly), I say to you: The Son can do nothing of Himself, but what He sees the Father do. For what things soever (whatever) He does, these also does the Son likewise."
+      },
+      {
+        "n": 20,
+        "text": "For the Father loves the Son, and shows Him all things that He Himself does. And He will show Him greater works than these, that ye (you all) may marvel (be amazed)."
+      },
+      {
+        "n": 21,
+        "text": "For as the Father raises up the dead, and quickens (makes alive) them, even so (in the same way) the Son quickens (makes alive) whom He will."
+      },
+      {
+        "n": 22,
+        "text": "For the Father judges no man, but has committed (given) all judgment to the Son,"
+      },
+      {
+        "n": 23,
+        "text": "That all men should honor the Son, even as (just as) they honor the Father. The one who does not honor the Son does not honor the Father who has sent Him."
+      },
+      {
+        "n": 24,
+        "text": "Verily, verily (truly, truly), I say to you: The one who hears My word, and believes on Him who sent Me, has everlasting life, and will not come into condemnation (being judged guilty). But he is passed from death unto life."
+      },
+      {
+        "n": 25,
+        "text": "Verily, verily (truly, truly), I say to you: The hour is coming, and now is, when the dead will hear the voice of the Son of God. And those who hear will live."
+      },
+      {
+        "n": 26,
+        "text": "For as the Father has life in Himself, so has He given to the Son to have life in Himself."
+      },
+      {
+        "n": 27,
+        "text": "And has given Him authority to execute (carry out) judgment also, because He is the Son of man."
+      },
+      {
+        "n": 28,
+        "text": "Marvel not (do not be amazed) at this. For the hour is coming, in which all who are in the graves will hear His voice,"
+      },
+      {
+        "n": 29,
+        "text": "And will come forth: those who have done good, unto the resurrection (rising) of life. And those who have done evil, unto the resurrection (rising) of damnation (being condemned)."
+      },
+      {
+        "n": 30,
+        "text": "I can of My own self do nothing. As I hear, I judge. And My judgment is just (fair), because I seek not My own will (desire), but the will (desire) of the Father who has sent Me."
+      },
+      {
+        "n": 31,
+        "text": "If I bear witness of Myself, My witness is not true."
+      },
+      {
+        "n": 32,
+        "text": "There is another who bears witness of Me. And I know that the witness which He witnesses of Me is true."
+      },
+      {
+        "n": 33,
+        "text": "Ye (You all) sent to John, and he bore witness to the truth."
+      },
+      {
+        "n": 34,
+        "text": "But I receive not testimony (witness) from man. But I say these things, that ye (you all) might be saved."
+      },
+      {
+        "n": 35,
+        "text": "He was a burning and a shining light. And ye (you all) were willing for a season (a while) to rejoice in his light."
+      },
+      {
+        "n": 36,
+        "text": "But I have greater witness than that of John. For the works which the Father has given Me to finish, the same works that I do, bear witness of Me, that the Father has sent Me."
+      },
+      {
+        "n": 37,
+        "text": "And the Father Himself, who has sent Me, has borne witness of Me. Ye (You all) have neither heard His voice at any time, nor seen His shape."
+      },
+      {
+        "n": 38,
+        "text": "And ye (you all) do not have His word abiding (staying) in you. For whom He has sent, Him ye (you all) do not believe."
+      },
+      {
+        "n": 39,
+        "text": "Search the scriptures. For in them ye (you all) think ye (you all) have eternal life. And they are they which testify (tell) of Me."
+      },
+      {
+        "n": 40,
+        "text": "And ye (you all) will not come to Me, that ye (you all) might have life."
+      },
+      {
+        "n": 41,
+        "text": "I receive not honor from men."
+      },
+      {
+        "n": 42,
+        "text": "But I know you, that ye (you all) do not have the love of God in you."
+      },
+      {
+        "n": 43,
+        "text": "I am come in My Father's name, and ye (you all) do not receive Me. If another will come in his own name, him ye (you all) will receive."
+      },
+      {
+        "n": 44,
+        "text": "How can ye (you all) believe, who receive honor one of another, and do not seek the honor that comes from God only?"
+      },
+      {
+        "n": 45,
+        "text": "Do not think that I will accuse you to the Father. There is one who accuses you, even (that is) Moses, in whom ye (you all) trust."
+      },
+      {
+        "n": 46,
+        "text": "For had ye (you all) believed Moses, ye (you all) would have believed Me. For he wrote of Me."
+      },
+      {
+        "n": 47,
+        "text": "But if ye (you all) do not believe his writings, how will ye (you all) believe My words?"
+      }
     ],
     "sourceUrl": "https://kjvdeaf.com/john-chapter-5/",
     "status": "published",
@@ -259,77 +898,290 @@
   },
   "6": {
     "verses": [
-      { "n": 1, "text": "After these things Jesus went over the sea of Galilee, which is the sea of Tiberias." },
-      { "n": 2, "text": "And a great crowd followed Him, because they saw His miracles which He did on those who were diseased." },
-      { "n": 3, "text": "And Jesus went up into a mountain, and there He sat with His disciples." },
-      { "n": 4, "text": "And the passover, a feast of the Jews, was nigh (near)." },
-      { "n": 5, "text": "When Jesus then lifted up His eyes, and saw a great company come to Him, He said to Philip: Where will we buy bread, that these may eat?" },
-      { "n": 6, "text": "And this He said to prove (test) him. For He Himself knew what He would do." },
-      { "n": 7, "text": "Philip answered Him: 200 pennyworth (pieces of silver) of bread is not sufficient (enough) for them, that every one of them may take a little." },
-      { "n": 8, "text": "One of His disciples, Andrew, Simon Peter's brother, said to Him:" },
-      { "n": 9, "text": "There is a lad (boy) here, who has 5 barley loaves, and 2 small fishes. But what are they among so many?" },
-      { "n": 10, "text": "And Jesus said: Make the men sit down. Now there was much grass in the place. So the men sat down, in number about 5,000." },
-      { "n": 11, "text": "And Jesus took the loaves. And when He had given thanks, He distributed (gave) to the disciples, and the disciples to those who were set down. And likewise of the fishes as much as they would." },
-      { "n": 12, "text": "When they were filled, He said to His disciples: Gather up the fragments (pieces) that remain, that nothing be lost." },
-      { "n": 13, "text": "So they gathered them together, and filled 12 baskets with the fragments (pieces) of the 5 barley loaves, which remained over and above to those who had eaten." },
-      { "n": 14, "text": "Then those men, when they had seen the miracle that Jesus did, said: This is truly that prophet who should come into the world." },
-      { "n": 15, "text": "When Jesus therefore (because of this) perceived (knew) that they would come and take Him by force, to make Him a king, He departed again into a mountain Himself alone." },
-      { "n": 16, "text": "And when evening had come, His disciples went down to the sea," },
-      { "n": 17, "text": "And entered into a ship, and went over the sea toward Capernaum. And it was now dark, and Jesus had not come to them." },
-      { "n": 18, "text": "And the sea arose because of a great wind that blew." },
-      { "n": 19, "text": "So when they had rowed about 25 or 30 furlongs (about 3 or 4 miles), they saw Jesus walking on the sea, and drawing near to the ship. And they were afraid." },
-      { "n": 20, "text": "But He said to them: It is I. Be not afraid." },
-      { "n": 21, "text": "Then they willingly received Him into the ship. And right away the ship was at the land where they went." },
-      { "n": 22, "text": "The day following, when the people who stood on the other side of the sea saw that there was no other boat there, except that one into which His disciples had entered, and that Jesus did not go with His disciples into the boat, but that His disciples had gone away alone," },
-      { "n": 23, "text": "Howbeit (but) there came other boats from Tiberias near to the place where they ate bread, after the Lord had given thanks," },
-      { "n": 24, "text": "When the people therefore (because of this) saw that Jesus was not there, neither His disciples, they also took shipping (got into boats), and came to Capernaum, seeking for Jesus." },
-      { "n": 25, "text": "And when they had found Him on the other side of the sea, they said to Him: Rabbi (Teacher), when did You come here?" },
-      { "n": 26, "text": "Jesus answered them and said: Verily, verily (truly, truly), I say to you: You seek Me, not because you saw the miracles, but because you ate of the loaves, and were filled." },
-      { "n": 27, "text": "Labor (work) not for the meat (food) which perishes (spoils), but for that meat (food) which endures (lasts) unto everlasting life, which the Son of man will give to you. For Him has God the Father sealed (marked as His own)." },
-      { "n": 28, "text": "Then they said to Him: What shall we do, that we might work the works of God?" },
-      { "n": 29, "text": "Jesus answered and said to them: This is the work of God, that you believe on Him whom He has sent." },
-      { "n": 30, "text": "They said therefore (because of this) to Him: What sign do You show then, that we may see, and believe You? What do You work?" },
-      { "n": 31, "text": "Our fathers ate manna (bread from heaven) in the desert. As it is written: He gave them bread from heaven to eat." },
-      { "n": 32, "text": "Then Jesus said to them: Verily, verily (truly, truly), I say to you: Moses gave you not that bread from heaven. But My Father gives you the true bread from heaven." },
-      { "n": 33, "text": "For the bread of God is He who comes down from heaven, and gives life to the world." },
-      { "n": 34, "text": "Then they said to Him: Lord, evermore (always) give us this bread." },
-      { "n": 35, "text": "And Jesus said to them: I am the bread of life. The one who comes to Me will never hunger. And the one who believes on Me will never thirst." },
-      { "n": 36, "text": "But I said to you: You also have seen Me, and do not believe." },
-      { "n": 37, "text": "All that the Father gives Me will come to Me. And the one who comes to Me I will in no way cast out." },
-      { "n": 38, "text": "For I came down from heaven, not to do My own will (desire), but the will (desire) of Him who sent Me." },
-      { "n": 39, "text": "And this is the Father's will who has sent Me, that of all which He has given Me I should lose nothing, but should raise it up again at the last day." },
-      { "n": 40, "text": "And this is the will (desire) of Him who sent Me, that every one who sees the Son, and believes on Him, may have everlasting life. And I will raise him up at the last day." },
-      { "n": 41, "text": "The Jews then murmured (complained) at Him, because He said: I am the bread which came down from heaven." },
-      { "n": 42, "text": "And they said: Is not this Jesus, the son of Joseph, whose father and mother we know? How is it then that He says: I came down from heaven?" },
-      { "n": 43, "text": "Jesus therefore (because of this) answered and said to them: Murmur (complain) not among yourselves." },
-      { "n": 44, "text": "No man can come to Me, except the Father who has sent Me draw him. And I will raise him up at the last day." },
-      { "n": 45, "text": "It is written in the prophets: And they will be all taught of God. Every man therefore (because of this) who has heard, and has learned of the Father, comes to Me." },
-      { "n": 46, "text": "Not that any man has seen the Father, except He who is of God. He has seen the Father." },
-      { "n": 47, "text": "Verily, verily (truly, truly), I say to you: The one who believes on Me has everlasting life." },
-      { "n": 48, "text": "I am that bread of life." },
-      { "n": 49, "text": "Your fathers ate manna (bread from heaven) in the wilderness (desert), and are dead." },
-      { "n": 50, "text": "This is the bread which comes down from heaven, that a man may eat of it, and not die." },
-      { "n": 51, "text": "I am the living bread which came down from heaven. If any man eats of this bread, he will live for ever. And the bread that I will give is My flesh, which I will give for the life of the world." },
-      { "n": 52, "text": "The Jews therefore (because of this) strove (argued) among themselves, saying: How can this man give us His flesh to eat?" },
-      { "n": 53, "text": "Then Jesus said to them: Verily, verily (truly, truly), I say to you: Except you eat the flesh of the Son of man, and drink His blood, you have no life in you." },
-      { "n": 54, "text": "Whoever eats My flesh, and drinks My blood, has eternal life. And I will raise him up at the last day." },
-      { "n": 55, "text": "For My flesh is meat (food) indeed, and My blood is drink indeed." },
-      { "n": 56, "text": "The one who eats My flesh, and drinks My blood, dwells (lives) in Me, and I in him." },
-      { "n": 57, "text": "As the living Father has sent Me, and I live by the Father, so the one who eats Me, even (yes, also) he will live by Me." },
-      { "n": 58, "text": "This is that bread which came down from heaven. Not as your fathers ate manna (bread from heaven), and are dead. The one who eats of this bread will live for ever." },
-      { "n": 59, "text": "These things Jesus said in the synagogue (Jewish house of prayer and Scripture teaching), as He taught in Capernaum." },
-      { "n": 60, "text": "Many therefore (because of this) of His disciples, when they had heard this, said: This is a hard saying. Who can hear it?" },
-      { "n": 61, "text": "When Jesus knew in Himself that His disciples murmured (complained) at it, He said to them: Does this offend you?" },
-      { "n": 62, "text": "What and if you will see the Son of man ascend up (go up) where He was before?" },
-      { "n": 63, "text": "It is the Spirit who quickens (makes alive). The flesh profits (helps) nothing. The words that I speak to you, they are spirit, and they are life." },
-      { "n": 64, "text": "But there are some of you who do not believe. For Jesus knew from the beginning who they were who did not believe, and who should betray Him." },
-      { "n": 65, "text": "And He said: Therefore (because of this) I said to you, that no man can come to Me, except it were given to him of My Father." },
-      { "n": 66, "text": "From that time many of His disciples went back, and walked no more with Him." },
-      { "n": 67, "text": "Then said Jesus to the 12: Will you also go away?" },
-      { "n": 68, "text": "Then Simon Peter answered Him: Lord, to whom shall we go? You have the words of eternal life." },
-      { "n": 69, "text": "And we believe and are sure that You are that Christ, the Son of the living God." },
-      { "n": 70, "text": "Jesus answered them: Have not I chosen you 12, and one of you is a devil?" },
-      { "n": 71, "text": "He spoke of Judas Iscariot the son of Simon. For he it was who should betray Him, being one of the 12." }
+      {
+        "n": 1,
+        "text": "After these things Jesus went over the sea of Galilee, which is the sea of Tiberias."
+      },
+      {
+        "n": 2,
+        "text": "And a great crowd followed Him, because they saw His miracles which He did on those who were diseased."
+      },
+      {
+        "n": 3,
+        "text": "And Jesus went up into a mountain, and there He sat with His disciples."
+      },
+      {
+        "n": 4,
+        "text": "And the passover, a feast of the Jews, was nigh (near)."
+      },
+      {
+        "n": 5,
+        "text": "When Jesus then lifted up His eyes, and saw a great company come to Him, He said to Philip: Where will we buy bread, that these may eat?"
+      },
+      {
+        "n": 6,
+        "text": "And this He said to prove (test) him. For He Himself knew what He would do."
+      },
+      {
+        "n": 7,
+        "text": "Philip answered Him: 200 pennyworth (pieces of silver) of bread is not sufficient (enough) for them, that every one of them may take a little."
+      },
+      {
+        "n": 8,
+        "text": "One of His disciples, Andrew, Simon Peter's brother, said to Him:"
+      },
+      {
+        "n": 9,
+        "text": "There is a lad (boy) here, who has 5 barley loaves, and 2 small fishes. But what are they among so many?"
+      },
+      {
+        "n": 10,
+        "text": "And Jesus said: Make the men sit down. Now there was much grass in the place. So the men sat down, in number about 5,000."
+      },
+      {
+        "n": 11,
+        "text": "And Jesus took the loaves. And when He had given thanks, He distributed (gave) to the disciples, and the disciples to those who were set down. And likewise of the fishes as much as they would."
+      },
+      {
+        "n": 12,
+        "text": "When they were filled, He said to His disciples: Gather up the fragments (pieces) that remain, that nothing be lost."
+      },
+      {
+        "n": 13,
+        "text": "So they gathered them together, and filled 12 baskets with the fragments (pieces) of the 5 barley loaves, which remained over and above to those who had eaten."
+      },
+      {
+        "n": 14,
+        "text": "Then those men, when they had seen the miracle that Jesus did, said: This is truly that prophet who should come into the world."
+      },
+      {
+        "n": 15,
+        "text": "When Jesus therefore (because of this) perceived (knew) that they would come and take Him by force, to make Him a king, He departed again into a mountain Himself alone."
+      },
+      {
+        "n": 16,
+        "text": "And when evening had come, His disciples went down to the sea,"
+      },
+      {
+        "n": 17,
+        "text": "And entered into a ship, and went over the sea toward Capernaum. And it was now dark, and Jesus had not come to them."
+      },
+      {
+        "n": 18,
+        "text": "And the sea arose because of a great wind that blew."
+      },
+      {
+        "n": 19,
+        "text": "So when they had rowed about 25 or 30 furlongs (about 3 or 4 miles), they saw Jesus walking on the sea, and drawing near to the ship. And they were afraid."
+      },
+      {
+        "n": 20,
+        "text": "But He said to them: It is I. Be not afraid."
+      },
+      {
+        "n": 21,
+        "text": "Then they willingly received Him into the ship. And right away the ship was at the land where they went."
+      },
+      {
+        "n": 22,
+        "text": "The day following, when the people who stood on the other side of the sea saw that there was no other boat there, except that one into which His disciples had entered, and that Jesus did not go with His disciples into the boat, but that His disciples had gone away alone,"
+      },
+      {
+        "n": 23,
+        "text": "Howbeit (but) there came other boats from Tiberias near to the place where they ate bread, after the Lord had given thanks,"
+      },
+      {
+        "n": 24,
+        "text": "When the people therefore (because of this) saw that Jesus was not there, neither His disciples, they also took shipping (got into boats), and came to Capernaum, seeking for Jesus."
+      },
+      {
+        "n": 25,
+        "text": "And when they had found Him on the other side of the sea, they said to Him: Rabbi (Teacher), when did Thou (You) come here?"
+      },
+      {
+        "n": 26,
+        "text": "Jesus answered them and said: Verily, verily (truly, truly), I say to you: Ye (You all) seek Me, not because ye (you all) saw the miracles, but because ye (you all) ate of the loaves, and were filled."
+      },
+      {
+        "n": 27,
+        "text": "Labor (work) not for the meat (food) which perishes (spoils), but for that meat (food) which endures (lasts) unto everlasting life, which the Son of man will give to you. For Him has God the Father sealed (marked as His own)."
+      },
+      {
+        "n": 28,
+        "text": "Then they said to Him: What shall we do, that we might work the works of God?"
+      },
+      {
+        "n": 29,
+        "text": "Jesus answered and said to them: This is the work of God, that ye (you all) believe on Him whom He has sent."
+      },
+      {
+        "n": 30,
+        "text": "They said therefore (because of this) to Him: What sign do Thou (You) show then, that we may see, and believe Thee (You)? What do Thou (You) work?"
+      },
+      {
+        "n": 31,
+        "text": "Our fathers ate manna (bread from heaven) in the desert. As it is written: He gave them bread from heaven to eat."
+      },
+      {
+        "n": 32,
+        "text": "Then Jesus said to them: Verily, verily (truly, truly), I say to you: Moses gave you not that bread from heaven. But My Father gives you the true bread from heaven."
+      },
+      {
+        "n": 33,
+        "text": "For the bread of God is He who comes down from heaven, and gives life to the world."
+      },
+      {
+        "n": 34,
+        "text": "Then they said to Him: Lord, evermore (always) give us this bread."
+      },
+      {
+        "n": 35,
+        "text": "And Jesus said to them: I am the bread of life. The one who comes to Me will never hunger. And the one who believes on Me will never thirst."
+      },
+      {
+        "n": 36,
+        "text": "But I said to you: Ye (You all) also have seen Me, and do not believe."
+      },
+      {
+        "n": 37,
+        "text": "All that the Father gives Me will come to Me. And the one who comes to Me I will in no way cast out."
+      },
+      {
+        "n": 38,
+        "text": "For I came down from heaven, not to do My own will (desire), but the will (desire) of Him who sent Me."
+      },
+      {
+        "n": 39,
+        "text": "And this is the Father's will who has sent Me, that of all which He has given Me I should lose nothing, but should raise it up again at the last day."
+      },
+      {
+        "n": 40,
+        "text": "And this is the will (desire) of Him who sent Me, that every one who sees the Son, and believes on Him, may have everlasting life. And I will raise him up at the last day."
+      },
+      {
+        "n": 41,
+        "text": "The Jews then murmured (complained) at Him, because He said: I am the bread which came down from heaven."
+      },
+      {
+        "n": 42,
+        "text": "And they said: Is not this Jesus, the son of Joseph, whose father and mother we know? How is it then that He says: I came down from heaven?"
+      },
+      {
+        "n": 43,
+        "text": "Jesus therefore (because of this) answered and said to them: Murmur (complain) not among yourselves."
+      },
+      {
+        "n": 44,
+        "text": "No man can come to Me, except the Father who has sent Me draw him. And I will raise him up at the last day."
+      },
+      {
+        "n": 45,
+        "text": "It is written in the prophets: And they will be all taught of God. Every man therefore (because of this) who has heard, and has learned of the Father, comes to Me."
+      },
+      {
+        "n": 46,
+        "text": "Not that any man has seen the Father, except He who is of God. He has seen the Father."
+      },
+      {
+        "n": 47,
+        "text": "Verily, verily (truly, truly), I say to you: The one who believes on Me has everlasting life."
+      },
+      {
+        "n": 48,
+        "text": "I am that bread of life."
+      },
+      {
+        "n": 49,
+        "text": "Your fathers ate manna (bread from heaven) in the wilderness (desert), and are dead."
+      },
+      {
+        "n": 50,
+        "text": "This is the bread which comes down from heaven, that a man may eat of it, and not die."
+      },
+      {
+        "n": 51,
+        "text": "I am the living bread which came down from heaven. If any man eats of this bread, he will live for ever. And the bread that I will give is My flesh, which I will give for the life of the world."
+      },
+      {
+        "n": 52,
+        "text": "The Jews therefore (because of this) strove (argued) among themselves, saying: How can this man give us His flesh to eat?"
+      },
+      {
+        "n": 53,
+        "text": "Then Jesus said to them: Verily, verily (truly, truly), I say to you: Except ye (you all) eat the flesh of the Son of man, and drink His blood, ye (you all) have no life in you."
+      },
+      {
+        "n": 54,
+        "text": "Whoever eats My flesh, and drinks My blood, has eternal life. And I will raise him up at the last day."
+      },
+      {
+        "n": 55,
+        "text": "For My flesh is meat (food) indeed, and My blood is drink indeed."
+      },
+      {
+        "n": 56,
+        "text": "The one who eats My flesh, and drinks My blood, dwells (lives) in Me, and I in him."
+      },
+      {
+        "n": 57,
+        "text": "As the living Father has sent Me, and I live by the Father, so the one who eats Me, even (yes, also) he will live by Me."
+      },
+      {
+        "n": 58,
+        "text": "This is that bread which came down from heaven. Not as your fathers ate manna (bread from heaven), and are dead. The one who eats of this bread will live for ever."
+      },
+      {
+        "n": 59,
+        "text": "These things Jesus said in the synagogue (Jewish house of prayer and Scripture teaching), as He taught in Capernaum."
+      },
+      {
+        "n": 60,
+        "text": "Many therefore (because of this) of His disciples, when they had heard this, said: This is a hard saying. Who can hear it?"
+      },
+      {
+        "n": 61,
+        "text": "When Jesus knew in Himself that His disciples murmured (complained) at it, He said to them: Does this offend you?"
+      },
+      {
+        "n": 62,
+        "text": "What and if ye (you all) will see the Son of man ascend up (go up) where He was before?"
+      },
+      {
+        "n": 63,
+        "text": "It is the Spirit who quickens (makes alive). The flesh profits (helps) nothing. The words that I speak to you, they are spirit, and they are life."
+      },
+      {
+        "n": 64,
+        "text": "But there are some of you who do not believe. For Jesus knew from the beginning who they were who did not believe, and who should betray Him."
+      },
+      {
+        "n": 65,
+        "text": "And He said: Therefore (because of this) I said to you, that no man can come to Me, except it were given to him of My Father."
+      },
+      {
+        "n": 66,
+        "text": "From that time many of His disciples went back, and walked no more with Him."
+      },
+      {
+        "n": 67,
+        "text": "Then said Jesus to the 12: Will ye (you all) also go away?"
+      },
+      {
+        "n": 68,
+        "text": "Then Simon Peter answered Him: Lord, to whom shall we go? Thou (You) have the words of eternal life."
+      },
+      {
+        "n": 69,
+        "text": "And we believe and are sure that Thou (You) are that Christ, the Son of the living God."
+      },
+      {
+        "n": 70,
+        "text": "Jesus answered them: Have not I chosen you 12, and one of you is a devil?"
+      },
+      {
+        "n": 71,
+        "text": "He spoke of Judas Iscariot the son of Simon. For he it was who should betray Him, being one of the 12."
+      }
     ],
     "sourceUrl": "https://kjvdeaf.com/john-chapter-6/",
     "status": "published",
@@ -339,722 +1191,223 @@
   },
   "7": {
     "verses": [
-      { "n": 1, "text": "After these things Jesus walked in Galilee. For He would not walk in Jewry (Judea), because the Jews sought to kill Him." },
-      { "n": 2, "text": "Now the Jews' feast of tabernacles (feast of tents) was at hand (near)." },
-      { "n": 3, "text": "His brothers therefore (because of this) said to Him: Depart from here, and go into Judea, that Your disciples also may see the works that You do." },
-      { "n": 4, "text": "For there is no man who does any thing in secret, and he himself seeks to be known openly. If You do these things, show Yourself to the world." },
-      { "n": 5, "text": "For neither did His brothers believe in Him." },
-      { "n": 6, "text": "Then Jesus said to them: My time has not yet come. But your time is always ready." },
-      { "n": 7, "text": "The world cannot hate you. But Me it hates, because I testify (tell) of it, that the works of it are evil." },
-      { "n": 8, "text": "You go up to this feast. I go not up yet to this feast. For My time is not yet full come." },
-      { "n": 9, "text": "When He had said these words to them, He abode (stayed) still in Galilee." },
-      { "n": 10, "text": "But when His brothers had gone up, then He also went up to the feast, not openly, but as it were in secret." },
-      { "n": 11, "text": "Then the Jews sought Him at the feast, and said: Where is He?" },
-      { "n": 12, "text": "And there was much murmuring (talking) among the people about Him. For some said: He is a good man. Others said: No, but He deceives (fools) the people." },
-      { "n": 13, "text": "However no man spoke openly of Him for fear of the Jews." },
-      { "n": 14, "text": "Now about the middle of the feast Jesus went up into the temple, and taught." },
-      { "n": 15, "text": "And the Jews marvelled (were amazed), saying: How does this man know letters (the scriptures), having never learned?" },
-      { "n": 16, "text": "Jesus answered them, and said: My doctrine (teaching) is not Mine, but His who sent Me." },
-      { "n": 17, "text": "If any man will do His will (desire), he will know of the doctrine (teaching), whether it is of God, or whether I speak of Myself." },
-      { "n": 18, "text": "The one who speaks of himself seeks his own glory. But the one who seeks the glory of Him who sent him, the same is true, and no unrighteousness (wrong) is in him." },
-      { "n": 19, "text": "Did not Moses give you the law, and yet none of you keeps the law? Why do you go about to kill Me?" },
-      { "n": 20, "text": "The people answered and said: You have a devil (demon). Who goes about to kill You?" },
-      { "n": 21, "text": "Jesus answered and said to them: I have done one work, and you all marvel (are amazed)." },
-      { "n": 22, "text": "Moses therefore (because of this) gave to you circumcision (cutting off the foreskin), (not because it is of Moses, but of the fathers), and you on the sabbath day circumcise a man." },
-      { "n": 23, "text": "If a man on the sabbath day receives circumcision, that the law of Moses should not be broken, are you angry at Me, because I have made a man every whit whole (completely healed) on the sabbath day?" },
-      { "n": 24, "text": "Judge not according to the appearance, but judge righteous (right) judgment." },
-      { "n": 25, "text": "Then said some of them of Jerusalem: Is not this He, whom they seek to kill?" },
-      { "n": 26, "text": "But, look, He speaks boldly, and they say nothing to Him. Do the rulers know indeed that this is the very Christ?" },
-      { "n": 27, "text": "However we know this man, where He is from. But when Christ comes, no man knows where He is from." },
-      { "n": 28, "text": "Then cried Jesus in the temple as He taught, saying: You both know Me, and you know where I am from. And I am not come of Myself, but He who sent Me is true, whom you do not know." },
-      { "n": 29, "text": "But I know Him. For I am from Him, and He has sent Me." },
-      { "n": 30, "text": "Then they sought to take Him. But no man laid hands on Him, because His hour had not yet come." },
-      { "n": 31, "text": "And many of the people believed on Him, and said: When Christ comes, will He do more miracles than these which this man has done?" },
-      { "n": 32, "text": "The Pharisees heard that the people murmured (whispered) such things about Him. And the Pharisees and the chief priests sent officers to take Him." },
-      { "n": 33, "text": "Then said Jesus to them: Yet a little while am I with you, and then I go to Him who sent Me." },
-      { "n": 34, "text": "You will seek Me, and will not find Me. And where I am, there you cannot come." },
-      { "n": 35, "text": "Then said the Jews among themselves: Where will He go, that we will not find Him? Will He go to the dispersed (scattered Jews) among the Gentiles (people who are not Jews), and teach the Gentiles?" },
-      { "n": 36, "text": "What manner of saying is this that He said: You will seek Me, and will not find Me? And: Where I am, there you cannot come?" },
-      { "n": 37, "text": "In the last day, that great day of the feast, Jesus stood and cried, saying: If any man thirst, let him come to Me, and drink." },
-      { "n": 38, "text": "The one who believes on Me, as the scripture has said, out of his belly (heart) will flow rivers of living water." },
-      { "n": 39, "text": "But this He spoke of the Spirit, which those who believe on Him should receive. For the Holy Spirit was not yet given, because Jesus was not yet glorified." },
-      { "n": 40, "text": "Many of the people therefore (because of this), when they heard this saying, said: Of a truth (truly) this is the Prophet." },
-      { "n": 41, "text": "Others said: This is the Christ. But some said: Shall Christ come out of Galilee?" },
-      { "n": 42, "text": "Has not the scripture said, That Christ comes of the seed (family line) of David, and out of the town of Bethlehem, where David was?" },
-      { "n": 43, "text": "So there was a division among the people because of Him." },
-      { "n": 44, "text": "And some of them would have taken Him. But no man laid hands on Him." },
-      { "n": 45, "text": "Then came the officers to the chief priests and Pharisees. And they said to them: Why have you not brought Him?" },
-      { "n": 46, "text": "The officers answered: Never man spoke like this man." },
-      { "n": 47, "text": "Then answered them the Pharisees: Are you also deceived (fooled)?" },
-      { "n": 48, "text": "Have any of the rulers or of the Pharisees believed on Him?" },
-      { "n": 49, "text": "But this people who does not know the law are cursed (punished by God)." },
-      { "n": 50, "text": "Nicodemus said to them, (he who came to Jesus by night, being one of them,)" },
-      { "n": 51, "text": "Does our law judge any man, before it hears him, and knows what he does?" },
-      { "n": 52, "text": "They answered and said to him: Are you also of Galilee? Search, and look. For out of Galilee arises no prophet." },
-      { "n": 53, "text": "And every man went to his own house." }
+      {
+        "n": 1,
+        "text": "After these things Jesus walked in Galilee. For He would not walk in Jewry (Judea), because the Jews sought to kill Him."
+      },
+      {
+        "n": 2,
+        "text": "Now the Jews' feast of tabernacles (feast of tents) was at hand (near)."
+      },
+      {
+        "n": 3,
+        "text": "His brothers therefore (because of this) said to Him: Depart from here, and go into Judea, that Thy (Your) disciples also may see the works that Thou (You) do."
+      },
+      {
+        "n": 4,
+        "text": "For there is no man who does any thing in secret, and he himself seeks to be known openly. If Thou (You) do these things, show Thyself (Yourself) to the world."
+      },
+      {
+        "n": 5,
+        "text": "For neither did His brothers believe in Him."
+      },
+      {
+        "n": 6,
+        "text": "Then Jesus said to them: My time has not yet come. But your time is always ready."
+      },
+      {
+        "n": 7,
+        "text": "The world cannot hate you. But Me it hates, because I testify (tell) of it, that the works of it are evil."
+      },
+      {
+        "n": 8,
+        "text": "Ye (You all) go up to this feast. I go not up yet to this feast. For My time is not yet full come."
+      },
+      {
+        "n": 9,
+        "text": "When He had said these words to them, He abode (stayed) still in Galilee."
+      },
+      {
+        "n": 10,
+        "text": "But when His brothers had gone up, then He also went up to the feast, not openly, but as it were in secret."
+      },
+      {
+        "n": 11,
+        "text": "Then the Jews sought Him at the feast, and said: Where is He?"
+      },
+      {
+        "n": 12,
+        "text": "And there was much murmuring (talking) among the people about Him. For some said: He is a good man. Others said: No, but He deceives (fools) the people."
+      },
+      {
+        "n": 13,
+        "text": "However no man spoke openly of Him for fear of the Jews."
+      },
+      {
+        "n": 14,
+        "text": "Now about the middle of the feast Jesus went up into the temple, and taught."
+      },
+      {
+        "n": 15,
+        "text": "And the Jews marvelled (were amazed), saying: How does this man know letters (the scriptures), having never learned?"
+      },
+      {
+        "n": 16,
+        "text": "Jesus answered them, and said: My doctrine (teaching) is not Mine, but His who sent Me."
+      },
+      {
+        "n": 17,
+        "text": "If any man will do His will (desire), he will know of the doctrine (teaching), whether it is of God, or whether I speak of Myself."
+      },
+      {
+        "n": 18,
+        "text": "The one who speaks of himself seeks his own glory. But the one who seeks the glory of Him who sent him, the same is true, and no unrighteousness (wrong) is in him."
+      },
+      {
+        "n": 19,
+        "text": "Did not Moses give you the law, and yet none of you keeps the law? Why do ye (you all) go about to kill Me?"
+      },
+      {
+        "n": 20,
+        "text": "The people answered and said: Thou (You) have a devil (demon). Who goes about to kill Thee (You)?"
+      },
+      {
+        "n": 21,
+        "text": "Jesus answered and said to them: I have done one work, and ye (you all) all marvel (are amazed)."
+      },
+      {
+        "n": 22,
+        "text": "Moses therefore (because of this) gave to you circumcision (cutting off the foreskin), (not because it is of Moses, but of the fathers), and ye (you all) on the sabbath day circumcise a man."
+      },
+      {
+        "n": 23,
+        "text": "If a man on the sabbath day receives circumcision, that the law of Moses should not be broken, are ye (you all) angry at Me, because I have made a man every whit whole (completely healed) on the sabbath day?"
+      },
+      {
+        "n": 24,
+        "text": "Judge not according to the appearance, but judge righteous (right) judgment."
+      },
+      {
+        "n": 25,
+        "text": "Then said some of them of Jerusalem: Is not this He, whom they seek to kill?"
+      },
+      {
+        "n": 26,
+        "text": "But, look, He speaks boldly, and they say nothing to Him. Do the rulers know indeed that this is the very Christ?"
+      },
+      {
+        "n": 27,
+        "text": "However we know this man, where He is from. But when Christ comes, no man knows where He is from."
+      },
+      {
+        "n": 28,
+        "text": "Then cried Jesus in the temple as He taught, saying: Ye (You all) both know Me, and ye (you all) know where I am from. And I am not come of Myself, but He who sent Me is true, whom ye (you all) do not know."
+      },
+      {
+        "n": 29,
+        "text": "But I know Him. For I am from Him, and He has sent Me."
+      },
+      {
+        "n": 30,
+        "text": "Then they sought to take Him. But no man laid hands on Him, because His hour had not yet come."
+      },
+      {
+        "n": 31,
+        "text": "And many of the people believed on Him, and said: When Christ comes, will He do more miracles than these which this man has done?"
+      },
+      {
+        "n": 32,
+        "text": "The Pharisees heard that the people murmured (whispered) such things about Him. And the Pharisees and the chief priests sent officers to take Him."
+      },
+      {
+        "n": 33,
+        "text": "Then said Jesus to them: Yet a little while am I with you, and then I go to Him who sent Me."
+      },
+      {
+        "n": 34,
+        "text": "Ye (You all) will seek Me, and will not find Me. And where I am, there ye (you all) cannot come."
+      },
+      {
+        "n": 35,
+        "text": "Then said the Jews among themselves: Where will He go, that we will not find Him? Will He go to the dispersed (scattered Jews) among the Gentiles (people who are not Jews), and teach the Gentiles?"
+      },
+      {
+        "n": 36,
+        "text": "What manner of saying is this that He said: Ye (You all) will seek Me, and will not find Me? And: Where I am, there ye (you all) cannot come?"
+      },
+      {
+        "n": 37,
+        "text": "In the last day, that great day of the feast, Jesus stood and cried, saying: If any man thirst, let him come to Me, and drink."
+      },
+      {
+        "n": 38,
+        "text": "The one who believes on Me, as the scripture has said, out of his belly (heart) will flow rivers of living water."
+      },
+      {
+        "n": 39,
+        "text": "But this He spoke of the Spirit, which those who believe on Him should receive. For the Holy Spirit was not yet given, because Jesus was not yet glorified."
+      },
+      {
+        "n": 40,
+        "text": "Many of the people therefore (because of this), when they heard this saying, said: Of a truth (truly) this is the Prophet."
+      },
+      {
+        "n": 41,
+        "text": "Others said: This is the Christ. But some said: Shall Christ come out of Galilee?"
+      },
+      {
+        "n": 42,
+        "text": "Has not the scripture said, That Christ comes of the seed (family line) of David, and out of the town of Bethlehem, where David was?"
+      },
+      {
+        "n": 43,
+        "text": "So there was a division among the people because of Him."
+      },
+      {
+        "n": 44,
+        "text": "And some of them would have taken Him. But no man laid hands on Him."
+      },
+      {
+        "n": 45,
+        "text": "Then came the officers to the chief priests and Pharisees. And they said to them: Why have ye (you all) not brought Him?"
+      },
+      {
+        "n": 46,
+        "text": "The officers answered: Never man spoke like this man."
+      },
+      {
+        "n": 47,
+        "text": "Then answered them the Pharisees: Are ye (you all) also deceived (fooled)?"
+      },
+      {
+        "n": 48,
+        "text": "Have any of the rulers or of the Pharisees believed on Him?"
+      },
+      {
+        "n": 49,
+        "text": "But this people who does not know the law are cursed (punished by God)."
+      },
+      {
+        "n": 50,
+        "text": "Nicodemus said to them, (he who came to Jesus by night, being one of them,)"
+      },
+      {
+        "n": 51,
+        "text": "Does our law judge any man, before it hears him, and knows what he does?"
+      },
+      {
+        "n": 52,
+        "text": "They answered and said to him: Are thou (you) also of Galilee? Search, and look. For out of Galilee arises no prophet."
+      },
+      {
+        "n": 53,
+        "text": "And every man went to his own house."
+      }
     ],
     "sourceUrl": "https://kjvdeaf.com/john-chapter-7/",
     "status": "published",
     "generated": true,
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "8": {
-    "verses": [
-      { "n": 1, "text": "Jesus went to the mount of Olives." },
-      { "n": 2, "text": "And early in the morning He came again into the temple, and all the people came to Him. And He sat down, and taught them." },
-      { "n": 3, "text": "And the scribes (teachers of the law) and Pharisees brought to Him a woman taken in adultery (sex outside marriage). And when they had set her in the middle," },
-      { "n": 4, "text": "They said to Him: Master (Teacher), this woman was taken in adultery, in the very act." },
-      { "n": 5, "text": "Now Moses in the law commanded us, that such should be stoned. But what do You say?" },
-      { "n": 6, "text": "This they said, tempting (testing) Him, that they might have something to accuse Him. But Jesus stooped down, and with His finger wrote on the ground, as though He did not hear them." },
-      { "n": 7, "text": "So when they continued asking Him, He lifted up Himself, and said to them: The one who is without sin (not doing what God wants) among you, let him first cast a stone at her." },
-      { "n": 8, "text": "And again He stooped down, and wrote on the ground." },
-      { "n": 9, "text": "And those who heard it, being convicted by their own conscience, went out one by one, beginning at the eldest, even (all the way) to the last. And Jesus was left alone, and the woman standing in the middle." },
-      { "n": 10, "text": "When Jesus had lifted up Himself, and saw none but the woman, He said to her: Woman, where are those your accusers? Has no man condemned (judged) you?" },
-      { "n": 11, "text": "She said: No man, Lord. And Jesus said to her: Neither do I condemn (judge) you. Go, and sin (fail to do what God wants) no more." },
-      { "n": 12, "text": "Then spoke Jesus again to them, saying: I am the light of the world. The one who follows Me will not walk in darkness, but will have the light of life." },
-      { "n": 13, "text": "The Pharisees therefore (because of this) said to Him: You bear record (witness) of Yourself. Your record is not true." },
-      { "n": 14, "text": "Jesus answered and said to them: Though I bear record (witness) of Myself, yet My record is true. For I know where I came from, and where I go. But you cannot tell where I come from, and where I go." },
-      { "n": 15, "text": "You judge after the flesh (by how things look). I judge no man." },
-      { "n": 16, "text": "And yet if I judge, My judgment is true. For I am not alone, but I and the Father who sent Me." },
-      { "n": 17, "text": "It is also written in your law, that the testimony (witness) of 2 men is true." },
-      { "n": 18, "text": "I am one who bears witness of Myself, and the Father who sent Me bears witness of Me." },
-      { "n": 19, "text": "Then they said to Him: Where is Your Father? Jesus answered: You neither know Me, nor My Father. If you had known Me, you would have known My Father also." },
-      { "n": 20, "text": "These words spoke Jesus in the treasury, as He taught in the temple. And no man laid hands on Him, for His hour had not yet come." },
-      { "n": 21, "text": "Then said Jesus again to them: I go My way, and you will seek Me, and will die in your sins (times of not doing what God wants). Where I go, you cannot come." },
-      { "n": 22, "text": "Then said the Jews: Will He kill Himself? Because He says: Where I go, you cannot come." },
-      { "n": 23, "text": "And He said to them: You are from beneath (below). I am from above. You are of this world. I am not of this world." },
-      { "n": 24, "text": "I said therefore (because of this) to you, that you will die in your sins (times of not doing what God wants). For if you do not believe that I am He, you will die in your sins (times of not doing what God wants)." },
-      { "n": 25, "text": "Then they said to Him: Who are You? And Jesus said to them: Even (just) the same that I said to you from the beginning." },
-      { "n": 26, "text": "I have many things to say and to judge of you. But He who sent Me is true. And I speak to the world those things which I have heard of Him." },
-      { "n": 27, "text": "They did not understand that He spoke to them of the Father." },
-      { "n": 28, "text": "Then said Jesus to them: When you have lifted up the Son of man, then you will know that I am He, and that I do nothing of Myself. But as My Father has taught Me, I speak these things." },
-      { "n": 29, "text": "And He who sent Me is with Me. The Father has not left Me alone. For I do always those things that please Him." },
-      { "n": 30, "text": "As He spoke these words, many believed on Him." },
-      { "n": 31, "text": "Then said Jesus to those Jews who believed on Him: If you continue in My word, then you are My disciples indeed." },
-      { "n": 32, "text": "And you will know the truth, and the truth will make you free." },
-      { "n": 33, "text": "They answered Him: We are Abraham's seed (family line), and were never in bondage (slavery) to any man. How do You say: You will be made free?" },
-      { "n": 34, "text": "Jesus answered them: Verily, verily (truly, truly), I say to you: Whoever commits sin (not doing what God wants) is the servant of sin (not doing what God wants)." },
-      { "n": 35, "text": "And the servant does not abide (stay) in the house for ever. But the Son abides (stays) ever." },
-      { "n": 36, "text": "If the Son therefore (because of this) will make you free, you will be free indeed." },
-      { "n": 37, "text": "I know that you are Abraham's seed (family line). But you seek to kill Me, because My word has no place in you." },
-      { "n": 38, "text": "I speak that which I have seen with My Father. And you do that which you have seen with your father." },
-      { "n": 39, "text": "They answered and said to Him: Abraham is our father. Jesus said to them: If you were Abraham's children, you would do the works of Abraham." },
-      { "n": 40, "text": "But now you seek to kill Me, a man who has told you the truth, which I have heard of God. Abraham did not do this." },
-      { "n": 41, "text": "You do the deeds of your father. Then they said to Him: We are not born of fornication (sexual sin). We have one Father, even (that is) God." },
-      { "n": 42, "text": "Jesus said to them: If God were your Father, you would love Me. For I proceeded forth and came from God. Neither came I of Myself, but He sent Me." },
-      { "n": 43, "text": "Why do you not understand My speech? Even (that is) because you cannot hear My word." },
-      { "n": 44, "text": "You are of your father the devil, and the lusts (wrong desires) of your father you will do. He was a murderer from the beginning, and abode (stayed) not in the truth, because there is no truth in him. When he speaks a lie, he speaks of his own. For he is a liar, and the father of it." },
-      { "n": 45, "text": "And because I tell you the truth, you do not believe Me." },
-      { "n": 46, "text": "Which of you convinces (proves) Me of sin (not doing what God wants)? And if I say the truth, why do you not believe Me?" },
-      { "n": 47, "text": "The one who is of God hears God's words. You therefore (because of this) do not hear them, because you are not of God." },
-      { "n": 48, "text": "Then answered the Jews, and said to Him: Do we not say well that You are a Samaritan, and have a devil (demon)?" },
-      { "n": 49, "text": "Jesus answered: I do not have a devil (demon). But I honor My Father, and you dishonor Me." },
-      { "n": 50, "text": "And I seek not My own glory. There is One who seeks and judges." },
-      { "n": 51, "text": "Verily, verily (truly, truly), I say to you: If a man keep My saying, he will never see death." },
-      { "n": 52, "text": "Then said the Jews to Him: Now we know that You have a devil (demon). Abraham is dead, and the prophets. And You say: If a man keep My saying, he will never taste of death." },
-      { "n": 53, "text": "Are You greater than our father Abraham, who is dead? And the prophets are dead. Whom do You make Yourself?" },
-      { "n": 54, "text": "Jesus answered: If I honor Myself, My honor is nothing. It is My Father who honors Me, of whom you say that He is your God." },
-      { "n": 55, "text": "Yet you have not known Him. But I know Him. And if I should say, I know Him not, I would be a liar like you. But I know Him, and keep His saying." },
-      { "n": 56, "text": "Your father Abraham rejoiced to see My day. And he saw it, and was glad." },
-      { "n": 57, "text": "Then said the Jews to Him: You are not yet 50 years old, and have You seen Abraham?" },
-      { "n": 58, "text": "Jesus said to them: Verily, verily (truly, truly), I say to you: Before Abraham was, I am." },
-      { "n": 59, "text": "Then they took up stones to cast at Him. But Jesus hid Himself, and went out of the temple, going through the middle of them, and so passed by." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/john-chapter-8/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "9": {
-    "verses": [
-      { "n": 1, "text": "And as Jesus passed by, He saw a man who was blind from his birth." },
-      { "n": 2, "text": "And His disciples asked Him, saying: Master (Teacher), who did sin (fail to do what God wants), this man, or his parents, that he was born blind?" },
-      { "n": 3, "text": "Jesus answered: Neither has this man sinned (failed to do what God wants), nor his parents. But that the works of God should be made manifest (shown) in him." },
-      { "n": 4, "text": "I must work the works of Him who sent Me, while it is day. The night comes, when no man can work." },
-      { "n": 5, "text": "As long as I am in the world, I am the light of the world." },
-      { "n": 6, "text": "When He had spoken this, He spat on the ground, and made clay of the spittle (spit). And He anointed (spread) the eyes of the blind man with the clay," },
-      { "n": 7, "text": "And said to him: Go, wash in the pool of Siloam, (which is by interpretation, Sent). He went his way therefore (because of this), and washed, and came seeing." },
-      { "n": 8, "text": "The neighbors therefore (because of this), and those who before had seen him that he was blind, said: Is not this he who sat and begged?" },
-      { "n": 9, "text": "Some said: This is he. Others said: He is like him. But he said: I am he." },
-      { "n": 10, "text": "So they said to him: How were your eyes opened?" },
-      { "n": 11, "text": "He answered and said: A man that is called (named) Jesus made clay, and anointed (spread it on) my eyes, and said to me: Go to the pool of Siloam, and wash. And I went and washed, and I received sight." },
-      { "n": 12, "text": "Then they said to him: Where is He? He said: I do not know." },
-      { "n": 13, "text": "They brought to the Pharisees him who before was blind." },
-      { "n": 14, "text": "And it was the sabbath day when Jesus made the clay, and opened his eyes." },
-      { "n": 15, "text": "Then again the Pharisees also asked him how he had received his sight. He said to them: He put clay upon my eyes, and I washed, and do see." },
-      { "n": 16, "text": "So some of the Pharisees said: This man is not of God, because He does not keep the sabbath day. Others said: How can a man who is a sinner (one who does not do what God wants) do such miracles? And there was a division among them." },
-      { "n": 17, "text": "They said to the blind man again: What do you say of Him, that He has opened your eyes? He said: He is a prophet." },
-      { "n": 18, "text": "But the Jews did not believe about him, that he had been blind, and received his sight, until they called (told to come) the parents of him who had received his sight." },
-      { "n": 19, "text": "And they asked them, saying: Is this your son, who you say was born blind? How then does he now see?" },
-      { "n": 20, "text": "His parents answered them and said: We know that this is our son, and that he was born blind." },
-      { "n": 21, "text": "But by what means he now sees, we do not know. Or who has opened his eyes, we do not know. He is of age (old enough). Ask him. He will speak for himself." },
-      { "n": 22, "text": "These words spoke his parents, because they feared the Jews. For the Jews had agreed already, that if any man did confess (say openly) that He was Christ, he should be put out of the synagogue (Jewish house of prayer and Scripture teaching)." },
-      { "n": 23, "text": "Therefore (because of this) said his parents: He is of age (old enough). Ask him." },
-      { "n": 24, "text": "Then again they called (told to come) the man who was blind, and said to him: Give God the praise. We know that this man is a sinner (one who does not do what God wants)." },
-      { "n": 25, "text": "He answered and said: Whether He is a sinner (one who does not do what God wants) or not, I do not know. One thing I know, that, whereas I was blind, now I see." },
-      { "n": 26, "text": "Then they said to him again: What did He do to you? How did He open your eyes?" },
-      { "n": 27, "text": "He answered them: I have told you already, and you did not hear. Why would you hear it again? Will you also be His disciples?" },
-      { "n": 28, "text": "Then they reviled (insulted) him, and said: You are His disciple. But we are Moses' disciples." },
-      { "n": 29, "text": "We know that God spoke to Moses. As for this fellow, we do not know where He is from." },
-      { "n": 30, "text": "The man answered and said to them: Why herein is a marvellous (amazing) thing, that you do not know where He is from, and yet He has opened my eyes." },
-      { "n": 31, "text": "Now we know that God does not hear sinners (people who do not do what God wants). But if any man is a worshipper of God, and does His will (desire), him He hears." },
-      { "n": 32, "text": "Since the world began it was not heard that any man opened the eyes of one who was born blind." },
-      { "n": 33, "text": "If this man were not of God, He could do nothing." },
-      { "n": 34, "text": "They answered and said to him: You were altogether born in sins (times of not doing what God wants), and do you teach us? And they cast him out." },
-      { "n": 35, "text": "Jesus heard that they had cast him out. And when He had found him, He said to him: Do you believe on the Son of God?" },
-      { "n": 36, "text": "He answered and said: Who is He, Lord, that I might believe on Him?" },
-      { "n": 37, "text": "And Jesus said to him: You have both seen Him, and it is He who talks with you." },
-      { "n": 38, "text": "And he said: Lord, I believe. And he worshipped Him." },
-      { "n": 39, "text": "And Jesus said: For judgment I am come into this world, that those who do not see might see. And that those who see might be made blind." },
-      { "n": 40, "text": "And some of the Pharisees who were with Him heard these words, and said to Him: Are we blind also?" },
-      { "n": 41, "text": "Jesus said to them: If you were blind, you would have no sin (not doing what God wants). But now you say: We see. Therefore (because of this) your sin (not doing what God wants) remains." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/john-chapter-9/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase and was missing verse 41), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "10": {
-    "verses": [
-      { "n": 1, "text": "Verily, verily (truly, truly), I say to you: The one who does not enter by the door into the sheepfold (sheep pen), but climbs up some other way, the same is a thief and a robber." },
-      { "n": 2, "text": "But the one who enters in by the door is the shepherd of the sheep." },
-      { "n": 3, "text": "To him the porter (doorkeeper) opens. And the sheep hear his voice. And he calls (tells to come) his own sheep by name, and leads them out." },
-      { "n": 4, "text": "And when he puts forth his own sheep, he goes before them, and the sheep follow him. For they know his voice." },
-      { "n": 5, "text": "And a stranger they will not follow, but will flee from him. For they do not know the voice of strangers." },
-      { "n": 6, "text": "This parable (story with a lesson) Jesus spoke to them. But they did not understand what things they were which He spoke to them." },
-      { "n": 7, "text": "Then said Jesus to them again: Verily, verily (truly, truly), I say to you: I am the door of the sheep." },
-      { "n": 8, "text": "All who ever came before Me are thieves and robbers. But the sheep did not hear them." },
-      { "n": 9, "text": "I am the door. By Me if any man enter in, he will be saved, and will go in and out, and find pasture (food)." },
-      { "n": 10, "text": "The thief comes not, but to steal, and to kill, and to destroy. I am come that they might have life, and that they might have it more abundantly (overflowing)." },
-      { "n": 11, "text": "I am the good shepherd. The good shepherd gives His life for the sheep." },
-      { "n": 12, "text": "But the one who is a hireling (hired worker), and not the shepherd, whose own the sheep are not, sees the wolf coming, and leaves the sheep, and flees. And the wolf catches them, and scatters the sheep." },
-      { "n": 13, "text": "The hireling (hired worker) flees, because he is a hireling, and does not care for the sheep." },
-      { "n": 14, "text": "I am the good shepherd, and know My sheep, and am known of Mine." },
-      { "n": 15, "text": "As the Father knows Me, even so (in the same way) I know the Father. And I lay down My life for the sheep." },
-      { "n": 16, "text": "And other sheep I have, which are not of this fold (pen). Them also I must bring, and they will hear My voice. And there will be one fold, and one shepherd." },
-      { "n": 17, "text": "Therefore (because of this) does My Father love Me, because I lay down My life, that I might take it again." },
-      { "n": 18, "text": "No man takes it from Me, but I lay it down of Myself. I have power to lay it down, and I have power to take it again. This commandment have I received of My Father." },
-      { "n": 19, "text": "There was a division therefore (because of this) again among the Jews for these sayings." },
-      { "n": 20, "text": "And many of them said: He has a devil (demon), and is mad (crazy). Why do you hear Him?" },
-      { "n": 21, "text": "Others said: These are not the words of one who has a devil (demon). Can a devil open the eyes of the blind?" },
-      { "n": 22, "text": "And it was at Jerusalem the feast of the dedication, and it was winter." },
-      { "n": 23, "text": "And Jesus walked in the temple in Solomon's porch." },
-      { "n": 24, "text": "Then the Jews came round about (all around) Him, and said to Him: How long do You make us to doubt? If You are the Christ, tell us plainly." },
-      { "n": 25, "text": "Jesus answered them: I told you, and you did not believe. The works that I do in My Father's name, they bear witness of Me." },
-      { "n": 26, "text": "But you do not believe, because you are not of My sheep, as I said to you." },
-      { "n": 27, "text": "My sheep hear My voice, and I know them, and they follow Me." },
-      { "n": 28, "text": "And I give to them eternal life, and they will never perish (be destroyed). Neither will any man pluck (snatch) them out of My hand." },
-      { "n": 29, "text": "My Father, who gave them to Me, is greater than all. And no man is able to pluck (snatch) them out of My Father's hand." },
-      { "n": 30, "text": "I and My Father are one." },
-      { "n": 31, "text": "Then the Jews took up stones again to stone Him." },
-      { "n": 32, "text": "Jesus answered them: Many good works have I shown you from My Father. For which of those works do you stone Me?" },
-      { "n": 33, "text": "The Jews answered Him, saying: For a good work we do not stone You, but for blasphemy (speaking against God). And because You, being a man, make Yourself God." },
-      { "n": 34, "text": "Jesus answered them: Is it not written in your law: I said, You are gods?" },
-      { "n": 35, "text": "If He called (named) them gods, to whom the word of God came, and the scripture cannot be broken," },
-      { "n": 36, "text": "Do you say of Him, whom the Father has sanctified (set apart), and sent into the world: You blaspheme (speak against God), because I said, I am the Son of God?" },
-      { "n": 37, "text": "If I do not do the works of My Father, do not believe Me." },
-      { "n": 38, "text": "But if I do, though you do not believe Me, believe the works. So you may know, and believe, that the Father is in Me, and I in Him." },
-      { "n": 39, "text": "Therefore (because of this) they sought again to take Him. But He escaped out of their hand," },
-      { "n": 40, "text": "And went away again beyond Jordan into the place where John at first baptized. And there He abode (stayed)." },
-      { "n": 41, "text": "And many came to Him, and said: John did no miracle. But all things that John spoke of this man were true." },
-      { "n": 42, "text": "And many believed on Him there." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/john-chapter-10/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "11": {
-    "verses": [
-      { "n": 1, "text": "Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha." },
-      { "n": 2, "text": "It was that Mary who anointed the Lord with ointment (perfume), and wiped His feet with her hair, whose brother Lazarus was sick." },
-      { "n": 3, "text": "So his sisters sent to Jesus, saying: Lord, look, he whom You love is sick." },
-      { "n": 4, "text": "When Jesus heard that, He said: This sickness is not unto death, but for the glory of God, that the Son of God might be glorified by it." },
-      { "n": 5, "text": "Now Jesus loved Martha, and her sister, and Lazarus." },
-      { "n": 6, "text": "When He had heard therefore (because of this) that Lazarus was sick, He abode (stayed) 2 days still in the same place where He was." },
-      { "n": 7, "text": "Then after that He said to His disciples: Let us go into Judea again." },
-      { "n": 8, "text": "His disciples said to Him: Master (Teacher), the Jews of late sought to stone You. And are You going there again?" },
-      { "n": 9, "text": "Jesus answered: Are there not 12 hours in the day? If any man walks in the day, he does not stumble, because he sees the light of this world." },
-      { "n": 10, "text": "But if a man walks in the night, he stumbles, because there is no light in him." },
-      { "n": 11, "text": "These things He said. And after that He said to them: Our friend Lazarus sleeps. But I go, that I may awake him out of sleep." },
-      { "n": 12, "text": "Then said His disciples: Lord, if he sleeps, he will do well." },
-      { "n": 13, "text": "However Jesus spoke of his death. But they thought that He had spoken of taking of rest in sleep." },
-      { "n": 14, "text": "Then said Jesus to them plainly: Lazarus is dead." },
-      { "n": 15, "text": "And I am glad for your sakes that I was not there, so that you may believe. Nevertheless let us go to him." },
-      { "n": 16, "text": "Then said Thomas, who is called (named) Didymus (the Twin), to his fellow disciples: Let us also go, that we may die with Him." },
-      { "n": 17, "text": "Then when Jesus came, He found that Lazarus had lain in the grave 4 days already." },
-      { "n": 18, "text": "Now Bethany was near to Jerusalem, about 15 furlongs (about 2 miles) off." },
-      { "n": 19, "text": "And many of the Jews came to Martha and Mary, to comfort them about their brother." },
-      { "n": 20, "text": "Then Martha, as soon as she heard that Jesus was coming, went and met Him. But Mary sat still in the house." },
-      { "n": 21, "text": "Then said Martha to Jesus: Lord, if You had been here, my brother had not died." },
-      { "n": 22, "text": "But I know, that even now (right now), whatever You will ask of God, God will give it to You." },
-      { "n": 23, "text": "Jesus said to her: Your brother will rise again." },
-      { "n": 24, "text": "Martha said to Him: I know that he will rise again in the resurrection (rising from the dead) at the last day." },
-      { "n": 25, "text": "Jesus said to her: I am the resurrection (rising from the dead), and the life. The one who believes in Me, though he were dead, yet will he live." },
-      { "n": 26, "text": "And whoever lives and believes in Me will never die. Do you believe this?" },
-      { "n": 27, "text": "She said to Him: Yes, Lord. I believe that You are the Christ, the Son of God, who should come into the world." },
-      { "n": 28, "text": "And when she had said this, she went her way, and called (told to come) Mary her sister secretly, saying: The Master (Teacher) has come, and calls (tells to come) for you." },
-      { "n": 29, "text": "As soon as Mary heard that, she arose quickly, and came to Him." },
-      { "n": 30, "text": "Now Jesus had not yet come into the town, but was in that place where Martha met Him." },
-      { "n": 31, "text": "The Jews then who were with Mary in the house, and comforted her, when they saw Mary, that she rose up quickly and went out, followed her, saying: She goes to the grave to weep there." },
-      { "n": 32, "text": "Then when Mary had come where Jesus was, and saw Him, she fell down at His feet, saying to Him: Lord, if You had been here, my brother had not died." },
-      { "n": 33, "text": "When Jesus therefore (because of this) saw her weeping, and the Jews also weeping who came with her, He groaned in the spirit, and was troubled (deeply upset)," },
-      { "n": 34, "text": "And said: Where have you laid him? They said to Him: Lord, come and see." },
-      { "n": 35, "text": "Jesus wept." },
-      { "n": 36, "text": "Then said the Jews: Look how He loved him." },
-      { "n": 37, "text": "And some of them said: Could not this man, who opened the eyes of the blind, have caused that even (yes, also) this man should not have died?" },
-      { "n": 38, "text": "Jesus therefore (because of this) again groaning in Himself came to the grave. It was a cave, and a stone lay upon it." },
-      { "n": 39, "text": "Jesus said: Take away the stone. Martha, the sister of him who was dead, said to Him: Lord, by this time he stinks. For he has been dead 4 days." },
-      { "n": 40, "text": "Jesus said to her: Did I not say to you, that, if you would believe, you would see the glory of God?" },
-      { "n": 41, "text": "Then they took away the stone from the place where the dead was laid. And Jesus lifted up His eyes, and said: Father, I thank You that You have heard Me." },
-      { "n": 42, "text": "And I knew that You hear Me always. But because of the people who stand by I said it, that they may believe that You have sent Me." },
-      { "n": 43, "text": "And when He had spoken this, He cried with a loud voice: Lazarus, come forth." },
-      { "n": 44, "text": "And he who was dead came forth, bound hand and foot with graveclothes (burial cloths). And his face was bound about with a napkin (cloth). Jesus said to them: Loose him, and let him go." },
-      { "n": 45, "text": "Then many of the Jews who came to Mary, and had seen the things which Jesus did, believed on Him." },
-      { "n": 46, "text": "But some of them went their ways to the Pharisees, and told them what things Jesus had done." },
-      { "n": 47, "text": "Then the chief priests and the Pharisees gathered a council, and said: What do we do? For this man does many miracles." },
-      { "n": 48, "text": "If we let Him alone like this, all men will believe on Him. And the Romans will come and take away both our place and nation." },
-      { "n": 49, "text": "And one of them, named Caiaphas, being the high priest that same year, said to them: You know nothing at all," },
-      { "n": 50, "text": "Nor consider that it is expedient (better) for us, that one man should die for the people, and that the whole nation not perish (be destroyed)." },
-      { "n": 51, "text": "And this he spoke not of himself. But being high priest that year, he prophesied (spoke God's message) that Jesus should die for that nation," },
-      { "n": 52, "text": "And not for that nation only, but that also He should gather together in one the children of God who were scattered abroad." },
-      { "n": 53, "text": "Then from that day forth they took counsel together (made plans) to put Him to death." },
-      { "n": 54, "text": "Jesus therefore (because of this) walked no more openly among the Jews. But He went from there to a country near to the wilderness (desert), into a city called (named) Ephraim, and there continued with His disciples." },
-      { "n": 55, "text": "And the Jews' passover was nigh at hand (near). And many went out of the country up to Jerusalem before the passover, to purify (make clean) themselves." },
-      { "n": 56, "text": "Then they sought for Jesus, and spoke among themselves, as they stood in the temple: What do you think, that He will not come to the feast?" },
-      { "n": 57, "text": "Now both the chief priests and the Pharisees had given a commandment, that, if any man knew where He was, he should show it, that they might take Him." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/new-testament/john/john-chapter-11/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "12": {
-    "verses": [
-      { "n": 1, "text": "Then Jesus 6 days before the passover came to Bethany, where Lazarus was who had been dead, whom He raised from the dead." },
-      { "n": 2, "text": "There they made Him a supper. And Martha served. But Lazarus was one of those who sat at the table with Him." },
-      { "n": 3, "text": "Then Mary took a pound of ointment (perfume) of spikenard (a plant oil), very costly, and anointed the feet of Jesus, and wiped His feet with her hair. And the house was filled with the odor (smell) of the ointment." },
-      { "n": 4, "text": "Then said one of His disciples, Judas Iscariot, Simon's son, who should betray Him:" },
-      { "n": 5, "text": "Why was not this ointment (perfume) sold for 300 pence (pieces of silver), and given to the poor?" },
-      { "n": 6, "text": "This he said, not that he cared for the poor, but because he was a thief, and had the bag (money bag), and bare (took) what was put in it." },
-      { "n": 7, "text": "Then said Jesus: Let her alone. Against the day of My burying has she kept this." },
-      { "n": 8, "text": "For the poor always you have with you. But Me you do not have always." },
-      { "n": 9, "text": "Many people of the Jews therefore (because of this) knew that He was there. And they came not for Jesus' sake only, but that they might see Lazarus also, whom He had raised from the dead." },
-      { "n": 10, "text": "But the chief priests consulted (planned) that they might put Lazarus also to death," },
-      { "n": 11, "text": "Because by reason of him many of the Jews went away, and believed on Jesus." },
-      { "n": 12, "text": "On the next day many people who had come to the feast, when they heard that Jesus was coming to Jerusalem," },
-      { "n": 13, "text": "Took branches of palm trees, and went out to meet Him, and cried: Hosanna (Save us now). Blessed is the King of Israel who comes in the name of the Lord." },
-      { "n": 14, "text": "And Jesus, when He had found a young donkey, sat on it, as it is written:" },
-      { "n": 15, "text": "Fear not, daughter of Sion (Zion). Look, your King comes, sitting on a donkey's colt (young donkey)." },
-      { "n": 16, "text": "These things His disciples did not understand at the first. But when Jesus was glorified, then they remembered that these things were written of Him, and that they had done these things to Him." },
-      { "n": 17, "text": "The people therefore (because of this) who were with Him when He called (told to come) Lazarus out of his grave, and raised him from the dead, bare record (told about it)." },
-      { "n": 18, "text": "For this cause the people also met Him, for they heard that He had done this miracle." },
-      { "n": 19, "text": "The Pharisees therefore (because of this) said among themselves: Do you perceive (see) how you prevail nothing (are getting nowhere)? Look, the world is gone after Him." },
-      { "n": 20, "text": "And there were certain Greeks among those who came up to worship at the feast." },
-      { "n": 21, "text": "The same came therefore (because of this) to Philip, who was of Bethsaida of Galilee, and desired (asked) him, saying: Sir, we would see Jesus." },
-      { "n": 22, "text": "Philip came and told Andrew. And again Andrew and Philip told Jesus." },
-      { "n": 23, "text": "And Jesus answered them, saying: The hour has come, that the Son of man should be glorified." },
-      { "n": 24, "text": "Verily, verily (truly, truly), I say to you: Except a corn (grain) of wheat fall into the ground and die, it abides (stays) alone. But if it dies, it brings forth much fruit." },
-      { "n": 25, "text": "The one who loves his life will lose it. And the one who hates his life in this world will keep it unto life eternal." },
-      { "n": 26, "text": "If any man serve Me, let him follow Me. And where I am, there will also My servant be. If any man serve Me, him will My Father honor." },
-      { "n": 27, "text": "Now is My soul troubled (deeply upset). And what shall I say? Father, save Me from this hour. But for this cause came I unto this hour." },
-      { "n": 28, "text": "Father, glorify Your name. Then there came a voice from heaven, saying: I have both glorified it, and will glorify it again." },
-      { "n": 29, "text": "The people therefore (because of this), who stood by, and heard it, said that it thundered. Others said: An angel spoke to Him." },
-      { "n": 30, "text": "Jesus answered and said: This voice came not because of Me, but for your sakes." },
-      { "n": 31, "text": "Now is the judgment of this world. Now will the prince (ruler) of this world be cast out." },
-      { "n": 32, "text": "And I, if I be lifted up from the earth, will draw all men unto Me." },
-      { "n": 33, "text": "This He said, signifying (showing) what death He should die." },
-      { "n": 34, "text": "The people answered Him: We have heard out of the law that Christ abides (lives) for ever. And how do You say: The Son of man must be lifted up? Who is this Son of man?" },
-      { "n": 35, "text": "Then Jesus said to them: Yet a little while is the light with you. Walk while you have the light, lest (or else) darkness come upon you. For the one who walks in darkness does not know where he goes." },
-      { "n": 36, "text": "While you have light, believe in the light, that you may be the children of light. These things spoke Jesus, and departed, and did hide Himself from them." },
-      { "n": 37, "text": "But though He had done so many miracles before them, yet they did not believe on Him," },
-      { "n": 38, "text": "That the saying of Esaias (Isaiah) the prophet might be fulfilled, which he spoke: Lord, who has believed our report (message)? And to whom has the arm of the Lord been revealed (made known)?" },
-      { "n": 39, "text": "Therefore (because of this) they could not believe, because Esaias (Isaiah) said again," },
-      { "n": 40, "text": "He has blinded their eyes, and hardened their heart, that they should not see with their eyes, nor understand with their heart, and be converted (turn to God), and I should heal them." },
-      { "n": 41, "text": "These things said Esaias (Isaiah), when he saw His glory, and spoke of Him." },
-      { "n": 42, "text": "Nevertheless among the chief rulers also many believed on Him. But because of the Pharisees they did not confess (say openly) Him, lest (or else) they should be put out of the synagogue (Jewish house of prayer and Scripture teaching)." },
-      { "n": 43, "text": "For they loved the praise of men more than the praise of God." },
-      { "n": 44, "text": "Jesus cried and said: The one who believes on Me, believes not on Me, but on Him who sent Me." },
-      { "n": 45, "text": "And the one who sees Me sees Him who sent Me." },
-      { "n": 46, "text": "I am come a light into the world, that whoever believes on Me should not abide (stay) in darkness." },
-      { "n": 47, "text": "And if any man hear My words, and does not believe, I judge him not. For I came not to judge the world, but to save the world." },
-      { "n": 48, "text": "The one who rejects Me, and does not receive My words, has One who judges him. The word that I have spoken, the same will judge him in the last day." },
-      { "n": 49, "text": "For I have not spoken of Myself. But the Father who sent Me, He gave Me a commandment, what I should say, and what I should speak." },
-      { "n": 50, "text": "And I know that His commandment is life everlasting. Whatever I speak therefore (because of this), even as (just as) the Father said to Me, so I speak." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/john-chapter-12/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "13": {
-    "verses": [
-      { "n": 1, "text": "Now before the feast of the passover, when Jesus knew that His hour had come that He should depart out of this world unto the Father, having loved His own who were in the world, He loved them unto the end." },
-      { "n": 2, "text": "And supper being ended, the devil having now put into the heart of Judas Iscariot, Simon's son, to betray Him," },
-      { "n": 3, "text": "Jesus knowing that the Father had given all things into His hands, and that He was come from God, and went to God," },
-      { "n": 4, "text": "He rose from supper, and laid aside His garments (outer clothes), and took a towel, and girded (tied) Himself." },
-      { "n": 5, "text": "After that He poured water into a basin, and began to wash the disciples' feet, and to wipe them with the towel with which He was girded (tied)." },
-      { "n": 6, "text": "Then He came to Simon Peter. And Peter said to Him: Lord, do You wash my feet?" },
-      { "n": 7, "text": "Jesus answered and said to him: What I do you do not know now. But you will know hereafter (later)." },
-      { "n": 8, "text": "Peter said to Him: You will never wash my feet. Jesus answered him: If I wash you not, you have no part with Me." },
-      { "n": 9, "text": "Simon Peter said to Him: Lord, not my feet only, but also my hands and my head." },
-      { "n": 10, "text": "Jesus said to him: The one who is washed needs not except to wash his feet, but is clean every whit (completely). And you are clean, but not all." },
-      { "n": 11, "text": "For He knew who should betray Him. Therefore (because of this) He said: You are not all clean." },
-      { "n": 12, "text": "So after He had washed their feet, and had taken His garments, and was set down again, He said to them: Do you know what I have done to you?" },
-      { "n": 13, "text": "You call (name) Me Master (Teacher) and Lord. And you say well, for so I am." },
-      { "n": 14, "text": "If I then, your Lord and Master (Teacher), have washed your feet, you also ought to wash one another's feet." },
-      { "n": 15, "text": "For I have given you an example, that you should do as I have done to you." },
-      { "n": 16, "text": "Verily, verily (truly, truly), I say to you: The servant is not greater than his lord (master). Neither is the one who is sent greater than the one who sent him." },
-      { "n": 17, "text": "If you know these things, happy are you if you do them." },
-      { "n": 18, "text": "I speak not of you all. I know whom I have chosen. But that the scripture may be fulfilled: The one who eats bread with Me has lifted up his heel against Me." },
-      { "n": 19, "text": "Now I tell you before it comes, that, when it has come to pass, you may believe that I am He." },
-      { "n": 20, "text": "Verily, verily (truly, truly), I say to you: The one who receives whomever I send receives Me. And the one who receives Me receives Him who sent Me." },
-      { "n": 21, "text": "When Jesus had thus said, He was troubled (deeply upset) in spirit, and testified (said openly), and said: Verily, verily (truly, truly), I say to you, that one of you will betray Me." },
-      { "n": 22, "text": "Then the disciples looked one on another, doubting (wondering) of whom He spoke." },
-      { "n": 23, "text": "Now there was leaning on Jesus' bosom (chest) one of His disciples, whom Jesus loved." },
-      { "n": 24, "text": "Simon Peter therefore (because of this) beckoned (signaled) to him, that he should ask who it should be of whom He spoke." },
-      { "n": 25, "text": "He then lying on Jesus' breast said to Him: Lord, who is it?" },
-      { "n": 26, "text": "Jesus answered: He it is, to whom I will give a sop (piece of bread), when I have dipped it. And when He had dipped the sop, He gave it to Judas Iscariot, the son of Simon." },
-      { "n": 27, "text": "And after the sop (piece of bread) Satan entered into him. Then said Jesus to him: What you do, do quickly." },
-      { "n": 28, "text": "Now no man at the table knew for what intent (reason) He spoke this to him." },
-      { "n": 29, "text": "For some of them thought, because Judas had the bag (money bag), that Jesus had said to him: Buy those things that we have need of against (for) the feast. Or, that he should give something to the poor." },
-      { "n": 30, "text": "He then having received the sop (piece of bread) went right away out. And it was night." },
-      { "n": 31, "text": "So, when he had gone out, Jesus said: Now is the Son of man glorified, and God is glorified in Him." },
-      { "n": 32, "text": "If God is glorified in Him, God will also glorify Him in Himself, and will right away glorify Him." },
-      { "n": 33, "text": "Little children, yet a little while I am with you. You will seek Me. And as I said to the Jews: Where I go, you cannot come. So now I say to you." },
-      { "n": 34, "text": "A new commandment I give to you, that you love one another. As I have loved you, that you also love one another." },
-      { "n": 35, "text": "By this will all men know that you are My disciples, if you have love one to another." },
-      { "n": 36, "text": "Simon Peter said to Him: Lord, where do You go? Jesus answered him: Where I go, you cannot follow Me now. But you will follow Me afterwards." },
-      { "n": 37, "text": "Peter said to Him: Lord, why cannot I follow You now? I will lay down my life for Your sake." },
-      { "n": 38, "text": "Jesus answered him: Will you lay down your life for My sake? Verily, verily (truly, truly), I say to you: The cock (rooster) will not crow, till you have denied Me 3 times." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/john-chapter-13/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "14": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. The Holy Spirit is named instead of a bare he/him where it could be unclear.",
-    "verses": [
-      { "n": 1, "text": "Let not your heart be troubled (worried). You believe in God. Believe also in Me." },
-      { "n": 2, "text": "In My Father's house are many mansions (homes). If it were not so, I would have told you. I go to prepare a place for you." },
-      { "n": 3, "text": "And if I go and prepare a place for you, I will come again, and receive you unto Myself, that where I am, there you may be also." },
-      { "n": 4, "text": "And where I go you know, and the way you know." },
-      { "n": 5, "text": "Thomas said to Him: Lord, we do not know where You go. And how can we know the way?" },
-      { "n": 6, "text": "Jesus said to him: I am the way, the truth, and the life. No man comes unto the Father, but by Me." },
-      { "n": 7, "text": "If you had known Me, you would have known My Father also. And from now on you know Him, and have seen Him." },
-      { "n": 8, "text": "Philip said to Him: Lord, show us the Father, and it is enough for us." },
-      { "n": 9, "text": "Jesus said to him: Have I been so long time with you, and yet have you not known Me, Philip? The one who has seen Me has seen the Father. And how do you say then: Show us the Father?" },
-      { "n": 10, "text": "Do you not believe that I am in the Father, and the Father in Me? The words that I speak to you I speak not of Myself. But the Father who dwells (lives) in Me, He does the works." },
-      { "n": 11, "text": "Believe Me that I am in the Father, and the Father in Me. Or else believe Me for the very works' sake." },
-      { "n": 12, "text": "Verily, verily (truly, truly), I say to you: The one who believes on Me, the works that I do they will do also. And greater works than these will they do, because I go unto My Father." },
-      { "n": 13, "text": "And whatever you will ask in My name, that will I do, that the Father may be glorified in the Son." },
-      { "n": 14, "text": "If you will ask any thing in My name, I will do it." },
-      { "n": 15, "text": "If you love Me, keep My commandments." },
-      { "n": 16, "text": "And I will pray the Father, and He will give you another Comforter (Helper), that the Comforter may abide (stay) with you for ever," },
-      { "n": 17, "text": "Even (that is) the Spirit of truth, whom the world cannot receive, because it does not see the Spirit, neither knows the Spirit. But you know the Spirit. For the Spirit dwells (lives) with you, and will be in you." },
-      { "n": 18, "text": "I will not leave you comfortless (alone like orphans). I will come to you." },
-      { "n": 19, "text": "Yet a little while, and the world sees Me no more. But you see Me. Because I live, you will live also." },
-      { "n": 20, "text": "At that day you will know that I am in My Father, and you in Me, and I in you." },
-      { "n": 21, "text": "The one who has My commandments, and keeps them, that is the one who loves Me. And the one who loves Me will be loved of My Father, and I will love them, and will manifest (show) Myself to them." },
-      { "n": 22, "text": "Judas said to Him, not Iscariot: Lord, how is it that You will manifest (show) Yourself to us, and not to the world?" },
-      { "n": 23, "text": "Jesus answered and said to him: If anyone love Me, they will keep My words. And My Father will love them, and We will come unto them, and make Our abode (home) with them." },
-      { "n": 24, "text": "The one who does not love Me does not keep My sayings. And the word which you hear is not Mine, but the Father's who sent Me." },
-      { "n": 25, "text": "These things have I spoken to you, being yet present with you." },
-      { "n": 26, "text": "But the Comforter (Helper), which is the Holy Spirit, whom the Father will send in My name, the Holy Spirit will teach you all things, and bring all things to your remembrance, whatever I have said to you." },
-      { "n": 27, "text": "Peace I leave with you, My peace I give to you. Not as the world gives, give I to you. Let not your heart be troubled (worried), neither let it be afraid." },
-      { "n": 28, "text": "You have heard how I said to you: I go away, and come again unto you. If you loved Me, you would rejoice, because I said: I go unto the Father. For My Father is greater than I." },
-      { "n": 29, "text": "And now I have told you before it comes to pass, that, when it has come to pass, you might believe." },
-      { "n": 30, "text": "From now on I will not talk much with you. For the prince (ruler) of this world comes, and has nothing in Me." },
-      { "n": 31, "text": "But that the world may know that I love the Father, and as the Father gave Me commandment, even so (in the same way) I do. Arise (get up), let us go from here." }
-    ]
-  },
-  "15": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. The Holy Spirit is named instead of a bare he/him where it could be unclear.",
-    "verses": [
-      { "n": 1, "text": "I am the true vine, and My Father is the husbandman (farmer)." },
-      { "n": 2, "text": "Every branch in Me that does not bear fruit He takes away. And every branch that bears fruit, He purges (cleans) it, that it may bring forth more fruit." },
-      { "n": 3, "text": "Now you are clean through the word which I have spoken to you." },
-      { "n": 4, "text": "Abide (stay) in Me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine, no more can you, except you abide in Me." },
-      { "n": 5, "text": "I am the vine, you are the branches. The one who abides (stays) in Me, and I in them, the same brings forth much fruit. For without Me you can do nothing." },
-      { "n": 6, "text": "If anyone abide (stay) not in Me, they are cast forth as a branch, and are withered (dried up). And men gather them, and cast them into the fire, and they are burned." },
-      { "n": 7, "text": "If you abide (stay) in Me, and My words abide in you, you will ask what you will, and it will be done to you." },
-      { "n": 8, "text": "Herein is My Father glorified, that you bear much fruit. So will you be My disciples." },
-      { "n": 9, "text": "As the Father has loved Me, so have I loved you. Continue in My love." },
-      { "n": 10, "text": "If you keep My commandments, you will abide (stay) in My love. Even as (just as) I have kept My Father's commandments, and abide in His love." },
-      { "n": 11, "text": "These things have I spoken to you, that My joy might remain in you, and that your joy might be full." },
-      { "n": 12, "text": "This is My commandment, that you love one another, as I have loved you." },
-      { "n": 13, "text": "Greater love has no one than this, that a person lay down (give up) their life for their friends." },
-      { "n": 14, "text": "You are My friends, if you do whatever I command you." },
-      { "n": 15, "text": "From now on I call (name) you not servants. For the servant does not know what his lord (master) does. But I have called (named) you friends. For all things that I have heard of My Father I have made known to you." },
-      { "n": 16, "text": "You have not chosen Me, but I have chosen you, and ordained (appointed) you, that you should go and bring forth fruit, and that your fruit should remain. So whatever you will ask of the Father in My name, He may give it you." },
-      { "n": 17, "text": "These things I command you, that you love one another." },
-      { "n": 18, "text": "If the world hate you, you know that it hated Me before it hated you." },
-      { "n": 19, "text": "If you were of the world, the world would love its own. But because you are not of the world, but I have chosen you out of the world, therefore (because of this) the world hates you." },
-      { "n": 20, "text": "Remember the word that I said to you: The servant is not greater than his lord (master). If they have persecuted (attacked) Me, they will also persecute you. If they have kept My saying, they will keep yours also." },
-      { "n": 21, "text": "But all these things will they do to you for My name's sake, because they do not know Him who sent Me." },
-      { "n": 22, "text": "If I had not come and spoken to them, they had not had sin (not doing what God wants). But now they have no cloak (cover) for their sin (not doing what God wants)." },
-      { "n": 23, "text": "The one who hates Me hates My Father also." },
-      { "n": 24, "text": "If I had not done among them the works which no other man did, they had not had sin (not doing what God wants). But now have they both seen and hated both Me and My Father." },
-      { "n": 25, "text": "But this comes to pass, that the word might be fulfilled that is written in their law: They hated Me without a cause." },
-      { "n": 26, "text": "But when the Comforter (Helper) is come, whom I will send to you from the Father, even (that is) the Spirit of truth, who proceeds (comes) from the Father, the Spirit will testify (tell) of Me." },
-      { "n": 27, "text": "And you also will bear witness, because you have been with Me from the beginning." }
-    ]
-  },
-  "16": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. The Holy Spirit is named instead of a bare he/him where it could be unclear.",
-    "verses": [
-      { "n": 1, "text": "These things have I spoken to you, that you should not be offended (fall away)." },
-      { "n": 2, "text": "They will put you out of the synagogues (Jewish houses of prayer and Scripture teaching). Yes, the time comes, that whoever kills you will think that they do God service." },
-      { "n": 3, "text": "And these things will they do to you, because they have not known the Father, nor Me." },
-      { "n": 4, "text": "But these things have I told you, that when the time comes, you may remember that I told you of them. And these things I did not say to you at the beginning, because I was with you." },
-      { "n": 5, "text": "But now I go My way to Him who sent Me. And none of you asks Me: Where do You go?" },
-      { "n": 6, "text": "But because I have said these things to you, sorrow has filled your heart." },
-      { "n": 7, "text": "Nevertheless I tell you the truth: It is expedient (better) for you that I go away. For if I do not go away, the Comforter (Helper) will not come to you. But if I depart, I will send the Comforter to you." },
-      { "n": 8, "text": "And when the Comforter has come, the Comforter will reprove (convict) the world of sin (not doing what God wants), and of righteousness (what is right), and of judgment:" },
-      { "n": 9, "text": "Of sin (not doing what God wants), because they do not believe on Me." },
-      { "n": 10, "text": "Of righteousness (what is right), because I go to My Father, and you see Me no more." },
-      { "n": 11, "text": "Of judgment, because the prince (ruler) of this world is judged." },
-      { "n": 12, "text": "I have yet many things to say to you, but you cannot bear them now." },
-      { "n": 13, "text": "But when the Spirit of truth has come, the Spirit will guide you into all truth. For the Spirit will not speak of Himself. But whatever the Spirit will hear, that will the Spirit speak. And the Spirit will show you things to come." },
-      { "n": 14, "text": "The Spirit will glorify Me. For the Spirit will receive of Mine, and will show it to you." },
-      { "n": 15, "text": "All things that the Father has are Mine. Therefore (because of this) I said, that the Spirit will take of Mine, and will show it to you." },
-      { "n": 16, "text": "A little while, and you will not see Me. And again, a little while, and you will see Me, because I go to the Father." },
-      { "n": 17, "text": "Then said some of His disciples among themselves: What is this that He says to us: A little while, and you will not see Me. And again, a little while, and you will see Me. And: Because I go to the Father?" },
-      { "n": 18, "text": "They said therefore (because of this): What is this that He says, A little while? We cannot tell what He says." },
-      { "n": 19, "text": "Now Jesus knew that they were desirous (wanted) to ask Him, and said to them: Do you ask among yourselves of what I said: A little while, and you will not see Me. And again, a little while, and you will see Me?" },
-      { "n": 20, "text": "Verily, verily (truly, truly), I say to you, that you will weep and lament (cry), but the world will rejoice. And you will be sorrowful, but your sorrow will be turned into joy." },
-      { "n": 21, "text": "A woman when she is in travail (giving birth) has sorrow, because her hour has come. But as soon as she is delivered of the child, she remembers no more the anguish (pain), for joy that a man is born into the world." },
-      { "n": 22, "text": "And you now therefore (because of this) have sorrow. But I will see you again, and your heart will rejoice, and your joy no man takes from you." },
-      { "n": 23, "text": "And in that day you will ask Me nothing. Verily, verily (truly, truly), I say to you: Whatever you will ask the Father in My name, He will give it you." },
-      { "n": 24, "text": "Until now you have asked nothing in My name. Ask, and you will receive, that your joy may be full." },
-      { "n": 25, "text": "These things have I spoken to you in proverbs (word pictures). But the time comes, when I will no more speak to you in proverbs, but I will show you plainly of the Father." },
-      { "n": 26, "text": "At that day you will ask in My name. And I do not say to you, that I will pray the Father for you." },
-      { "n": 27, "text": "For the Father Himself loves you, because you have loved Me, and have believed that I came out from God." },
-      { "n": 28, "text": "I came forth from the Father, and am come into the world. Again, I leave the world, and go to the Father." },
-      { "n": 29, "text": "His disciples said to Him: Look, now You speak plainly, and speak no proverb (word picture)." },
-      { "n": 30, "text": "Now are we sure that You know all things, and need not that any man should ask You. By this we believe that You came forth from God." },
-      { "n": 31, "text": "Jesus answered them: Do you now believe?" },
-      { "n": 32, "text": "Look, the hour comes, yes, is now come, that you will be scattered, every man to his own, and will leave Me alone. And yet I am not alone, because the Father is with Me." },
-      { "n": 33, "text": "These things I have spoken to you, that in Me you might have peace. In the world you will have tribulation (trouble). But be of good cheer (take courage). I have overcome the world." }
-    ]
-  },
-  "17": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "verses": [
-      { "n": 1, "text": "Jesus spoke these words, and lifted up His eyes to heaven, and said: Father, the hour has come. Glorify Your Son, that Your Son also may glorify You." },
-      { "n": 2, "text": "As You have given Him power over all flesh (all people), that He should give eternal life to as many as You have given Him." },
-      { "n": 3, "text": "And this is life eternal, that they might know You, the only true God, and Jesus Christ, whom You have sent." },
-      { "n": 4, "text": "I have glorified You on the earth. I have finished the work which You gave Me to do." },
-      { "n": 5, "text": "And now, O Father, glorify Me with Your own self, with the glory which I had with You before the world was." },
-      { "n": 6, "text": "I have manifested (shown) Your name to the men whom You gave Me out of the world. They were Yours, and You gave them to Me. And they have kept Your word." },
-      { "n": 7, "text": "Now they have known that all things whatever You have given Me are of You." },
-      { "n": 8, "text": "For I have given to them the words which You gave Me. And they have received them, and have known surely that I came out from You, and they have believed that You sent Me." },
-      { "n": 9, "text": "I pray for them. I pray not for the world, but for them whom You have given Me, for they are Yours." },
-      { "n": 10, "text": "And all Mine are Yours, and Yours are Mine. And I am glorified in them." },
-      { "n": 11, "text": "And now I am no more in the world, but these are in the world, and I come to You. Holy Father, keep through Your own name those whom You have given Me, that they may be one, as We are." },
-      { "n": 12, "text": "While I was with them in the world, I kept them in Your name. Those that You gave Me I have kept, and none of them is lost, but the son of perdition (destruction), that the scripture might be fulfilled." },
-      { "n": 13, "text": "And now I come to You. And these things I speak in the world, that they might have My joy fulfilled in themselves." },
-      { "n": 14, "text": "I have given them Your word. And the world has hated them, because they are not of the world, even as (just as) I am not of the world." },
-      { "n": 15, "text": "I pray not that You should take them out of the world, but that You should keep them from the evil." },
-      { "n": 16, "text": "They are not of the world, even as (just as) I am not of the world." },
-      { "n": 17, "text": "Sanctify (make holy) them through Your truth. Your word is truth." },
-      { "n": 18, "text": "As You have sent Me into the world, even so (in the same way) have I also sent them into the world." },
-      { "n": 19, "text": "And for their sakes I sanctify (set apart) Myself, that they also might be sanctified (made holy) through the truth." },
-      { "n": 20, "text": "Neither do I pray for these alone, but for them also who will believe on Me through their word," },
-      { "n": 21, "text": "That they all may be one, as You, Father, are in Me, and I in You, that they also may be one in Us, that the world may believe that You have sent Me." },
-      { "n": 22, "text": "And the glory which You gave Me I have given them, that they may be one, even as (just as) We are one:" },
-      { "n": 23, "text": "I in them, and You in Me, that they may be made perfect in one, and that the world may know that You have sent Me, and have loved them, as You have loved Me." },
-      { "n": 24, "text": "Father, I will that they also, whom You have given Me, be with Me where I am, that they may see My glory, which You have given Me. For You loved Me before the foundation of the world." },
-      { "n": 25, "text": "O righteous Father, the world has not known You. But I have known You, and these have known that You have sent Me." },
-      { "n": 26, "text": "And I have declared to them Your name, and will declare it, that the love with which You have loved Me may be in them, and I in them." }
-    ]
-  },
-  "18": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "verses": [
-      { "n": 1, "text": "When Jesus had spoken these words, He went forth with His disciples over the brook Cedron (Kidron), where there was a garden, which He entered, and His disciples." },
-      { "n": 2, "text": "And Judas also, who betrayed Him, knew the place. For Jesus often went there with His disciples." },
-      { "n": 3, "text": "Judas then, having received a band of men (soldiers) and officers from the chief priests and Pharisees, comes there with lanterns and torches and weapons." },
-      { "n": 4, "text": "Jesus therefore (because of this), knowing all things that would come upon Him, went forth, and said to them: Whom do you seek (look for)?" },
-      { "n": 5, "text": "They answered Him: Jesus of Nazareth. Jesus says to them: I am He. And Judas also, who betrayed Him, stood with them." },
-      { "n": 6, "text": "As soon then as Jesus had said to them, I am He, they went backward, and fell to the ground." },
-      { "n": 7, "text": "Then Jesus asked them again: Whom do you seek (look for)? And they said: Jesus of Nazareth." },
-      { "n": 8, "text": "Jesus answered: I have told you that I am He. If therefore (because of this) you seek Me, let these go their way." },
-      { "n": 9, "text": "That the saying might be fulfilled, which Jesus spoke: Of them whom You gave Me I have lost none." },
-      { "n": 10, "text": "Then Simon Peter, having a sword, drew it, and smote (struck) the high priest's servant, and cut off his right ear. The servant's name was Malchus." },
-      { "n": 11, "text": "Then Jesus said to Peter: Put up your sword into the sheath. The cup which My Father has given Me, will I not drink it?" },
-      { "n": 12, "text": "Then the band (soldiers) and the captain and officers of the Jews took Jesus, and bound Him," },
-      { "n": 13, "text": "And led Him away to Annas first. For Annas was father in law to Caiaphas, who was the high priest that same year." },
-      { "n": 14, "text": "Now Caiaphas was the one who gave counsel to the Jews, that it was expedient (better) that one man should die for the people." },
-      { "n": 15, "text": "And Simon Peter followed Jesus, and so did another disciple. That disciple was known to the high priest, and went in with Jesus into the palace of the high priest." },
-      { "n": 16, "text": "But Peter stood at the door outside. Then that other disciple, who was known to the high priest, went out, and spoke to her who kept the door, and brought in Peter." },
-      { "n": 17, "text": "Then the damsel (young woman) who kept the door says to Peter: Are you not also one of this man's disciples? Peter says: I am not." },
-      { "n": 18, "text": "And the servants and officers stood there, who had made a fire of coals, for it was cold. And they warmed themselves. And Peter stood with them, and warmed himself." },
-      { "n": 19, "text": "The high priest then asked Jesus of His disciples, and of His doctrine (teaching)." },
-      { "n": 20, "text": "Jesus answered him: I spoke openly to the world. I always taught in the synagogue (Jewish house of prayer and Scripture teaching), and in the temple, where the Jews always gather. And in secret I have said nothing." },
-      { "n": 21, "text": "Why do you ask Me? Ask them who heard Me, what I have said to them. Look, they know what I said." },
-      { "n": 22, "text": "And when Jesus had spoken this, one of the officers who stood by struck Jesus with the palm of his hand, saying: Do you answer the high priest like that?" },
-      { "n": 23, "text": "Jesus answered him: If I have spoken evil, bear witness (give proof) of the evil. But if I have spoken well, why do you strike Me?" },
-      { "n": 24, "text": "Now Annas had sent Jesus bound to Caiaphas the high priest." },
-      { "n": 25, "text": "And Simon Peter stood and warmed himself. They said therefore (because of this) to him: Are you not also one of His disciples? Peter denied it, and said: I am not." },
-      { "n": 26, "text": "One of the servants of the high priest, being a kinsman (relative) of the man whose ear Peter cut off, says: Did I not see you in the garden with Him?" },
-      { "n": 27, "text": "Peter then denied again. And immediately the cock (rooster) crowed." },
-      { "n": 28, "text": "Then they led Jesus from Caiaphas to the hall of judgment. And it was early. And they themselves did not go into the judgment hall, so that they would not be defiled (made unclean), but that they might eat the passover." },
-      { "n": 29, "text": "Pilate then went out to them, and said: What accusation do you bring against this man?" },
-      { "n": 30, "text": "They answered and said to him: If He were not a malefactor (evildoer), we would not have delivered Him up to you." },
-      { "n": 31, "text": "Then Pilate said to them: You take Him, and judge Him according to your law. The Jews therefore (because of this) said to him: It is not lawful for us to put any man to death." },
-      { "n": 32, "text": "That the saying of Jesus might be fulfilled, which He spoke, signifying (showing) what death He would die." },
-      { "n": 33, "text": "Then Pilate entered into the judgment hall again, and called (told to come) Jesus, and said to Him: Are You the King of the Jews?" },
-      { "n": 34, "text": "Jesus answered him: Do you say this thing of yourself, or did others tell it to you of Me?" },
-      { "n": 35, "text": "Pilate answered: Am I a Jew? Your own nation and the chief priests have delivered You to me. What have You done?" },
-      { "n": 36, "text": "Jesus answered: My kingdom is not of this world. If My kingdom were of this world, then would My servants fight, that I should not be delivered to the Jews. But now My kingdom is not from here." },
-      { "n": 37, "text": "Pilate therefore (because of this) said to Him: Are You a king then? Jesus answered: You say that I am a king. To this end was I born, and for this cause I came into the world, that I should bear witness to the truth. Every one who is of the truth hears My voice." },
-      { "n": 38, "text": "Pilate says to Him: What is truth? And when Pilate had said this, he went out again to the Jews, and says to them: I find in Him no fault at all." },
-      { "n": 39, "text": "But you have a custom, that I should release to you one at the passover. Do you want me therefore (because of this) to release to you the King of the Jews?" },
-      { "n": 40, "text": "Then they all cried again, saying: Not this man, but Barabbas. Now Barabbas was a robber." }
-    ]
-  },
-  "19": {
-    "verses": [
-      { "n": 1, "text": "Then Pilate therefore (because of this) took Jesus, and scourged (whipped) Him." },
-      { "n": 2, "text": "And the soldiers platted (wove) a crown of thorns, and put it on His head, and they put on Him a purple robe," },
-      { "n": 3, "text": "And said: Hail (greetings), King of the Jews. And they smote (struck) Him with their hands." },
-      { "n": 4, "text": "Pilate therefore (because of this) went forth again, and says to them: Look, I bring Him forth to you, that you may know that I find no fault in Him." },
-      { "n": 5, "text": "Then Jesus came forth, wearing the crown of thorns, and the purple robe. And Pilate says to them: Look at the man." },
-      { "n": 6, "text": "When the chief priests therefore (because of this) and officers saw Him, they cried out, saying: Crucify Him, crucify Him. Pilate says to them: You take Him, and crucify Him. For I find no fault in Him." },
-      { "n": 7, "text": "The Jews answered him: We have a law, and by our law He ought to die, because He made Himself the Son of God." },
-      { "n": 8, "text": "When Pilate therefore (because of this) heard that saying, he was the more afraid," },
-      { "n": 9, "text": "And went again into the judgment hall, and says to Jesus: Where are You from? But Jesus gave him no answer." },
-      { "n": 10, "text": "Then Pilate says to Him: Do You not speak to me? Do You not know that I have power to crucify You, and have power to release You?" },
-      { "n": 11, "text": "Jesus answered: You could have no power at all against Me, except it were given to you from above. Therefore (because of this) the one who delivered Me to you has the greater sin (not doing what God wants)." },
-      { "n": 12, "text": "And from then on Pilate sought to release Him. But the Jews cried out, saying: If you let this man go, you are not Caesar's friend. Whoever makes himself a king speaks against Caesar." },
-      { "n": 13, "text": "When Pilate therefore (because of this) heard that saying, he brought Jesus forth, and sat down in the judgment seat in a place that is called (named) the Pavement, but in the Hebrew, Gabbatha." },
-      { "n": 14, "text": "And it was the preparation (day to get ready) of the passover, and about the sixth hour. And Pilate says to the Jews: Look, your King." },
-      { "n": 15, "text": "But they cried out: Away with Him, away with Him, crucify Him. Pilate says to them: Will I crucify your King? The chief priests answered: We have no king but Caesar." },
-      { "n": 16, "text": "Then Pilate delivered Jesus therefore (because of this) to them to be crucified. And they took Jesus, and led Him away." },
-      { "n": 17, "text": "And Jesus, bearing His cross, went forth into a place called (named) the place of a skull, which is called (named) in the Hebrew Golgotha," },
-      { "n": 18, "text": "Where they crucified Him, and 2 others with Him, on either side one, and Jesus in the middle." },
-      { "n": 19, "text": "And Pilate wrote a title (sign), and put it on the cross. And the writing was: JESUS OF NAZARETH THE KING OF THE JEWS." },
-      { "n": 20, "text": "This title then many of the Jews read. For the place where Jesus was crucified was near to the city. And it was written in Hebrew, and Greek, and Latin." },
-      { "n": 21, "text": "Then the chief priests of the Jews said to Pilate: Do not write, The King of the Jews, but that He said, I am King of the Jews." },
-      { "n": 22, "text": "Pilate answered: What I have written I have written." },
-      { "n": 23, "text": "Then the soldiers, when they had crucified Jesus, took His garments (clothes), and made 4 parts, to every soldier a part, and also His coat. Now the coat was without seam, woven from the top throughout." },
-      { "n": 24, "text": "They said therefore (because of this) among themselves: Let us not rend (tear) it, but cast lots (gamble) for it, whose it will be. That the scripture might be fulfilled, which says: They parted My raiment (clothes) among them, and for My vesture (clothing) they cast lots. These things therefore (because of this) the soldiers did." },
-      { "n": 25, "text": "Now there stood by the cross of Jesus His mother, and His mother's sister, Mary the wife of Cleophas, and Mary Magdalene." },
-      { "n": 26, "text": "When Jesus therefore (because of this) saw His mother, and the disciple standing by, whom He loved, He says to His mother: Woman, look at your son." },
-      { "n": 27, "text": "Then Jesus says to the disciple: Look at your mother. And from that hour that disciple took her to his own home." },
-      { "n": 28, "text": "After this, Jesus, knowing that all things were now accomplished, that the scripture might be fulfilled, says: I thirst." },
-      { "n": 29, "text": "Now there was set a vessel full of vinegar. And they filled a sponge with vinegar, and put it upon hyssop (a plant stalk), and put it to His mouth." },
-      { "n": 30, "text": "When Jesus therefore (because of this) had received the vinegar, He said: It is finished. And He bowed His head, and gave up the ghost (died)." },
-      { "n": 31, "text": "The Jews therefore (because of this), because it was the preparation (day to get ready), so that the bodies would not remain upon the cross on the sabbath day, for that sabbath day was a high (special) day, besought (begged) Pilate that their legs might be broken, and that they might be taken away." },
-      { "n": 32, "text": "Then the soldiers came, and broke the legs of the first, and of the other who was crucified with Jesus." },
-      { "n": 33, "text": "But when they came to Jesus, and saw that He was dead already, they did not break His legs." },
-      { "n": 34, "text": "But one of the soldiers with a spear pierced His side, and right away there came out blood and water." },
-      { "n": 35, "text": "And the one who saw it bare record (told what he saw), and his record is true. And he knows that he says true, that you might believe." },
-      { "n": 36, "text": "For these things were done, that the scripture should be fulfilled: A bone of Him will not be broken." },
-      { "n": 37, "text": "And again another scripture says: They will look on Him whom they pierced." },
-      { "n": 38, "text": "And after this Joseph of Arimathaea, being a disciple of Jesus, but secretly for fear of the Jews, besought (begged) Pilate that he might take away the body of Jesus. And Pilate gave him leave (permission). Joseph came therefore (because of this), and took the body of Jesus." },
-      { "n": 39, "text": "And there came also Nicodemus, who at the first came to Jesus by night, and brought a mixture of myrrh and aloes (sweet-smelling spices), about 100 pounds weight." },
-      { "n": 40, "text": "Then they took the body of Jesus, and wound it in linen clothes with the spices, as the manner of the Jews is to bury." },
-      { "n": 41, "text": "Now in the place where Jesus was crucified there was a garden. And in the garden was a new sepulchre (tomb), in which no man was ever yet laid." },
-      { "n": 42, "text": "There they laid Jesus therefore (because of this) because of the Jews' preparation day. For the sepulchre (tomb) was near at hand." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/john-chapter-19/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "20": {
-    "verses": [
-      { "n": 1, "text": "The first day of the week Mary Magdalene comes early, when it was yet dark, to the sepulchre (tomb), and sees the stone taken away from the sepulchre." },
-      { "n": 2, "text": "Then she runs, and comes to Simon Peter, and to the other disciple, whom Jesus loved, and says to them: They have taken away the Lord out of the sepulchre (tomb), and we do not know where they have laid Him." },
-      { "n": 3, "text": "Peter therefore (because of this) went forth, and that other disciple, and came to the sepulchre (tomb)." },
-      { "n": 4, "text": "So they both ran together. And the other disciple outran Peter, and came first to the sepulchre (tomb)." },
-      { "n": 5, "text": "And he, stooping down, and looking in, saw the linen clothes lying. Yet he did not go in." },
-      { "n": 6, "text": "Then Simon Peter comes following him, and went into the sepulchre (tomb), and sees the linen clothes lying," },
-      { "n": 7, "text": "And the napkin (cloth), that was about His head, not lying with the linen clothes, but wrapped together in a place by itself." },
-      { "n": 8, "text": "Then that other disciple, who came first to the sepulchre (tomb), went in also, and he saw, and believed." },
-      { "n": 9, "text": "For as yet they did not know the scripture, that He must rise again from the dead." },
-      { "n": 10, "text": "Then the disciples went away again to their own home." },
-      { "n": 11, "text": "But Mary stood outside at the sepulchre (tomb) weeping. And as she wept, she stooped down, and looked into the sepulchre," },
-      { "n": 12, "text": "And sees 2 angels in white sitting, the one at the head, and the other at the feet, where the body of Jesus had lain." },
-      { "n": 13, "text": "And they say to her: Woman, why do you weep? She says to them: Because they have taken away my Lord, and I do not know where they have laid Him." },
-      { "n": 14, "text": "And when she had said this, she turned herself back, and saw Jesus standing, and did not know that it was Jesus." },
-      { "n": 15, "text": "Jesus says to her: Woman, why do you weep? Whom do you seek (look for)? She, supposing Him to be the gardener, says to Him: Sir, if You have carried Him from here, tell me where You have laid Him, and I will take Him away." },
-      { "n": 16, "text": "Jesus says to her: Mary. She turned herself, and says to Him: Rabboni, which is to say, Master (Teacher)." },
-      { "n": 17, "text": "Jesus says to her: Touch Me not, for I have not yet ascended (gone up) to My Father. But go to My brothers, and say to them: I ascend to My Father, and your Father, and to My God, and your God." },
-      { "n": 18, "text": "Mary Magdalene came and told the disciples that she had seen the Lord, and that He had spoken these things to her." },
-      { "n": 19, "text": "Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled (gathered) for fear of the Jews, Jesus came and stood in the middle, and says to them: Peace be to you." },
-      { "n": 20, "text": "And when Jesus had said this, He showed to them His hands and His side. Then the disciples were glad, when they saw the Lord." },
-      { "n": 21, "text": "Then Jesus said to them again: Peace be to you. As My Father has sent Me, even so (in the same way) I send you." },
-      { "n": 22, "text": "And when Jesus had said this, He breathed on them, and says to them: Receive the Holy Spirit." },
-      { "n": 23, "text": "Whoever's sins (times of not doing what God wants) you remit (forgive), they are remitted (forgiven) to them. And whoever's sins (times of not doing what God wants) you retain (hold), they are retained (held)." },
-      { "n": 24, "text": "But Thomas, one of the 12, called (named) Didymus (the Twin), was not with them when Jesus came." },
-      { "n": 25, "text": "The other disciples therefore (because of this) said to Thomas: We have seen the Lord. But Thomas said to them: Except I see in His hands the print of the nails, and put my finger into the print of the nails, and thrust my hand into His side, I will not believe." },
-      { "n": 26, "text": "And after 8 days again His disciples were inside, and Thomas with them. Then Jesus came, the doors being shut, and stood in the middle, and said: Peace be to you." },
-      { "n": 27, "text": "Then Jesus says to Thomas: Reach here your finger, and look at My hands. And reach here your hand, and thrust it into My side. And be not faithless (doubting), but believing." },
-      { "n": 28, "text": "And Thomas answered and said to Him: My Lord and my God." },
-      { "n": 29, "text": "Jesus says to him: Thomas, because you have seen Me, you have believed. Blessed (happy) are they who have not seen, and yet have believed." },
-      { "n": 30, "text": "And many other signs (miracles) truly Jesus did in the presence of His disciples, which are not written in this book." },
-      { "n": 31, "text": "But these are written, that you might believe that Jesus is the Christ, the Son of God, and that believing you might have life through His name." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/john-chapter-20/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "videos": []
-  },
-  "21": {
-    "verses": [
-      { "n": 1, "text": "After these things Jesus showed Himself again to the disciples at the sea of Tiberias. And in this way He showed Himself." },
-      { "n": 2, "text": "There were together Simon Peter, and Thomas called (named) Didymus (the Twin), and Nathanael of Cana in Galilee, and the sons of Zebedee, and 2 others of His disciples." },
-      { "n": 3, "text": "Simon Peter says to them: I go fishing. They say to him: We also go with you. They went forth, and entered into a ship immediately. And that night they caught nothing." },
-      { "n": 4, "text": "But when the morning had now come, Jesus stood on the shore. But the disciples did not know that it was Jesus." },
-      { "n": 5, "text": "Then Jesus says to them: Children, do you have any meat (food)? They answered Him: No." },
-      { "n": 6, "text": "And Jesus said to them: Cast the net on the right side of the ship, and you will find. They cast therefore (because of this), and now they were not able to draw it in for the multitude (great number) of fishes." },
-      { "n": 7, "text": "Therefore (because of this) that disciple whom Jesus loved says to Peter: It is the Lord. Now when Simon Peter heard that it was the Lord, he girt (wrapped) his fisher's coat around him, for he was naked (stripped for work), and threw himself into the sea." },
-      { "n": 8, "text": "And the other disciples came in a little ship, for they were not far from land, but about 200 cubits (about 100 yards), dragging the net with fishes." },
-      { "n": 9, "text": "As soon then as they had come to land, they saw a fire of coals there, and fish laid on it, and bread." },
-      { "n": 10, "text": "Jesus says to them: Bring of the fish which you have now caught." },
-      { "n": 11, "text": "Simon Peter went up, and drew the net to land full of great fishes, 153. And though there were so many, yet the net was not broken." },
-      { "n": 12, "text": "Jesus says to them: Come and dine (eat). And none of the disciples durst (dared) ask Him: Who are You? knowing that it was the Lord." },
-      { "n": 13, "text": "Jesus then comes, and takes bread, and gives them, and fish likewise." },
-      { "n": 14, "text": "This is now the third time that Jesus showed Himself to His disciples, after He had risen from the dead." },
-      { "n": 15, "text": "So when they had dined (eaten), Jesus says to Simon Peter: Simon, son of Jonas, do you love Me more than these? Peter says to Him: Yes, Lord. You know that I love You. Jesus says to him: Feed My lambs." },
-      { "n": 16, "text": "Jesus says to him again the second time: Simon, son of Jonas, do you love Me? Peter says to Him: Yes, Lord. You know that I love You. Jesus says to him: Feed My sheep." },
-      { "n": 17, "text": "Jesus says to him the third time: Simon, son of Jonas, do you love Me? Peter was grieved (sad) because Jesus said to him the third time: Do you love Me? And Peter said to Him: Lord, You know all things. You know that I love You. Jesus says to him: Feed My sheep." },
-      { "n": 18, "text": "Verily, verily (truly, truly), I say to you: When you were young, you girded (dressed) yourself, and walked where you wanted. But when you are old, you will stretch forth your hands, and another will gird (dress) you, and carry you where you do not want to go." },
-      { "n": 19, "text": "Jesus spoke this, signifying (showing) by what death Peter would glorify God. And when Jesus had spoken this, He says to Peter: Follow Me." },
-      { "n": 20, "text": "Then Peter, turning around, sees the disciple whom Jesus loved following, who also leaned on Jesus' breast at supper, and said: Lord, which is the one who betrays You?" },
-      { "n": 21, "text": "Peter, seeing him, says to Jesus: Lord, and what will this man do?" },
-      { "n": 22, "text": "Jesus says to Peter: If I will that he tarry (stay) till I come, what is that to you? You follow Me." },
-      { "n": 23, "text": "Then this saying went abroad among the brothers, that that disciple would not die. Yet Jesus did not say to Peter: He will not die. But: If I will that he tarry (stay) till I come, what is that to you?" },
-      { "n": 24, "text": "This is the disciple who testifies of these things, and wrote these things. And we know that his testimony is true." },
-      { "n": 25, "text": "And there are also many other things which Jesus did, which, if they should be written every one, I suppose that even (yes, also) the world itself could not contain the books that would be written. Amen." }
-    ],
-    "sourceUrl": "https://kjvdeaf.com/john-chapter-21/",
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. The fire of coals in 21:9 matches 18:18 (the same rare Greek word), where Peter denied Jesus.",
     "videos": []
   }
 }
