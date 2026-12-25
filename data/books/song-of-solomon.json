@@ -6,23 +6,74 @@
     "sourceUrl": "https://kjvdeaf.com/song-of-solomon-chapter-1/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "The song of songs (the greatest song), which is Solomon's." },
-      { "n": 2, "text": "Let him kiss me with the kisses of his mouth. For thy (your) love is better than wine." },
-      { "n": 3, "text": "Thy (Your) good ointments (perfumes) have a sweet savour (smell). Because of it, thy (your) name is as ointment (perfume) poured forth (out). Therefore (because of this) do the virgins love thee (you)." },
-      { "n": 4, "text": "Draw me, we will run after thee (you). The king has brought me into his chambers (rooms). We will be glad and rejoice in thee (you). We will remember thy (your) love more than wine. The upright (good people) love thee (you)." },
-      { "n": 5, "text": "I am black, but comely (lovely), O ye (you all) daughters of Jerusalem. I am as the tents of Kedar, as the curtains of Solomon." },
-      { "n": 6, "text": "Look not upon me, because I am black. I am black because the sun has looked upon me (darkened my skin). My mother's children were angry with me. They made me the keeper of the vineyards. But my own vineyard have I not kept." },
-      { "n": 7, "text": "Tell me, O thou (you) whom my soul loves, where thou (you) feed (thy (your) flock). Where do thou (you) make thy (your) flock to rest at noon? For why should I be as one that turns aside? Should I turn aside by the flocks of thy (your) companions (friends)?" },
-      { "n": 8, "text": "If thou (you) know not, O thou (you) fairest (most beautiful) among women, go thy (your) way forth (out). Follow the footsteps of the flock. Feed thy (your) kids (young goats) beside the shepherds' tents." },
-      { "n": 9, "text": "I have compared thee (you), O my love, to a company of horses. They are horses in Pharaoh's chariots." },
-      { "n": 10, "text": "Thy (Your) cheeks are comely (lovely) with rows of jewels, thy (your) neck with chains of gold." },
-      { "n": 11, "text": "We will make thee (you) borders (chains) of gold with studs (spots) of silver." },
-      { "n": 12, "text": "The king sits at his table. Meanwhile my spikenard (costly perfume) sends forth (out) the smell of it." },
-      { "n": 13, "text": "A bundle of myrrh (sweet-smelling spice) is my wellbeloved (dear love) to me. He shall lie all night betwixt (between) my breasts." },
-      { "n": 14, "text": "My beloved is to me as a cluster of camphire (henna flowers). It is in the vineyards of Engedi." },
-      { "n": 15, "text": "Look, thou (you) are fair (beautiful), my love. Look, thou (you) are fair (beautiful). Thou (You) have doves' eyes." },
-      { "n": 16, "text": "Look, thou (you) are fair (handsome), my beloved, yes, pleasant. Also our bed is green." },
-      { "n": 17, "text": "The beams of our house are cedar, and our rafters of fir." }
+      {
+        "n": 1,
+        "text": "The song of songs (the greatest song), which is Solomon's."
+      },
+      {
+        "n": 2,
+        "text": "Let him kiss me with the kisses of his mouth. For thy (your) love is better than wine."
+      },
+      {
+        "n": 3,
+        "text": "Thy (Your) good ointments (perfumes) have a sweet savour (smell). Because of it, thy (your) name is as ointment (perfume) poured forth (out). Therefore (because of this) do the virgins love thee (you)."
+      },
+      {
+        "n": 4,
+        "text": "Draw me, we will run after thee (you). The king has brought me into his chambers (rooms). We will be glad and rejoice in thee (you). We will remember thy (your) love more than wine. The upright (good people) love thee (you)."
+      },
+      {
+        "n": 5,
+        "text": "I am black, but comely (lovely), O ye (you all) daughters of Jerusalem. I am as the tents of Kedar, as the curtains of Solomon."
+      },
+      {
+        "n": 6,
+        "text": "Look not upon me, because I am black. I am black because the sun has looked upon me (darkened my skin). My mother's children were angry with me. They made me the keeper of the vineyards. But my own vineyard have I not kept."
+      },
+      {
+        "n": 7,
+        "text": "Tell me, O thou (you) whom my soul loves, where thou (you) feed (thy (your) flock). Where do thou (you) make thy (your) flock to rest at noon? For why should I be as one that turns aside? Should I turn aside by the flocks of thy (your) companions (friends)?"
+      },
+      {
+        "n": 8,
+        "text": "If thou (you) know not, O thou (you) fairest (most beautiful) among women, go thy (your) way forth (out). Follow the footsteps of the flock. Feed thy (your) kids (young goats) beside the shepherds' tents."
+      },
+      {
+        "n": 9,
+        "text": "I have compared thee (you), O my love, to a company of horses. They are horses in Pharaoh's chariots."
+      },
+      {
+        "n": 10,
+        "text": "Thy (Your) cheeks are comely (lovely) with rows of jewels, thy (your) neck with chains of gold."
+      },
+      {
+        "n": 11,
+        "text": "We will make thee (you) borders (chains) of gold with studs (spots) of silver."
+      },
+      {
+        "n": 12,
+        "text": "The king sits at his table. Meanwhile my spikenard (costly perfume) sends forth (out) the smell of it."
+      },
+      {
+        "n": 13,
+        "text": "A bundle of myrrh (sweet-smelling spice) is my wellbeloved (dear love) to me. He shall lie all night betwixt (between) my breasts."
+      },
+      {
+        "n": 14,
+        "text": "My beloved is to me as a cluster of camphire (henna flowers). It is in the vineyards of Engedi."
+      },
+      {
+        "n": 15,
+        "text": "Look, thou (you) are fair (beautiful), my love. Look, thou (you) are fair (beautiful). Thou (You) have doves' eyes."
+      },
+      {
+        "n": 16,
+        "text": "Look, thou (you) are fair (handsome), my beloved, yes, pleasant. Also our bed is green."
+      },
+      {
+        "n": 17,
+        "text": "The beams of our house are cedar, and our rafters of fir."
+      }
     ]
   },
   "2": {
@@ -32,23 +83,74 @@
     "sourceUrl": "https://kjvdeaf.com/song-of-solomon-chapter-2/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "I am the rose of Sharon, and the lily of the valleys." },
-      { "n": 2, "text": "As the lily among thorns, so is my love among the daughters." },
-      { "n": 3, "text": "As the apple tree among the trees of the wood (forest), so is my beloved. He is like that among the sons. I sat down under his shadow with great delight. And his fruit was sweet to my taste." },
-      { "n": 4, "text": "He brought me to the banqueting house (house of feasting). And his banner over me was love." },
-      { "n": 5, "text": "Stay (strengthen) me with flagons (raisin cakes), comfort me with apples. For I am sick of love (weak with love)." },
-      { "n": 6, "text": "His left hand is under my head, and his right hand does embrace (hold) me." },
-      { "n": 7, "text": "I charge you (make you promise), O ye (you all) daughters of Jerusalem. I charge ye (you all) by the roes (gazelles), and by the hinds (female deer) of the field. Stir not up, nor awake my love, till he please." },
-      { "n": 8, "text": "The voice of my beloved! Look, he comes leaping upon the mountains, skipping upon the hills." },
-      { "n": 9, "text": "My beloved is like a roe (gazelle) or a young hart (deer). Look, he stands behind our wall. He looks forth (out) at the windows. He shows himself through the lattice (window screen)." },
-      { "n": 10, "text": "My beloved spoke, and said to me: Rise up, my love, my fair (beautiful) one, and come away." },
-      { "n": 11, "text": "For look, the winter is past, the rain is over and gone." },
-      { "n": 12, "text": "The flowers appear on the earth. The time of the singing of birds is come. And the voice of the turtle (turtledove) is heard in our land." },
-      { "n": 13, "text": "The fig tree puts forth (out) her green figs. And the vines with the tender grape give a good smell. Arise (get up), my love, my fair (beautiful) one, and come away." },
-      { "n": 14, "text": "O my dove, thee (you) are in the clefts (cracks) of the rock. Thou (You) are in the secret places of the stairs (steep cliffs). Let me see thy (your) countenance (face). Let me hear thy (your) voice. For sweet is thy (your) voice, and thy (your) countenance (face) is comely (lovely)." },
-      { "n": 15, "text": "Take us the foxes, the little foxes, that spoil the vines. For our vines have tender grapes." },
-      { "n": 16, "text": "My beloved is mine, and I am his. He feeds among the lilies." },
-      { "n": 17, "text": "The day will break, and the shadows flee away. Until then, turn, my beloved. Be like a roe (gazelle) or a young hart (deer) upon the mountains of Bether." }
+      {
+        "n": 1,
+        "text": "I am the rose of Sharon, and the lily of the valleys."
+      },
+      {
+        "n": 2,
+        "text": "As the lily among thorns, so is my love among the daughters."
+      },
+      {
+        "n": 3,
+        "text": "As the apple tree among the trees of the wood (forest), so is my beloved. He is like that among the sons. I sat down under his shadow with great delight (great happiness). And his fruit was sweet to my taste."
+      },
+      {
+        "n": 4,
+        "text": "He brought me to the banqueting house (house of feasting). And his banner over me was love."
+      },
+      {
+        "n": 5,
+        "text": "Stay (strengthen) me with flagons (raisin cakes), comfort me with apples. For I am sick of love (weak with love)."
+      },
+      {
+        "n": 6,
+        "text": "His left hand is under my head, and his right hand does embrace (hold) me."
+      },
+      {
+        "n": 7,
+        "text": "I charge you (make you promise), O ye (you all) daughters of Jerusalem. I charge ye (you all) by the roes (gazelles), and by the hinds (female deer) of the field. Stir not up, nor awake my love, till he please."
+      },
+      {
+        "n": 8,
+        "text": "The voice of my beloved! Look, he comes leaping upon the mountains, skipping upon the hills."
+      },
+      {
+        "n": 9,
+        "text": "My beloved is like a roe (gazelle) or a young hart (deer). Look, he stands behind our wall. He looks forth (out) at the windows. He shows himself through the lattice (window screen)."
+      },
+      {
+        "n": 10,
+        "text": "My beloved spoke, and said to me: Rise up, my love, my fair (beautiful) one, and come away."
+      },
+      {
+        "n": 11,
+        "text": "For look, the winter is past, the rain is over and gone."
+      },
+      {
+        "n": 12,
+        "text": "The flowers appear on the earth. The time of the singing of birds is come. And the voice of the turtle (turtledove) is heard in our land."
+      },
+      {
+        "n": 13,
+        "text": "The fig tree puts forth (out) her green figs. And the vines with the tender grape give a good smell. Arise (get up), my love, my fair (beautiful) one, and come away."
+      },
+      {
+        "n": 14,
+        "text": "O my dove, thee (you) are in the clefts (cracks) of the rock. Thou (You) are in the secret places of the stairs (steep cliffs). Let me see thy (your) countenance (face). Let me hear thy (your) voice. For sweet is thy (your) voice, and thy (your) countenance (face) is comely (lovely)."
+      },
+      {
+        "n": 15,
+        "text": "Take us the foxes, the little foxes, that spoil the vines. For our vines have tender grapes."
+      },
+      {
+        "n": 16,
+        "text": "My beloved is mine, and I am his. He feeds among the lilies."
+      },
+      {
+        "n": 17,
+        "text": "The day will break, and the shadows flee away. Until then, turn, my beloved. Be like a roe (gazelle) or a young hart (deer) upon the mountains of Bether."
+      }
     ]
   },
   "3": {
@@ -58,17 +160,50 @@
     "sourceUrl": "https://kjvdeaf.com/song-of-solomon-chapter-3/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "By night on my bed I sought (looked for) him whom my soul loves. I sought (looked for) him, but I found him not." },
-      { "n": 2, "text": "I will rise now, and go about the city in the streets. In the broad ways I will seek (look for) him whom my soul loves. I sought (looked for) him, but I found him not." },
-      { "n": 3, "text": "The watchmen (guards) that go about the city found me, to whom I said: Did ye (you all) see him whom my soul loves?" },
-      { "n": 4, "text": "It was but a little that I passed from them. Then I found him whom my soul loves. I held him. I would not let him go until I brought him into my mother's house. I brought him into the chamber (room) of her that conceived (gave birth to) me." },
-      { "n": 5, "text": "I charge you (make you promise), O ye (you all) daughters of Jerusalem. I charge ye (you all) by the roes (gazelles), and by the hinds (female deer) of the field. Stir not up, nor awake my love, till he please." },
-      { "n": 6, "text": "Who is this that comes out of the wilderness (desert) like pillars (columns) of smoke? It is perfumed with myrrh (sweet-smelling spice) and frankincense (sweet-smelling tree gum). It is perfumed with all powders of the merchant." },
-      { "n": 7, "text": "Look, his bed, which is Solomon's. 60 valiant (brave) men are about it, of the valiant (brave) of Israel." },
-      { "n": 8, "text": "They all hold swords, being expert in war. Every man has his sword upon his thigh because of fear in the night." },
-      { "n": 9, "text": "King Solomon made himself a chariot (carried chair) of the wood of Lebanon." },
-      { "n": 10, "text": "He made the pillars (posts) of it of silver. He made the bottom of it of gold. He made the covering of it of purple. The middle of it was paved (decorated) with love, for the daughters of Jerusalem." },
-      { "n": 11, "text": "Go forth (out), O ye (you all) daughters of Zion, and behold (see) king Solomon. See the crown with which his mother crowned him. She crowned him in the day of his espousals (wedding). It was the day of the gladness of his heart." }
+      {
+        "n": 1,
+        "text": "By night on my bed I sought (looked for) him whom my soul loves. I sought (looked for) him, but I found him not."
+      },
+      {
+        "n": 2,
+        "text": "I will rise now, and go about the city in the streets. In the broad ways I will seek (look for) him whom my soul loves. I sought (looked for) him, but I found him not."
+      },
+      {
+        "n": 3,
+        "text": "The watchmen (guards) that go about the city found me, to whom I said: Did ye (you all) see him whom my soul loves?"
+      },
+      {
+        "n": 4,
+        "text": "It was but a little that I passed from them. Then I found him whom my soul loves. I held him. I would not let him go until I brought him into my mother's house. I brought him into the chamber (room) of her that conceived (gave birth to) me."
+      },
+      {
+        "n": 5,
+        "text": "I charge you (make you promise), O ye (you all) daughters of Jerusalem. I charge ye (you all) by the roes (gazelles), and by the hinds (female deer) of the field. Stir not up, nor awake my love, till he please."
+      },
+      {
+        "n": 6,
+        "text": "Who is this that comes out of the wilderness (desert) like pillars (columns) of smoke? It is perfumed with myrrh (sweet-smelling spice) and frankincense (sweet-smelling tree gum). It is perfumed with all powders of the merchant."
+      },
+      {
+        "n": 7,
+        "text": "Look, his bed, which is Solomon's. 60 valiant (brave) men are about it, of the valiant (brave) of Israel."
+      },
+      {
+        "n": 8,
+        "text": "They all hold swords, being expert in war. Every man has his sword upon his thigh because of fear in the night."
+      },
+      {
+        "n": 9,
+        "text": "King Solomon made himself a chariot (carried chair) of the wood of Lebanon."
+      },
+      {
+        "n": 10,
+        "text": "He made the pillars (posts) of it of silver. He made the bottom of it of gold. He made the covering of it of purple. The middle of it was paved (decorated) with love, for the daughters of Jerusalem."
+      },
+      {
+        "n": 11,
+        "text": "Go forth (out), O ye (you all) daughters of Zion, and behold (see) king Solomon. See the crown with which his mother crowned him. She crowned him in the day of his espousals (wedding). It was the day of the gladness of his heart."
+      }
     ]
   },
   "4": {
@@ -78,22 +213,70 @@
     "sourceUrl": "https://kjvdeaf.com/song-of-solomon-chapter-4/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "Look, thou (you) are fair (beautiful), my love. Look, thou (you) are fair (beautiful). Thou (You) have doves' eyes within thy (your) locks (hair). Thy (Your) hair is as a flock of goats, that appear from mount Gilead." },
-      { "n": 2, "text": "Thy (Your) teeth are like a flock of sheep that are even shorn (freshly sheared). They came up from the washing. Every one bears twins. None is barren (without young) among them." },
-      { "n": 3, "text": "Thy (Your) lips are like a thread of scarlet (bright red). And thy (your) speech is comely (lovely). Thy (Your) temples are like a piece of a pomegranate within thy (your) locks (hair)." },
-      { "n": 4, "text": "Thy (Your) neck is like the tower of David builded (built) for an armoury (place for weapons). On it there hang 1,000 bucklers (shields), all shields of mighty men." },
-      { "n": 5, "text": "Thy (Your) 2 breasts are like 2 young roes (gazelles) that are twins. They feed among the lilies." },
-      { "n": 6, "text": "The day will break, and the shadows flee away. Until then, I will get me to the mountain of myrrh (sweet-smelling spice). I will go to the hill of frankincense (sweet-smelling tree gum)." },
-      { "n": 7, "text": "Thou (You) are all fair (beautiful), my love. There is no spot in thee (you)." },
-      { "n": 8, "text": "Come with me from Lebanon, my spouse (bride), with me from Lebanon. Look from the top of Amana, from the top of Shenir and Hermon. Look from the lions' dens, from the mountains of the leopards." },
-      { "n": 9, "text": "Thou (You) have ravished (captured) my heart, my sister, my spouse (bride). Thou (You) have ravished my heart with one of thine (your) eyes. Thou (You) did it with one chain of thy (your) neck." },
-      { "n": 10, "text": "How fair (beautiful) is thy (your) love, my sister, my spouse (bride)! How much better is thy (your) love than wine! And the smell of thine (your) ointments (perfumes) than all spices!" },
-      { "n": 11, "text": "Thy (Your) lips, O my spouse (bride), drop as the honeycomb. Honey and milk are under thy (your) tongue. And the smell of thy (your) garments (clothes) is like the smell of Lebanon." },
-      { "n": 12, "text": "A garden inclosed (with a wall around it) is my sister, my spouse (bride). She is a spring shut up, a fountain sealed." },
-      { "n": 13, "text": "Thy (Your) plants are an orchard of pomegranates, with pleasant fruits. There is camphire (henna flowers), with spikenard (costly perfume)," },
-      { "n": 14, "text": "Spikenard (costly perfume) and saffron, calamus (sweet cane) and cinnamon. There are all trees of frankincense (sweet-smelling tree gum). There is myrrh (sweet-smelling spice) and aloes, with all the chief spices." },
-      { "n": 15, "text": "A fountain of gardens, a well of living waters, and streams from Lebanon." },
-      { "n": 16, "text": "Awake, O north wind, and come, thou (you) south. Blow upon my garden, so that the spices of it may flow out. Let my beloved come into his garden, and eat his pleasant fruits." }
+      {
+        "n": 1,
+        "text": "Look, thou (you) are fair (beautiful), my love. Look, thou (you) are fair (beautiful). Thou (You) have doves' eyes within thy (your) locks (hair). Thy (Your) hair is as a flock of goats, that appear from mount Gilead."
+      },
+      {
+        "n": 2,
+        "text": "Thy (Your) teeth are like a flock of sheep that are even shorn (freshly sheared). They came up from the washing. Every one bears twins. None is barren (without young) among them."
+      },
+      {
+        "n": 3,
+        "text": "Thy (Your) lips are like a thread of scarlet (bright red). And thy (your) speech is comely (lovely). Thy (Your) temples are like a piece of a pomegranate within thy (your) locks (hair)."
+      },
+      {
+        "n": 4,
+        "text": "Thy (Your) neck is like the tower of David builded (built) for an armoury (place for weapons). On it there hang 1,000 bucklers (shields), all shields of mighty men."
+      },
+      {
+        "n": 5,
+        "text": "Thy (Your) 2 breasts are like 2 young roes (gazelles) that are twins. They feed among the lilies."
+      },
+      {
+        "n": 6,
+        "text": "The day will break, and the shadows flee away. Until then, I will get me to the mountain of myrrh (sweet-smelling spice). I will go to the hill of frankincense (sweet-smelling tree gum)."
+      },
+      {
+        "n": 7,
+        "text": "Thou (You) are all fair (beautiful), my love. There is no spot in thee (you)."
+      },
+      {
+        "n": 8,
+        "text": "Come with me from Lebanon, my spouse (bride), with me from Lebanon. Look from the top of Amana, from the top of Shenir and Hermon. Look from the lions' dens, from the mountains of the leopards."
+      },
+      {
+        "n": 9,
+        "text": "Thou (You) have ravished (captured) my heart, my sister, my spouse (bride). Thou (You) have ravished my heart with one of thine (your) eyes. Thou (You) did it with one chain of thy (your) neck."
+      },
+      {
+        "n": 10,
+        "text": "How fair (beautiful) is thy (your) love, my sister, my spouse (bride)! How much better is thy (your) love than wine! And the smell of thine (your) ointments (perfumes) than all spices!"
+      },
+      {
+        "n": 11,
+        "text": "Thy (Your) lips, O my spouse (bride), drop as the honeycomb. Honey and milk are under thy (your) tongue. And the smell of thy (your) garments (clothes) is like the smell of Lebanon."
+      },
+      {
+        "n": 12,
+        "text": "A garden inclosed (with a wall around it) is my sister, my spouse (bride). She is a spring shut up, a fountain sealed."
+      },
+      {
+        "n": 13,
+        "text": "Thy (Your) plants are an orchard of pomegranates, with pleasant fruits. There is camphire (henna flowers), with spikenard (costly perfume),"
+      },
+      {
+        "n": 14,
+        "text": "Spikenard (costly perfume) and saffron, calamus (sweet cane) and cinnamon. There are all trees of frankincense (sweet-smelling tree gum). There is myrrh (sweet-smelling spice) and aloes, with all the chief spices."
+      },
+      {
+        "n": 15,
+        "text": "A fountain of gardens, a well of living waters, and streams from Lebanon."
+      },
+      {
+        "n": 16,
+        "text": "Awake, O north wind, and come, thou (you) south. Blow upon my garden, so that the spices of it may flow out. Let my beloved come into his garden, and eat his pleasant fruits."
+      }
     ]
   },
   "5": {
@@ -103,22 +286,70 @@
     "sourceUrl": "https://kjvdeaf.com/song-of-solomon-chapter-5/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "I am come into my garden, my sister, my spouse (bride). I have gathered my myrrh (sweet-smelling spice) with my spice. I have eaten my honeycomb with my honey. I have drunk my wine with my milk. Eat, O friends. Drink, yes, drink abundantly (plenty), O beloved." },
-      { "n": 2, "text": "I sleep, but my heart wakes. It is the voice of my beloved that knocks, saying: Open to me, my sister, my love, my dove, my undefiled (pure one). For my head is filled with dew. My locks (hair) are filled with the drops of the night." },
-      { "n": 3, "text": "I have put off my coat. How shall I put it on? I have washed my feet. How shall I defile (dirty) them?" },
-      { "n": 4, "text": "My beloved put in his hand by the hole of the door. And my bowels (heart) were moved for him." },
-      { "n": 5, "text": "I rose up to open to my beloved. And my hands dropped with myrrh (sweet-smelling spice). My fingers dropped with sweet smelling myrrh upon the handles of the lock." },
-      { "n": 6, "text": "I opened to my beloved. But my beloved had withdrawn himself, and was gone. My soul failed when he spoke. I sought (looked for) him, but I could not find him. I called (cried out) him, but he gave me no answer." },
-      { "n": 7, "text": "The watchmen (guards) that went about the city found me. They smote (struck) me, they wounded me. The keepers of the walls took away my veil from me." },
-      { "n": 8, "text": "I charge you (make you promise), O daughters of Jerusalem. If ye (you all) find my beloved, tell him that I am sick of love (weak with love)." },
-      { "n": 9, "text": "What is thy (your) beloved more than another beloved, O thou (you) fairest (most beautiful) among women? What is thy (your) beloved more than another beloved? Why do thou (you) so charge us (make us promise)?" },
-      { "n": 10, "text": "My beloved is white and ruddy (healthy red), the chiefest among 10,000." },
-      { "n": 11, "text": "His head is as the most fine gold. His locks (hair) are bushy (wavy), and black as a raven." },
-      { "n": 12, "text": "His eyes are as the eyes of doves by the rivers of waters. They are washed with milk, and fitly set (well placed)." },
-      { "n": 13, "text": "His cheeks are as a bed of spices, as sweet flowers. His lips like lilies, dropping sweet smelling myrrh (sweet-smelling spice)." },
-      { "n": 14, "text": "His hands are as gold rings set with the beryl (a precious stone). His belly is as bright ivory overlaid with sapphires." },
-      { "n": 15, "text": "His legs are as pillars (columns) of marble, set upon sockets (bases) of fine gold. His countenance (appearance) is as Lebanon, excellent as the cedars." },
-      { "n": 16, "text": "His mouth is most sweet. Yes, he is altogether lovely. This is my beloved, and this is my friend, O daughters of Jerusalem." }
+      {
+        "n": 1,
+        "text": "I am come into my garden, my sister, my spouse (bride). I have gathered my myrrh (sweet-smelling spice) with my spice. I have eaten my honeycomb with my honey. I have drunk my wine with my milk. Eat, O friends. Drink, yes, drink abundantly (plenty), O beloved."
+      },
+      {
+        "n": 2,
+        "text": "I sleep, but my heart wakes. It is the voice of my beloved that knocks, saying: Open to me, my sister, my love, my dove, my undefiled (pure one). For my head is filled with dew. My locks (hair) are filled with the drops of the night."
+      },
+      {
+        "n": 3,
+        "text": "I have put off my coat. How shall I put it on? I have washed my feet. How shall I defile (dirty) them?"
+      },
+      {
+        "n": 4,
+        "text": "My beloved put in his hand by the hole of the door. And my bowels (heart) were moved for him."
+      },
+      {
+        "n": 5,
+        "text": "I rose up to open to my beloved. And my hands dropped with myrrh (sweet-smelling spice). My fingers dropped with sweet smelling myrrh upon the handles of the lock."
+      },
+      {
+        "n": 6,
+        "text": "I opened to my beloved. But my beloved had withdrawn himself, and was gone. My soul failed when he spoke. I sought (looked for) him, but I could not find him. I called (cried out) him, but he gave me no answer."
+      },
+      {
+        "n": 7,
+        "text": "The watchmen (guards) that went about the city found me. They smote (struck) me, they wounded me. The keepers of the walls took away my veil from me."
+      },
+      {
+        "n": 8,
+        "text": "I charge you (make you promise), O daughters of Jerusalem. If ye (you all) find my beloved, tell him that I am sick of love (weak with love)."
+      },
+      {
+        "n": 9,
+        "text": "What is thy (your) beloved more than another beloved, O thou (you) fairest (most beautiful) among women? What is thy (your) beloved more than another beloved? Why do thou (you) so charge us (make us promise)?"
+      },
+      {
+        "n": 10,
+        "text": "My beloved is white and ruddy (healthy red), the chiefest among 10,000."
+      },
+      {
+        "n": 11,
+        "text": "His head is as the most fine gold. His locks (hair) are bushy (wavy), and black as a raven."
+      },
+      {
+        "n": 12,
+        "text": "His eyes are as the eyes of doves by the rivers of waters. They are washed with milk, and fitly set (well placed)."
+      },
+      {
+        "n": 13,
+        "text": "His cheeks are as a bed of spices, as sweet flowers. His lips like lilies, dropping sweet smelling myrrh (sweet-smelling spice)."
+      },
+      {
+        "n": 14,
+        "text": "His hands are as gold rings set with the beryl (a precious stone). His belly is as bright ivory overlaid with sapphires."
+      },
+      {
+        "n": 15,
+        "text": "His legs are as pillars (columns) of marble, set upon sockets (bases) of fine gold. His countenance (appearance) is as Lebanon, excellent as the cedars."
+      },
+      {
+        "n": 16,
+        "text": "His mouth is most sweet. Yes, he is altogether lovely. This is my beloved, and this is my friend, O daughters of Jerusalem."
+      }
     ]
   },
   "6": {
@@ -128,19 +359,58 @@
     "sourceUrl": "https://kjvdeaf.com/2023/02/04/song-of-solomon-chapter-6/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "Where is thy (your) beloved gone, O thou (you) fairest (most beautiful) among women? Where is thy (your) beloved turned aside, so that we may seek (look for) him with thee (you)?" },
-      { "n": 2, "text": "My beloved is gone down into his garden, to the beds of spices. He went to feed in the gardens, and to gather lilies." },
-      { "n": 3, "text": "I am my beloved's, and my beloved is mine. He feeds among the lilies." },
-      { "n": 4, "text": "Thou (You) are beautiful, O my love, as Tirzah. Thou (You) are comely (lovely) as Jerusalem. Thou (You) are terrible (awesome) as an army with banners (flags)." },
-      { "n": 5, "text": "Turn away thine (your) eyes from me, for they have overcome me. Thy (Your) hair is as a flock of goats that appear from Gilead." },
-      { "n": 6, "text": "Thy (Your) teeth are as a flock of sheep which go up from the washing. Every one bears twins. There is not one barren (without young) among them." },
-      { "n": 7, "text": "As a piece of a pomegranate are thy (your) temples within thy (your) locks (hair)." },
-      { "n": 8, "text": "There are 60 queens, and 80 concubines (second wives), and virgins without number." },
-      { "n": 9, "text": "My dove, my undefiled (pure one) is but one. She is the only one of her mother. She is the choice (favorite) one of her that bare (gave birth to) her. The daughters saw her, and blessed her. Yes, the queens and the concubines (second wives), and they praised her." },
-      { "n": 10, "text": "Who is she that looks forth (out) as the morning? She is fair (beautiful) as the moon, clear as the sun. She is terrible (awesome) as an army with banners (flags)." },
-      { "n": 11, "text": "I went down into the garden of nuts. I went to see the fruits of the valley. I went to see whether the vine flourished (bloomed), and the pomegranates budded." },
-      { "n": 12, "text": "Or ever I was aware (before I knew it), my soul made me like the chariots of Amminadib (a noble people)." },
-      { "n": 13, "text": "Return, return, O Shulamite (woman of Shulam). Return, return, so that we may look upon thee (you). What will ye (you all) see in the Shulamite? As it were the company of two armies." }
+      {
+        "n": 1,
+        "text": "Where is thy (your) beloved gone, O thou (you) fairest (most beautiful) among women? Where is thy (your) beloved turned aside, so that we may seek (look for) him with thee (you)?"
+      },
+      {
+        "n": 2,
+        "text": "My beloved is gone down into his garden, to the beds of spices. He went to feed in the gardens, and to gather lilies."
+      },
+      {
+        "n": 3,
+        "text": "I am my beloved's, and my beloved is mine. He feeds among the lilies."
+      },
+      {
+        "n": 4,
+        "text": "Thou (You) are beautiful, O my love, as Tirzah. Thou (You) are comely (lovely) as Jerusalem. Thou (You) are terrible (awesome) as an army with banners (flags)."
+      },
+      {
+        "n": 5,
+        "text": "Turn away thine (your) eyes from me, for they have overcome me. Thy (Your) hair is as a flock of goats that appear from Gilead."
+      },
+      {
+        "n": 6,
+        "text": "Thy (Your) teeth are as a flock of sheep which go up from the washing. Every one bears twins. There is not one barren (without young) among them."
+      },
+      {
+        "n": 7,
+        "text": "As a piece of a pomegranate are thy (your) temples within thy (your) locks (hair)."
+      },
+      {
+        "n": 8,
+        "text": "There are 60 queens, and 80 concubines (second wives), and virgins without number."
+      },
+      {
+        "n": 9,
+        "text": "My dove, my undefiled (pure one) is but one. She is the only one of her mother. She is the choice (favorite) one of her that bare (gave birth to) her. The daughters saw her, and blessed (called happy) her. Yes, the queens and the concubines (second wives), and they praised her."
+      },
+      {
+        "n": 10,
+        "text": "Who is she that looks forth (out) as the morning? She is fair (beautiful) as the moon, clear as the sun. She is terrible (awesome) as an army with banners (flags)."
+      },
+      {
+        "n": 11,
+        "text": "I went down into the garden of nuts. I went to see the fruits of the valley. I went to see whether the vine flourished (bloomed), and the pomegranates budded."
+      },
+      {
+        "n": 12,
+        "text": "Or ever I was aware (before I knew it), my soul made me like the chariots of Amminadib (a noble people)."
+      },
+      {
+        "n": 13,
+        "text": "Return, return, O Shulamite (woman of Shulam). Return, return, so that we may look upon thee (you). What will ye (you all) see in the Shulamite? As it were the company of two armies."
+      }
     ]
   },
   "7": {
@@ -150,19 +420,58 @@
     "sourceUrl": "https://kjvdeaf.com/song-of-solomon-chapter-7/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "How beautiful are thy (your) feet with shoes, O prince's daughter! The joints of thy (your) thighs are like jewels. They are the work of the hands of a cunning (skillful) workman." },
-      { "n": 2, "text": "Thy (Your) navel is like a round goblet (cup), which wants not liquor (never lacks drink). Thy (Your) belly is like an heap of wheat set about with lilies." },
-      { "n": 3, "text": "Thy (Your) 2 breasts are like 2 young roes (gazelles) that are twins." },
-      { "n": 4, "text": "Thy (Your) neck is as a tower of ivory. Thine (Your) eyes like the fishpools (pools) in Heshbon, by the gate of Bathrabbim. Thy (Your) nose is as the tower of Lebanon which looks toward Damascus." },
-      { "n": 5, "text": "Thine (Your) head upon thee (you) is like Carmel. The hair of thine (your) head is like purple. The king is held in the galleries (captured by thy (your) hair)." },
-      { "n": 6, "text": "How fair (beautiful) and how pleasant are thou (you), O love, for delights!" },
-      { "n": 7, "text": "This thy (your) stature (height) is like a palm tree. And thy (your) breasts are like clusters of grapes." },
-      { "n": 8, "text": "I said: I will go up to the palm tree. I will take hold of the boughs (branches) of it. Now also thy (your) breasts shall be as clusters of the vine. The smell of thy (your) nose shall be like apples," },
-      { "n": 9, "text": "And the roof of thy (your) mouth shall be like the best wine. It is for my beloved. It goes down sweetly. It causes the lips of those that are asleep to speak." },
-      { "n": 10, "text": "I am my beloved's, and his desire is toward me." },
-      { "n": 11, "text": "Come, my beloved, let us go forth (out) into the field. Let us lodge (stay) in the villages." },
-      { "n": 12, "text": "Let us get up early to the vineyards. Let us see if the vine flourish (bloom). Let us see whether the tender grape appear, and the pomegranates bud forth (out). There will I give thee (you) my loves." },
-      { "n": 13, "text": "The mandrakes (a sweet-smelling plant) give a smell. At our gates are all manner of pleasant fruits, new and old. I have laid them up for thee (you), O my beloved." }
+      {
+        "n": 1,
+        "text": "How beautiful are thy (your) feet with shoes, O prince's daughter! The joints of thy (your) thighs are like jewels. They are the work of the hands of a cunning (skillful) workman."
+      },
+      {
+        "n": 2,
+        "text": "Thy (Your) navel is like a round goblet (cup), which wants not liquor (never lacks drink). Thy (Your) belly is like an heap of wheat set about with lilies."
+      },
+      {
+        "n": 3,
+        "text": "Thy (Your) 2 breasts are like 2 young roes (gazelles) that are twins."
+      },
+      {
+        "n": 4,
+        "text": "Thy (Your) neck is as a tower of ivory. Thine (Your) eyes like the fishpools (pools) in Heshbon, by the gate of Bathrabbim. Thy (Your) nose is as the tower of Lebanon which looks toward Damascus."
+      },
+      {
+        "n": 5,
+        "text": "Thine (Your) head upon thee (you) is like Carmel. The hair of thine (your) head is like purple. The king is held in the galleries (captured by thy (your) hair)."
+      },
+      {
+        "n": 6,
+        "text": "How fair (beautiful) and how pleasant are thou (you), O love, for delights (things that give great happiness)!"
+      },
+      {
+        "n": 7,
+        "text": "This thy (your) stature (height) is like a palm tree. And thy (your) breasts are like clusters of grapes."
+      },
+      {
+        "n": 8,
+        "text": "I said: I will go up to the palm tree. I will take hold of the boughs (branches) of it. Now also thy (your) breasts shall be as clusters of the vine. The smell of thy (your) nose shall be like apples,"
+      },
+      {
+        "n": 9,
+        "text": "And the roof of thy (your) mouth shall be like the best wine. It is for my beloved. It goes down sweetly. It causes the lips of those that are asleep to speak."
+      },
+      {
+        "n": 10,
+        "text": "I am my beloved's, and his desire is toward me."
+      },
+      {
+        "n": 11,
+        "text": "Come, my beloved, let us go forth (out) into the field. Let us lodge (stay) in the villages."
+      },
+      {
+        "n": 12,
+        "text": "Let us get up early to the vineyards. Let us see if the vine flourish (bloom). Let us see whether the tender grape appear, and the pomegranates bud forth (out). There will I give thee (you) my loves."
+      },
+      {
+        "n": 13,
+        "text": "The mandrakes (a sweet-smelling plant) give a smell. At our gates are all manner of pleasant fruits, new and old. I have laid them up for thee (you), O my beloved."
+      }
     ]
   },
   "8": {
@@ -172,20 +481,62 @@
     "sourceUrl": "https://kjvdeaf.com/song-of-solomon-chapter-8/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "O that thou (you) were as my brother, that sucked the breasts of my mother. When I should find thee (you) without (outside), I would kiss thee (you): Yes, I should not be despised (looked down on)." },
-      { "n": 2, "text": "I would lead thee (you), and bring thee (you) into my mother's house: Who would instruct (teach) me. I would cause thee (you) to drink of spiced wine: Of the juice of my pomegranate." },
-      { "n": 3, "text": "His left hand should be under my head: And his right hand should embrace (hug) me." },
-      { "n": 4, "text": "I charge (strongly command) you, O daughters of Jerusalem: That ye (you all) stir not up, nor awake my love, until he please." },
-      { "n": 5, "text": "Who is this that comes up from the wilderness (desert), leaning upon her beloved? I raised thee (you) up under the apple tree: There thy (your) mother brought thee (you) forth (gave birth to thee (you)). There she brought thee (you) forth that bare (gave birth to) thee (you)." },
-      { "n": 6, "text": "Set me as a seal (mark) upon thine (your) heart, as a seal upon thine (your) arm. For love is strong as death: Jealousy is cruel as the grave. The coals of it are coals of fire: Which has a most vehement (very strong) flame." },
-      { "n": 7, "text": "Many waters cannot quench (put out) love, neither can the floods drown it. If a man would give all the substance (wealth) of his house for love: It would utterly be contemned (looked down on)." },
-      { "n": 8, "text": "We have a little sister, and she has no breasts. What shall we do for our sister: In the day when she shall be spoken for?" },
-      { "n": 9, "text": "If she be a wall, we will build upon her a palace of silver. And if she be a door, we will inclose (close in) her with boards of cedar." },
-      { "n": 10, "text": "I am a wall, and my breasts like towers. Then was I in his eyes as one that found favour." },
-      { "n": 11, "text": "Solomon had a vineyard at Baalhamon. He let out the vineyard to keepers (rented it to workers). Every one for the fruit of it was to bring 1,000 pieces of silver." },
-      { "n": 12, "text": "My vineyard, which is mine, is before me. Thou (You), O Solomon, must have 1,000: And those that keep the fruit of it 200." },
-      { "n": 13, "text": "Thou (You) that dwell in the gardens, the companions hearken (listen) to thy (your) voice: Cause me to hear it." },
-      { "n": 14, "text": "Make haste (hurry), my beloved. And be thou (you) like to a roe (gazelle) or to a young hart (deer): Upon the mountains of spices." }
+      {
+        "n": 1,
+        "text": "O that thou (you) were as my brother, that sucked the breasts of my mother. When I should find thee (you) without (outside), I would kiss thee (you): Yes, I should not be despised (looked down on)."
+      },
+      {
+        "n": 2,
+        "text": "I would lead thee (you), and bring thee (you) into my mother's house: Who would instruct (teach) me. I would cause thee (you) to drink of spiced wine: Of the juice of my pomegranate."
+      },
+      {
+        "n": 3,
+        "text": "His left hand should be under my head: And his right hand should embrace (hug) me."
+      },
+      {
+        "n": 4,
+        "text": "I charge (strongly command) you, O daughters of Jerusalem: That ye (you all) stir not up, nor awake my love, until he please."
+      },
+      {
+        "n": 5,
+        "text": "Who is this that comes up from the wilderness (desert), leaning upon her beloved? I raised thee (you) up under the apple tree: There thy (your) mother brought thee (you) forth (gave birth to thee (you)). There she brought thee (you) forth that bare (gave birth to) thee (you)."
+      },
+      {
+        "n": 6,
+        "text": "Set me as a seal (mark) upon thine (your) heart, as a seal upon thine (your) arm. For love is strong as death: Jealousy is cruel as the grave. The coals of it are coals of fire: Which has a most vehement (very strong) flame."
+      },
+      {
+        "n": 7,
+        "text": "Many waters cannot quench (put out) love, neither can the floods drown it. If a man would give all the substance (wealth) of his house for love: It would utterly be contemned (looked down on)."
+      },
+      {
+        "n": 8,
+        "text": "We have a little sister, and she has no breasts. What shall we do for our sister: In the day when she shall be spoken for?"
+      },
+      {
+        "n": 9,
+        "text": "If she be a wall, we will build upon her a palace of silver. And if she be a door, we will inclose (close in) her with boards of cedar."
+      },
+      {
+        "n": 10,
+        "text": "I am a wall, and my breasts like towers. Then was I in his eyes as one that found favour."
+      },
+      {
+        "n": 11,
+        "text": "Solomon had a vineyard at Baalhamon. He let out the vineyard to keepers (rented it to workers). Every one for the fruit of it was to bring 1,000 pieces of silver."
+      },
+      {
+        "n": 12,
+        "text": "My vineyard, which is mine, is before me. Thou (You), O Solomon, must have 1,000: And those that keep the fruit of it 200."
+      },
+      {
+        "n": 13,
+        "text": "Thou (You) that dwell in the gardens, the companions hearken (listen) to thy (your) voice: Cause me to hear it."
+      },
+      {
+        "n": 14,
+        "text": "Make haste (hurry), my beloved. And be thou (you) like to a roe (gazelle) or to a young hart (deer): Upon the mountains of spices."
+      }
     ]
   }
 }
