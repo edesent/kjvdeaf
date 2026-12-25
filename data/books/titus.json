@@ -4,22 +4,70 @@
     "generated": true,
     "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version, following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences). Checked against the full editorial guidelines: long KJV sentences broken into short ones, people named where a pronoun could be unclear, and hard KJV words kept and explained in parentheses every time.",
     "verses": [
-      { "n": 1, "text": "Paul, a servant of God, and an apostle (sent one) of Jesus Christ. I am sent according to the faith of God's elect (chosen people). I am sent for the acknowledging (knowing) of the truth which is after godliness." },
-      { "n": 2, "text": "This is in hope of eternal life. God, who cannot lie, promised it before the world began." },
-      { "n": 3, "text": "But in due times (at the right time) God has manifested (shown) His word through preaching. That preaching is committed (trusted) to me. It is according to the commandment of God our Saviour." },
-      { "n": 4, "text": "To Titus, my own son after the common faith: Grace, mercy, and peace, from God the Father and the Lord Jesus Christ our Saviour." },
-      { "n": 5, "text": "For this cause I left thee (you) in Crete. Thou (You) should set in order the things that are wanting (lacking). Thee (You) should ordain (appoint) elders in every city, as I had appointed thee (you)." },
-      { "n": 6, "text": "Ordain (appoint) one who is blameless, the husband of one wife. His children must be faithful, not accused of riot (wild living) or unruly (out of line)." },
-      { "n": 7, "text": "For a bishop (church leader) must be blameless, as the steward (manager) of God. The bishop must not be selfwilled, not soon angry, not given to wine. The bishop must be no striker (violent), not given to filthy lucre (dishonest money)." },
-      { "n": 8, "text": "But the bishop must be a lover of hospitality (welcoming strangers), a lover of good men. The bishop must be sober (clear-minded), just (fair), holy, temperate (self-controlled)." },
-      { "n": 9, "text": "The bishop must hold fast the faithful word as he has been taught. Then he may be able by sound (healthy) doctrine (teaching) to exhort (encourage). The bishop may convince the gainsayers (those who argue against it)." },
-      { "n": 10, "text": "For there are many unruly (out of line) and vain talkers (empty talkers) and deceivers. This is specially those of the circumcision (the circumcised Jews)." },
-      { "n": 11, "text": "Their mouths must be stopped. They subvert (overturn) whole houses, teaching things which they ought not, for filthy lucre's (dishonest money's) sake." },
-      { "n": 12, "text": "One of themselves, even (that is) a prophet of their own, said: The Cretians are always liars, evil beasts, slow bellies (lazy gluttons)." },
-      { "n": 13, "text": "This witness is true. So rebuke (scold) them sharply, that they may be sound (healthy) in the faith." },
-      { "n": 14, "text": "They should not give heed (attention) to Jewish fables (made-up stories). They should not heed commandments of men, that turn from the truth." },
-      { "n": 15, "text": "To the pure all things are pure. But to those who are defiled (made unclean) and unbelieving nothing is pure. Even (yes, also) their mind and conscience is defiled (made unclean)." },
-      { "n": 16, "text": "They profess (claim) that they know God. But in works they deny Him. They are abominable (hateful), and disobedient, and to every good work reprobate (worthless, rejected)." }
+      {
+        "n": 1,
+        "text": "Paul, a servant of God, and an apostle (sent one) of Jesus Christ. I am sent according to the faith of God's elect (chosen people). I am sent for the acknowledging (knowing) of the truth which is after godliness."
+      },
+      {
+        "n": 2,
+        "text": "This is in hope of eternal life. God, who cannot lie, promised it before the world began."
+      },
+      {
+        "n": 3,
+        "text": "But in due times (at the right time) God has manifested (shown) His word through preaching. That preaching is committed (trusted) to me. It is according to the commandment of God our Saviour."
+      },
+      {
+        "n": 4,
+        "text": "To Titus, my own son after the common faith: Grace, mercy, and peace, from God the Father and the Lord Jesus Christ our Saviour."
+      },
+      {
+        "n": 5,
+        "text": "For this cause I left thee (you) in Crete. Thou (You) should set in order the things that are wanting (lacking). Thee (You) should ordain (appoint) elders in every city, as I had appointed thee (you)."
+      },
+      {
+        "n": 6,
+        "text": "Ordain (appoint) one who is blameless, the husband of one wife. His children must be faithful, not accused of riot (wild living) or unruly (out of line)."
+      },
+      {
+        "n": 7,
+        "text": "For a bishop (church leader) must be blameless, as the steward (manager) of God. The bishop must not be selfwilled, not soon angry, not given to wine. The bishop must be no striker (violent), not given to filthy lucre (dishonest money)."
+      },
+      {
+        "n": 8,
+        "text": "But the bishop must be a lover of hospitality (welcoming strangers), a lover of good men. The bishop must be sober (clear-minded), just (fair), holy, temperate (self-controlled)."
+      },
+      {
+        "n": 9,
+        "text": "The bishop must hold fast the faithful word as he has been taught. Then he may be able by sound (healthy) doctrine (teaching) to exhort (encourage). The bishop may convince the gainsayers (those who argue against it)."
+      },
+      {
+        "n": 10,
+        "text": "For there are many unruly (out of line) and vain talkers (empty talkers) and deceivers. This is specially those of the circumcision (the circumcised Jews)."
+      },
+      {
+        "n": 11,
+        "text": "Their mouths must be stopped. They subvert (overturn) whole houses, teaching things which they ought not, for filthy lucre's (dishonest money's) sake."
+      },
+      {
+        "n": 12,
+        "text": "One of themselves, even (that is) a prophet of their own, said: The Cretians are always liars, evil beasts, slow bellies (lazy gluttons)."
+      },
+      {
+        "n": 13,
+        "text": "This witness is true. So rebuke (scold) them sharply, that they may be sound (healthy) in the faith."
+      },
+      {
+        "n": 14,
+        "text": "They should not give heed (attention) to Jewish fables (made-up stories). They should not heed commandments of men, that turn from the truth."
+      },
+      {
+        "n": 15,
+        "text": "To the pure all things are pure. But to those who are defiled (made unclean) and unbelieving nothing is pure. Even (yes, also) their mind and conscience is defiled (made unclean)."
+      },
+      {
+        "n": 16,
+        "text": "They profess (claim) that they know God. But in works they deny Him. They are abominable (hateful), and disobedient, and to every good work reprobate (worthless, rejected)."
+      }
     ]
   },
   "2": {
@@ -27,21 +75,66 @@
     "generated": true,
     "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version, following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences). Checked against the full editorial guidelines: long KJV sentences broken into short ones, people named where a pronoun could be unclear, and hard KJV words kept and explained in parentheses every time.",
     "verses": [
-      { "n": 1, "text": "But thou (you) speak the things which become (are right for) sound (healthy) doctrine (teaching)." },
-      { "n": 2, "text": "The aged men should be sober (clear-minded), grave (serious), temperate (self-controlled). They should be sound (healthy) in faith, in charity (love), in patience." },
-      { "n": 3, "text": "The aged women likewise should be in behaviour as becomes (is right for) holiness. They should not be false accusers, not given to much wine. They should be teachers of good things." },
-      { "n": 4, "text": "Then they may teach the young women to be sober (clear-minded). They teach them to love their husbands, to love their children," },
-      { "n": 5, "text": "To be discreet (wise), chaste (pure), keepers at home, good, obedient to their own husbands. Then the word of God will not be blasphemed (spoken against)." },
-      { "n": 6, "text": "Young men likewise exhort (encourage) to be sober minded (clear-minded)." },
-      { "n": 7, "text": "In all things show thyself (yourself) a pattern of good works. In doctrine (teaching) show uncorruptness (purity), gravity (seriousness), sincerity (with an honest heart)." },
-      { "n": 8, "text": "Show sound (healthy) speech, that cannot be condemned (judged guilty). Then those of the contrary part (other side) may be ashamed. They will have no evil thing to say of you." },
-      { "n": 9, "text": "Exhort (encourage) servants to be obedient to their own masters. They should please them well in all things, not answering again (talking back)." },
-      { "n": 10, "text": "They should not purloin (steal small things). But they should show all good fidelity (faithfulness). Then they may adorn (make beautiful) the doctrine (teaching) of God our Saviour in all things." },
-      { "n": 11, "text": "For the grace of God that brings salvation has appeared to all people." },
-      { "n": 12, "text": "It teaches us to deny ungodliness and worldly lusts (wrong desires). We should live soberly (with a clear mind), righteously (rightly), and godly, in this present world." },
-      { "n": 13, "text": "We look for that blessed hope. We look for the glorious appearing of the great God and our Saviour Jesus Christ." },
-      { "n": 14, "text": "Christ gave Himself for us, that He might redeem (buy back and set free) us from all iniquity (crooked heart and guilt). He would purify to Himself a peculiar (special, His own) people, zealous (eager) of good works." },
-      { "n": 15, "text": "Speak these things, and exhort (encourage), and rebuke (scold) with all authority. Let no one despise (look down on) thee (you)." }
+      {
+        "n": 1,
+        "text": "But thou (you) speak the things which become (are right for) sound (healthy) doctrine (teaching)."
+      },
+      {
+        "n": 2,
+        "text": "The aged men should be sober (clear-minded), grave (serious), temperate (self-controlled). They should be sound (healthy) in faith, in charity (love), in patience."
+      },
+      {
+        "n": 3,
+        "text": "The aged women likewise should be in behaviour as becomes (is right for) holiness. They should not be false accusers, not given to much wine. They should be teachers of good things."
+      },
+      {
+        "n": 4,
+        "text": "Then they may teach the young women to be sober (clear-minded). They teach them to love their husbands, to love their children,"
+      },
+      {
+        "n": 5,
+        "text": "To be discreet (wise), chaste (pure), keepers at home, good, obedient to their own husbands. Then the word of God will not be blasphemed (spoken against)."
+      },
+      {
+        "n": 6,
+        "text": "Young men likewise exhort (encourage) to be sober minded (clear-minded)."
+      },
+      {
+        "n": 7,
+        "text": "In all things show thyself (yourself) a pattern of good works. In doctrine (teaching) show uncorruptness (purity), gravity (seriousness), sincerity (with an honest heart)."
+      },
+      {
+        "n": 8,
+        "text": "Show sound (healthy) speech, that cannot be condemned (judged guilty). Then those of the contrary part (other side) may be ashamed. They will have no evil thing to say of you."
+      },
+      {
+        "n": 9,
+        "text": "Exhort (encourage) servants to be obedient to their own masters. They should please them well in all things, not answering again (talking back)."
+      },
+      {
+        "n": 10,
+        "text": "They should not purloin (steal small things). But they should show all good fidelity (faithfulness). Then they may adorn (make beautiful) the doctrine (teaching) of God our Saviour in all things."
+      },
+      {
+        "n": 11,
+        "text": "For the grace of God that brings salvation has appeared to all people."
+      },
+      {
+        "n": 12,
+        "text": "It teaches us to deny ungodliness and worldly lusts (wrong desires). We should live soberly (with a clear mind), righteously (rightly), and godly, in this present world."
+      },
+      {
+        "n": 13,
+        "text": "We look for that blessed (happy) hope. We look for the glorious appearing of the great God and our Saviour Jesus Christ."
+      },
+      {
+        "n": 14,
+        "text": "Christ gave Himself for us, that He might redeem (buy back and set free) us from all iniquity (crooked heart and guilt). He would purify to Himself a peculiar (special, His own) people, zealous (eager) of good works."
+      },
+      {
+        "n": 15,
+        "text": "Speak these things, and exhort (encourage), and rebuke (scold) with all authority. Let no one despise (look down on) thee (you)."
+      }
     ]
   },
   "3": {
@@ -49,21 +142,66 @@
     "generated": true,
     "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version, following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences). Checked against the full editorial guidelines: long KJV sentences broken into short ones, people named where a pronoun could be unclear, and hard KJV words kept and explained in parentheses every time.",
     "verses": [
-      { "n": 1, "text": "Put them in mind to be subject to principalities (rulers) and powers. Remind them to obey magistrates (officials), to be ready to every good work," },
-      { "n": 2, "text": "To speak evil of no one, to be no brawlers (fighters), but gentle. Remind them to show all meekness (gentleness) to all people." },
-      { "n": 3, "text": "For we ourselves also were sometimes (once) foolish, disobedient, deceived (fooled). We served divers (many kinds of) lusts (wrong desires) and pleasures. We lived in malice (hate) and envy, hateful, and hating one another." },
-      { "n": 4, "text": "But then the kindness and love of God our Saviour toward people appeared." },
-      { "n": 5, "text": "God saved us, not by works of righteousness (being right with God) which we have done. God saved us according to His mercy. He saved us by the washing of regeneration (new birth), and renewing (making new) of the Holy Spirit." },
-      { "n": 6, "text": "God shed the Holy Spirit on us abundantly through Jesus Christ our Saviour." },
-      { "n": 7, "text": "We are justified (made right with God) by His grace. So we should be made heirs according to the hope of eternal life." },
-      { "n": 8, "text": "This is a faithful saying. I will that thou (you) affirm (strongly say) these things constantly. Then those who have believed in God might be careful to maintain good works. These things are good and profitable (helpful) to people." },
-      { "n": 9, "text": "But avoid foolish questions, and genealogies (family lists), and contentions (fighting), and strivings about the law. For they are unprofitable (useless) and vain (empty)." },
-      { "n": 10, "text": "After the first and second admonition (warning), reject a man who is an heretick (one who causes splits)." },
-      { "n": 11, "text": "Know that such a one is subverted (turned aside), and sins (fails to do what God wants). Such a one is condemned (judged guilty) of himself." },
-      { "n": 12, "text": "When I send Artemas to thee (you), or Tychicus, be diligent (hurry) to come to me to Nicopolis. For I have determined to winter there." },
-      { "n": 13, "text": "Bring Zenas the lawyer (expert in God's law) and Apollos on their journey diligently (carefully). Make sure that nothing is wanting (lacking) to them." },
-      { "n": 14, "text": "And let ours also learn to maintain good works for necessary uses. Then they will not be unfruitful." },
-      { "n": 15, "text": "All who are with me salute (greet) thee (you). Greet those who love us in the faith. Grace be with you all. Amen." }
+      {
+        "n": 1,
+        "text": "Put them in mind to be subject to principalities (rulers) and powers. Remind them to obey magistrates (officials), to be ready to every good work,"
+      },
+      {
+        "n": 2,
+        "text": "To speak evil of no one, to be no brawlers (fighters), but gentle. Remind them to show all meekness (gentleness) to all people."
+      },
+      {
+        "n": 3,
+        "text": "For we ourselves also were sometimes (once) foolish, disobedient, deceived (fooled). We served divers (many kinds of) lusts (wrong desires) and pleasures. We lived in malice (hate) and envy, hateful, and hating one another."
+      },
+      {
+        "n": 4,
+        "text": "But then the kindness and love of God our Saviour toward people appeared."
+      },
+      {
+        "n": 5,
+        "text": "God saved us, not by works of righteousness (being right with God) which we have done. God saved us according to His mercy. He saved us by the washing of regeneration (new birth), and renewing (making new) of the Holy Spirit."
+      },
+      {
+        "n": 6,
+        "text": "God shed the Holy Spirit on us abundantly through Jesus Christ our Saviour."
+      },
+      {
+        "n": 7,
+        "text": "We are justified (made right with God) by His grace. So we should be made heirs according to the hope of eternal life."
+      },
+      {
+        "n": 8,
+        "text": "This is a faithful saying. I will that thou (you) affirm (strongly say) these things constantly. Then those who have believed in God might be careful to maintain good works. These things are good and profitable (helpful) to people."
+      },
+      {
+        "n": 9,
+        "text": "But avoid foolish questions, and genealogies (family lists), and contentions (fighting), and strivings about the law. For they are unprofitable (useless) and vain (empty)."
+      },
+      {
+        "n": 10,
+        "text": "After the first and second admonition (warning), reject a man who is an heretick (one who causes splits)."
+      },
+      {
+        "n": 11,
+        "text": "Know that such a one is subverted (turned aside), and sins (fails to do what God wants). Such a one is condemned (judged guilty) of himself."
+      },
+      {
+        "n": 12,
+        "text": "When I send Artemas to thee (you), or Tychicus, be diligent (hurry) to come to me to Nicopolis. For I have determined to winter there."
+      },
+      {
+        "n": 13,
+        "text": "Bring Zenas the lawyer (expert in God's law) and Apollos on their journey diligently (carefully). Make sure that nothing is wanting (lacking) to them."
+      },
+      {
+        "n": 14,
+        "text": "And let ours also learn to maintain good works for necessary uses. Then they will not be unfruitful."
+      },
+      {
+        "n": 15,
+        "text": "All who are with me salute (greet) thee (you). Greet those who love us in the faith. Grace be with you all. Amen."
+      }
     ]
   }
 }
