@@ -4,51 +4,186 @@
     "generated": true,
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. \"The prophet Isaiah wrote\" instead of \"written in the prophets\" in 1:2 and \"the good news of God\" instead of \"the gospel of the kingdom of God\" in 1:14), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. V10 keeps the KJV 'opened' and explains it as 'torn open' (Greek schizomenous), the same word used for the temple veil at Jesus' death (15:38).",
     "verses": [
-      { "n": 1, "text": "The beginning of the gospel (good news) of Jesus Christ, the Son of God." },
-      { "n": 2, "text": "As it is written in the prophets: Look, I send My messenger before Your face. He will prepare Your way before You." },
-      { "n": 3, "text": "The voice of one crying in the wilderness (desert): Prepare the way of the Lord. Make His paths straight." },
-      { "n": 4, "text": "John baptized in the wilderness (desert). John preached the baptism of repentance (a change of heart) for the remission (forgiveness) of sins (times of not doing what God wants)." },
-      { "n": 5, "text": "All the land of Judaea went out to John, and the people of Jerusalem. They were all baptized by John in the river of Jordan, confessing (admitting) their sins (times of not doing what God wants)." },
-      { "n": 6, "text": "John was clothed with camel's hair, and with a girdle (belt) of skin around his loins (waist). John ate locusts (grasshoppers) and wild honey." },
-      { "n": 7, "text": "John preached: One mightier than I comes after me. I am not worthy to stoop down and unloose (untie) the latchet (strap) of His shoes." },
-      { "n": 8, "text": "I indeed have baptized you with water. But He will baptize you with the Holy Spirit." },
-      { "n": 9, "text": "In those days Jesus came from Nazareth of Galilee, and was baptized by John in Jordan." },
-      { "n": 10, "text": "Right away, coming up out of the water, Jesus saw the heavens opened (torn open), and the Spirit like a dove descending (coming down) on Him." },
-      { "n": 11, "text": "A voice came from heaven: You are My beloved (dearly loved) Son, in whom I am well pleased." },
-      { "n": 12, "text": "Right away the Spirit drove Jesus into the wilderness (desert)." },
-      { "n": 13, "text": "Jesus was there in the wilderness (desert) forty days, tempted by Satan. He was with the wild beasts. And the angels ministered to (served) Him." },
-      { "n": 14, "text": "After John was put in prison, Jesus came into Galilee, preaching the gospel (good news) of the kingdom of God." },
-      { "n": 15, "text": "Jesus said: The time is fulfilled (has come), and the kingdom of God is at hand (near). Repent (change your heart), and believe the gospel (good news)." },
-      { "n": 16, "text": "As Jesus walked by the sea of Galilee, He saw Simon and Andrew his brother throwing a net into the sea. For they were fishers (fishermen)." },
-      { "n": 17, "text": "Jesus said to them: Come after Me, and I will make you to become fishers of men (people who bring others to God)." },
-      { "n": 18, "text": "Right away they forsook (left) their nets, and followed Jesus." },
-      { "n": 19, "text": "When Jesus had gone a little farther from there, He saw James the son of Zebedee, and John his brother. They were also in the ship (boat) mending (fixing) their nets." },
-      { "n": 20, "text": "Right away Jesus called (chose) them. They left their father Zebedee in the ship (boat) with the hired servants, and went after Jesus." },
-      { "n": 21, "text": "They went into Capernaum. Right away on the sabbath day (day of rest) Jesus entered into the synagogue (Jewish house of prayer and Scripture teaching), and taught." },
-      { "n": 22, "text": "They were astonished (amazed) at His doctrine (teaching). For He taught them as one who had authority, and not as the scribes (teachers of the law)." },
-      { "n": 23, "text": "In their synagogue (Jewish house of prayer and Scripture teaching) there was a man with an unclean spirit. He cried out." },
-      { "n": 24, "text": "He said: Let us alone. What do we have to do with You, You Jesus of Nazareth? Have You come to destroy us? I know who You are, the Holy One of God." },
-      { "n": 25, "text": "Jesus rebuked (gave a strong command to) him. Jesus said: Hold your peace (be quiet), and come out of him." },
-      { "n": 26, "text": "When the unclean spirit had torn (shaken) the man, and cried with a loud voice, it came out of him." },
-      { "n": 27, "text": "They were all amazed. They questioned among themselves: What thing is this? What new doctrine (teaching) is this? For with authority He commands even (yes, also) the unclean spirits, and they obey Him." },
-      { "n": 28, "text": "Right away His fame (news about Him) spread throughout all the region around Galilee." },
-      { "n": 29, "text": "Right away, when they had come out of the synagogue (Jewish house of prayer and Scripture teaching), they entered into the house of Simon and Andrew, with James and John." },
-      { "n": 30, "text": "But Simon's wife's mother lay sick with a fever. Right away they told Jesus about her." },
-      { "n": 31, "text": "Jesus came and took her by the hand, and lifted her up. Right away the fever left her, and she ministered to (served) them." },
-      { "n": 32, "text": "At evening, when the sun set, they brought to Jesus all who were diseased (sick), and those who were possessed with devils (demons)." },
-      { "n": 33, "text": "All the city was gathered together at the door." },
-      { "n": 34, "text": "Jesus healed many who were sick with divers (many different) diseases, and cast out (drove out) many devils (demons). He suffered (allowed) not the devils (demons) to speak, because they knew Him." },
-      { "n": 35, "text": "In the morning, rising up a great while before day, Jesus went out, and left for a solitary (lonely) place, and prayed there." },
-      { "n": 36, "text": "Simon and those who were with him followed after Jesus." },
-      { "n": 37, "text": "When they had found Him, they said to Him: All men seek (are looking) for You." },
-      { "n": 38, "text": "Jesus said to them: Let us go into the next towns, so I may preach there also. For that is why I came." },
-      { "n": 39, "text": "Jesus preached in their synagogues (Jewish houses of prayer and Scripture teaching) throughout all Galilee, and cast out (drove out) devils (demons)." },
-      { "n": 40, "text": "A leper (a man with a skin disease) came to Jesus, beseeching (begging) Him, and kneeling down to Him. He said to Jesus: If You will, You can make me clean." },
-      { "n": 41, "text": "Jesus, moved with compassion (deep pity), put out His hand, and touched him. Jesus said to him: I will. Be clean." },
-      { "n": 42, "text": "As soon as Jesus had spoken, right away the leprosy (skin disease) left him, and he was cleansed (healed)." },
-      { "n": 43, "text": "Jesus straitly charged (strongly warned) him, and right away sent him away." },
-      { "n": 44, "text": "Jesus said to him: See that you say nothing to anyone. But go your way, show yourself to the priest, and offer for your cleansing (healing) the things that Moses commanded, for a testimony (proof) to them." },
-      { "n": 45, "text": "But the man went out, and began to publish (tell) it much, and to blaze abroad (spread) the matter. So Jesus could no more openly enter into the city, but was without (outside) in desert places. And they came to Him from every quarter (direction)." }
+      {
+        "n": 1,
+        "text": "The beginning of the gospel (good news) of Jesus Christ, the Son of God."
+      },
+      {
+        "n": 2,
+        "text": "As it is written in the prophets: Look, I send My messenger before Thy (Your) face. He will prepare Thy (Your) way before Thee (You)."
+      },
+      {
+        "n": 3,
+        "text": "The voice of one crying in the wilderness (desert): Prepare the way of the Lord. Make His paths straight."
+      },
+      {
+        "n": 4,
+        "text": "John baptized in the wilderness (desert). John preached the baptism of repentance (a change of heart) for the remission (forgiveness) of sins (times of not doing what God wants)."
+      },
+      {
+        "n": 5,
+        "text": "All the land of Judaea went out to John, and the people of Jerusalem. They were all baptized by John in the river of Jordan, confessing (admitting) their sins (times of not doing what God wants)."
+      },
+      {
+        "n": 6,
+        "text": "John was clothed with camel's hair, and with a girdle (belt) of skin around his loins (waist). John ate locusts (grasshoppers) and wild honey."
+      },
+      {
+        "n": 7,
+        "text": "John preached: One mightier than I comes after me. I am not worthy to stoop down and unloose (untie) the latchet (strap) of His shoes."
+      },
+      {
+        "n": 8,
+        "text": "I indeed have baptized you with water. But He will baptize you with the Holy Spirit."
+      },
+      {
+        "n": 9,
+        "text": "In those days Jesus came from Nazareth of Galilee, and was baptized by John in Jordan."
+      },
+      {
+        "n": 10,
+        "text": "Right away, coming up out of the water, Jesus saw the heavens opened (torn open), and the Spirit like a dove descending (coming down) on Him."
+      },
+      {
+        "n": 11,
+        "text": "A voice came from heaven: Thou (You) are My beloved (dearly loved) Son, in whom I am well pleased."
+      },
+      {
+        "n": 12,
+        "text": "Right away the Spirit drove Jesus into the wilderness (desert)."
+      },
+      {
+        "n": 13,
+        "text": "Jesus was there in the wilderness (desert) forty days, tempted by Satan. He was with the wild beasts. And the angels ministered to (served) Him."
+      },
+      {
+        "n": 14,
+        "text": "After John was put in prison, Jesus came into Galilee, preaching the gospel (good news) of the kingdom of God."
+      },
+      {
+        "n": 15,
+        "text": "Jesus said: The time is fulfilled (has come), and the kingdom of God is at hand (near). Repent (change your heart), and believe the gospel (good news)."
+      },
+      {
+        "n": 16,
+        "text": "As Jesus walked by the sea of Galilee, He saw Simon and Andrew his brother throwing a net into the sea. For they were fishers (fishermen)."
+      },
+      {
+        "n": 17,
+        "text": "Jesus said to them: Come after Me, and I will make ye (you all) to become fishers of men (people who bring others to God)."
+      },
+      {
+        "n": 18,
+        "text": "Right away they forsook (left) their nets, and followed Jesus."
+      },
+      {
+        "n": 19,
+        "text": "When Jesus had gone a little farther from there, He saw James the son of Zebedee, and John his brother. They were also in the ship (boat) mending (fixing) their nets."
+      },
+      {
+        "n": 20,
+        "text": "Right away Jesus called (chose) them. They left their father Zebedee in the ship (boat) with the hired servants, and went after Jesus."
+      },
+      {
+        "n": 21,
+        "text": "They went into Capernaum. Right away on the sabbath day (day of rest) Jesus entered into the synagogue (Jewish house of prayer and Scripture teaching), and taught."
+      },
+      {
+        "n": 22,
+        "text": "They were astonished (amazed) at His doctrine (teaching). For He taught them as one who had authority, and not as the scribes (teachers of the law)."
+      },
+      {
+        "n": 23,
+        "text": "In their synagogue (Jewish house of prayer and Scripture teaching) there was a man with an unclean spirit. He cried out."
+      },
+      {
+        "n": 24,
+        "text": "He said: Let us alone. What do we have to do with Thee (You), Thou (You) Jesus of Nazareth? Have Thou (You) come to destroy us? I know who Thee (You) are, the Holy One of God."
+      },
+      {
+        "n": 25,
+        "text": "Jesus rebuked (gave a strong command to) him. Jesus said: Hold thy (your) peace (be quiet), and come out of him."
+      },
+      {
+        "n": 26,
+        "text": "When the unclean spirit had torn (shaken) the man, and cried with a loud voice, it came out of him."
+      },
+      {
+        "n": 27,
+        "text": "They were all amazed. They questioned among themselves: What thing is this? What new doctrine (teaching) is this? For with authority He commands even (yes, also) the unclean spirits, and they obey Him."
+      },
+      {
+        "n": 28,
+        "text": "Right away His fame (news about Him) spread throughout all the region around Galilee."
+      },
+      {
+        "n": 29,
+        "text": "Right away, when they had come out of the synagogue (Jewish house of prayer and Scripture teaching), they entered into the house of Simon and Andrew, with James and John."
+      },
+      {
+        "n": 30,
+        "text": "But Simon's wife's mother lay sick with a fever. Right away they told Jesus about her."
+      },
+      {
+        "n": 31,
+        "text": "Jesus came and took her by the hand, and lifted her up. Right away the fever left her, and she ministered to (served) them."
+      },
+      {
+        "n": 32,
+        "text": "At evening, when the sun set, they brought to Jesus all who were diseased (sick), and those who were possessed with devils (demons)."
+      },
+      {
+        "n": 33,
+        "text": "All the city was gathered together at the door."
+      },
+      {
+        "n": 34,
+        "text": "Jesus healed many who were sick with divers (many different) diseases, and cast out (drove out) many devils (demons). He suffered (allowed) not the devils (demons) to speak, because they knew Him."
+      },
+      {
+        "n": 35,
+        "text": "In the morning, rising up a great while before day, Jesus went out, and left for a solitary (lonely) place, and prayed there."
+      },
+      {
+        "n": 36,
+        "text": "Simon and those who were with him followed after Jesus."
+      },
+      {
+        "n": 37,
+        "text": "When they had found Him, they said to Him: All men seek (are looking) for Thee (You)."
+      },
+      {
+        "n": 38,
+        "text": "Jesus said to them: Let us go into the next towns, so I may preach there also. For that is why I came."
+      },
+      {
+        "n": 39,
+        "text": "Jesus preached in their synagogues (Jewish houses of prayer and Scripture teaching) throughout all Galilee, and cast out (drove out) devils (demons)."
+      },
+      {
+        "n": 40,
+        "text": "A leper (a man with a skin disease) came to Jesus, beseeching (begging) Him, and kneeling down to Him. He said to Jesus: If Thou (You) will, Thou (You) can make me clean."
+      },
+      {
+        "n": 41,
+        "text": "Jesus, moved with compassion (deep pity), put out His hand, and touched him. Jesus said to him: I will. Be clean."
+      },
+      {
+        "n": 42,
+        "text": "As soon as Jesus had spoken, right away the leprosy (skin disease) left him, and he was cleansed (healed)."
+      },
+      {
+        "n": 43,
+        "text": "Jesus straitly charged (strongly warned) him, and right away sent him away."
+      },
+      {
+        "n": 44,
+        "text": "Jesus said to him: See that thou (you) say nothing to anyone. But go thy (your) way, show thyself (yourself) to the priest, and offer for thy (your) cleansing (healing) the things that Moses commanded, for a testimony (proof) to them."
+      },
+      {
+        "n": 45,
+        "text": "But the man went out, and began to publish (tell) it much, and to blaze abroad (spread) the matter. So Jesus could no more openly enter into the city, but was without (outside) in desert places. And they came to Him from every quarter (direction)."
+      }
     ]
   },
   "2": {
@@ -56,34 +191,118 @@
     "generated": true,
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. leaving out \"to repentance\" in 2:17 and \"and drinketh\" in 2:16), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'he' rendered gender-neutral in v21-22. V4 keeps the KJV 'uncovered the roof ... broken it up' (Greek exoryxantes, dug through).",
     "verses": [
-      { "n": 1, "text": "After some days Jesus entered into Capernaum again. And it was noised (told around) that He was in the house." },
-      { "n": 2, "text": "Right away many were gathered together, so that there was no room to receive them, no, not even around the door. And Jesus preached the word to them." },
-      { "n": 3, "text": "They came to Jesus, bringing a man sick with palsy (could not move his body). He was borne (carried) by four men." },
-      { "n": 4, "text": "When they could not come nigh (near) to Jesus because of the press (crowd), they uncovered the roof where He was. When they had broken it up, they let down the bed that the man sick with palsy (could not move his body) lay on." },
-      { "n": 5, "text": "When Jesus saw their faith, He said to the man sick with palsy (could not move his body): Son, your sins (times of not doing what God wants) are forgiven you." },
-      { "n": 6, "text": "But some of the scribes (teachers of the law) were sitting there, and reasoning (thinking) in their hearts:" },
-      { "n": 7, "text": "Why does this man speak blasphemies (words against God) like this? Who can forgive sins (times of not doing what God wants) but God only?" },
-      { "n": 8, "text": "Right away Jesus perceived (knew) in His spirit that they reasoned (thought) this within themselves. Jesus said to them: Why do you reason (think) these things in your hearts?" },
-      { "n": 9, "text": "Which is easier, to say to the man sick with palsy (could not move his body): Your sins (times of not doing what God wants) are forgiven you? Or to say: Arise (get up), and take up your bed, and walk?" },
-      { "n": 10, "text": "But this is so that you may know that the Son of Man has power on earth to forgive sins (times of not doing what God wants). Then Jesus said to the man sick with palsy (could not move his body):" },
-      { "n": 11, "text": "I say to you: Arise (get up), and take up your bed, and go your way into your house." },
-      { "n": 12, "text": "Right away the man arose (got up), took up the bed, and went out before them all. So they were all amazed, and glorified (praised) God. They said: We never saw anything like this." },
-      { "n": 13, "text": "Jesus went out again by the sea side. All the multitude (crowd) resorted (came) to Him, and He taught them." },
-      { "n": 14, "text": "As Jesus passed by, He saw Levi the son of Alphaeus sitting at the receipt of custom (tax booth). Jesus said to him: Follow Me. And Levi got up and followed Jesus." },
-      { "n": 15, "text": "As Jesus sat at meat (ate a meal) in Levi's house, many publicans (tax collectors) and sinners (people who do not do what God wants) also sat together with Jesus and His disciples. For there were many, and they followed Jesus." },
-      { "n": 16, "text": "When the scribes (teachers of the law) and Pharisees saw Jesus eat with publicans (tax collectors) and sinners (people who do not do what God wants), they said to His disciples: How is it that He eats and drinks with publicans (tax collectors) and sinners (people who do not do what God wants)?" },
-      { "n": 17, "text": "When Jesus heard it, He said to them: Those who are whole (healthy) have no need of the physician (doctor), but those who are sick. I did not come to call (invite) the righteous (those who are right with God), but sinners (people who do not do what God wants) to repentance (a change of heart)." },
-      { "n": 18, "text": "The disciples of John and of the Pharisees used to fast (go without food). They came and said to Jesus: Why do the disciples of John and of the Pharisees fast (go without food), but Your disciples do not fast (go without food)?" },
-      { "n": 19, "text": "Jesus said to them: Can the children of the bridechamber (friends of the bridegroom) fast (go without food) while the bridegroom (the man getting married) is with them? As long as they have the bridegroom with them, they cannot fast (go without food)." },
-      { "n": 20, "text": "But the days will come when the bridegroom will be taken away from them. Then they will fast (go without food) in those days." },
-      { "n": 21, "text": "No one sews a piece of new cloth on an old garment (piece of clothing). If they do, the new piece that filled it up pulls away from the old, and the rent (tear) is made worse." },
-      { "n": 22, "text": "No one puts new wine into old bottles (leather wine bags). If they do, the new wine bursts the bottles, and the wine is spilled, and the bottles will be marred (ruined). But new wine must be put into new bottles (leather wine bags)." },
-      { "n": 23, "text": "Jesus went through the corn (grain) fields on the sabbath day (day of rest). As they went, His disciples began to pluck the ears of corn (heads of grain)." },
-      { "n": 24, "text": "The Pharisees said to Jesus: Look, why do they do what is not lawful (allowed by the law) on the sabbath day (day of rest)?" },
-      { "n": 25, "text": "Jesus said to them: Have you never read what David did when he had need, and was hungry, he and those who were with him?" },
-      { "n": 26, "text": "David went into the house of God in the days of Abiathar the high priest. David ate the shewbread (holy bread set before God), which is not lawful (allowed by the law) to eat except for the priests. And he also gave some to those who were with him." },
-      { "n": 27, "text": "Jesus said to them: The sabbath (day of rest) was made for man, and not man for the sabbath (day of rest)." },
-      { "n": 28, "text": "So the Son of Man is Lord also of the sabbath (day of rest)." }
+      {
+        "n": 1,
+        "text": "After some days Jesus entered into Capernaum again. And it was noised (told around) that He was in the house."
+      },
+      {
+        "n": 2,
+        "text": "Right away many were gathered together, so that there was no room to receive them, no, not even around the door. And Jesus preached the word to them."
+      },
+      {
+        "n": 3,
+        "text": "They came to Jesus, bringing a man sick with palsy (could not move his body). He was borne (carried) by four men."
+      },
+      {
+        "n": 4,
+        "text": "When they could not come nigh (near) to Jesus because of the press (crowd), they uncovered the roof where He was. When they had broken it up, they let down the bed that the man sick with palsy (could not move his body) lay on."
+      },
+      {
+        "n": 5,
+        "text": "When Jesus saw their faith, He said to the man sick with palsy (could not move his body): Son, thy (your) sins (times of not doing what God wants) are forgiven thee (you)."
+      },
+      {
+        "n": 6,
+        "text": "But some of the scribes (teachers of the law) were sitting there, and reasoning (thinking) in their hearts:"
+      },
+      {
+        "n": 7,
+        "text": "Why does this man speak blasphemies (words against God) like this? Who can forgive sins (times of not doing what God wants) but God only?"
+      },
+      {
+        "n": 8,
+        "text": "Right away Jesus perceived (knew) in His spirit that they reasoned (thought) this within themselves. Jesus said to them: Why do ye (you all) reason (think) these things in your hearts?"
+      },
+      {
+        "n": 9,
+        "text": "Which is easier, to say to the man sick with palsy (could not move his body): Thy (Your) sins (times of not doing what God wants) are forgiven thee (you)? Or to say: Arise (get up), and take up thy (your) bed, and walk?"
+      },
+      {
+        "n": 10,
+        "text": "But this is so that ye (you all) may know that the Son of Man has power on earth to forgive sins (times of not doing what God wants). Then Jesus said to the man sick with palsy (could not move his body):"
+      },
+      {
+        "n": 11,
+        "text": "I say to thee (you): Arise (get up), and take up thy (your) bed, and go thy (your) way into thine (your) house."
+      },
+      {
+        "n": 12,
+        "text": "Right away the man arose (got up), took up the bed, and went out before them all. So they were all amazed, and glorified (praised) God. They said: We never saw anything like this."
+      },
+      {
+        "n": 13,
+        "text": "Jesus went out again by the sea side. All the multitude (crowd) resorted (came) to Him, and He taught them."
+      },
+      {
+        "n": 14,
+        "text": "As Jesus passed by, He saw Levi the son of Alphaeus sitting at the receipt of custom (tax booth). Jesus said to him: Follow Me. And Levi got up and followed Jesus."
+      },
+      {
+        "n": 15,
+        "text": "As Jesus sat at meat (ate a meal) in Levi's house, many publicans (tax collectors) and sinners (people who do not do what God wants) also sat together with Jesus and His disciples. For there were many, and they followed Jesus."
+      },
+      {
+        "n": 16,
+        "text": "When the scribes (teachers of the law) and Pharisees saw Jesus eat with publicans (tax collectors) and sinners (people who do not do what God wants), they said to His disciples: How is it that He eats and drinks with publicans (tax collectors) and sinners (people who do not do what God wants)?"
+      },
+      {
+        "n": 17,
+        "text": "When Jesus heard it, He said to them: Those who are whole (healthy) have no need of the physician (doctor), but those who are sick. I did not come to call (invite) the righteous (those who are right with God), but sinners (people who do not do what God wants) to repentance (a change of heart)."
+      },
+      {
+        "n": 18,
+        "text": "The disciples of John and of the Pharisees used to fast (go without food). They came and said to Jesus: Why do the disciples of John and of the Pharisees fast (go without food), but Thy (Your) disciples do not fast (go without food)?"
+      },
+      {
+        "n": 19,
+        "text": "Jesus said to them: Can the children of the bridechamber (friends of the bridegroom) fast (go without food) while the bridegroom (the man getting married) is with them? As long as they have the bridegroom with them, they cannot fast (go without food)."
+      },
+      {
+        "n": 20,
+        "text": "But the days will come when the bridegroom will be taken away from them. Then they will fast (go without food) in those days."
+      },
+      {
+        "n": 21,
+        "text": "No one sews a piece of new cloth on an old garment (piece of clothing). If they do, the new piece that filled it up pulls away from the old, and the rent (tear) is made worse."
+      },
+      {
+        "n": 22,
+        "text": "No one puts new wine into old bottles (leather wine bags). If they do, the new wine bursts the bottles, and the wine is spilled, and the bottles will be marred (ruined). But new wine must be put into new bottles (leather wine bags)."
+      },
+      {
+        "n": 23,
+        "text": "Jesus went through the corn (grain) fields on the sabbath day (day of rest). As they went, His disciples began to pluck the ears of corn (heads of grain)."
+      },
+      {
+        "n": 24,
+        "text": "The Pharisees said to Jesus: Look, why do they do what is not lawful (allowed by the law) on the sabbath day (day of rest)?"
+      },
+      {
+        "n": 25,
+        "text": "Jesus said to them: Have ye (you all) never read what David did when he had need, and was hungry, he and those who were with him?"
+      },
+      {
+        "n": 26,
+        "text": "David went into the house of God in the days of Abiathar the high priest. David ate the shewbread (holy bread set before God), which is not lawful (allowed by the law) to eat except for the priests. And he also gave some to those who were with him."
+      },
+      {
+        "n": 27,
+        "text": "Jesus said to them: The sabbath (day of rest) was made for man, and not man for the sabbath (day of rest)."
+      },
+      {
+        "n": 28,
+        "text": "So the Son of Man is Lord also of the sabbath (day of rest)."
+      }
     ]
   },
   "3": {
@@ -91,41 +310,146 @@
     "generated": true,
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. leaving out \"to heal sicknesses\" in 3:15 and \"whole as the other\" in 3:5, adding \"called them apostles\" in 3:14, and \"a sin that lasts forever\" instead of \"eternal damnation\" in 3:29), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'he/his' rendered gender-neutral in v27.",
     "verses": [
-      { "n": 1, "text": "Jesus entered again into the synagogue (Jewish house of prayer and Scripture teaching). And there was a man there who had a withered (dried up and useless) hand." },
-      { "n": 2, "text": "They watched Jesus, whether He would heal the man on the sabbath day (day of rest), so that they might accuse Jesus." },
-      { "n": 3, "text": "Jesus said to the man who had the withered (dried up and useless) hand: Stand forth (stand up here)." },
-      { "n": 4, "text": "Jesus said to them: Is it lawful (allowed by the law) to do good on the sabbath days, or to do evil? To save life, or to kill? But they held their peace (stayed quiet)." },
-      { "n": 5, "text": "Jesus looked round about on them with anger, being grieved (very sad) for the hardness of their hearts. Jesus said to the man: Stretch out your hand. He stretched it out, and his hand was restored whole (healed) like the other." },
-      { "n": 6, "text": "The Pharisees went out, and right away took counsel (made plans) with the Herodians (followers of King Herod) against Jesus, how they might destroy Him." },
-      { "n": 7, "text": "But Jesus withdrew (went away) with His disciples to the sea. A great multitude (crowd) from Galilee followed Him, and from Judaea," },
-      { "n": 8, "text": "And from Jerusalem, and from Idumaea, and from beyond Jordan. And those around Tyre and Sidon, a great multitude (crowd), when they had heard what great things Jesus did, came to Him." },
-      { "n": 9, "text": "Jesus spoke to His disciples, that a small ship (boat) should wait for Him because of the multitude (crowd), or they would throng (crowd against) Him." },
-      { "n": 10, "text": "For Jesus had healed many. So they pressed upon Him to touch Him, as many as had plagues (sicknesses)." },
-      { "n": 11, "text": "Unclean spirits, when they saw Jesus, fell down before Him, and cried out: You are the Son of God." },
-      { "n": 12, "text": "Jesus straitly charged (strongly warned) them that they should not make Him known." },
-      { "n": 13, "text": "Jesus went up into a mountain, and called (told to come) to Him whoever He wanted. And they came to Him." },
-      { "n": 14, "text": "Jesus ordained (appointed) twelve, that they should be with Him, and that He might send them out to preach," },
-      { "n": 15, "text": "And to have power to heal sicknesses, and to cast out (drive out) devils (demons)." },
-      { "n": 16, "text": "Simon He surnamed (gave the other name) Peter." },
-      { "n": 17, "text": "And James the son of Zebedee, and John the brother of James. Jesus surnamed (gave the other name) them Boanerges, which means: The sons of thunder." },
-      { "n": 18, "text": "And Andrew, and Philip, and Bartholomew, and Matthew, and Thomas, and James the son of Alphaeus, and Thaddaeus, and Simon the Canaanite," },
-      { "n": 19, "text": "And Judas Iscariot, who also betrayed (handed over) Jesus. And they went into a house." },
-      { "n": 20, "text": "The multitude (crowd) came together again, so that they could not even eat bread." },
-      { "n": 21, "text": "When His friends heard of it, they went out to lay hold on (take hold of) Him. For they said: He is beside Himself (out of His mind)." },
-      { "n": 22, "text": "The scribes (teachers of the law) who came down from Jerusalem said: He has Beelzebub (the devil). And by the prince (ruler) of the devils (demons) He casts out (drives out) devils (demons)." },
-      { "n": 23, "text": "Jesus called (told to come) them to Him, and said to them in parables (stories that teach a lesson): How can Satan cast out (drive out) Satan?" },
-      { "n": 24, "text": "If a kingdom is divided against itself, that kingdom cannot stand." },
-      { "n": 25, "text": "And if a house is divided against itself, that house cannot stand." },
-      { "n": 26, "text": "And if Satan rises up against himself, and is divided, he cannot stand, but has an end." },
-      { "n": 27, "text": "No one can enter into a strong man's house and spoil (steal) his goods, unless that person first binds (ties up) the strong man. Then that person will spoil (rob) his house." },
-      { "n": 28, "text": "Truly I say to you: All sins (times of not doing what God wants) will be forgiven to the sons of men (people), and whatever blasphemies (words against God) they speak." },
-      { "n": 29, "text": "But whoever blasphemes (speaks against) the Holy Spirit never has forgiveness, but is in danger of eternal damnation (punishment forever)." },
-      { "n": 30, "text": "Because they said: He has an unclean spirit." },
-      { "n": 31, "text": "Then His brethren (brothers) and His mother came. Standing without (outside), they sent to Him, calling (telling to come) Him." },
-      { "n": 32, "text": "The multitude (crowd) sat around Him. They said to Him: Look, Your mother and Your brethren (brothers) are outside, looking for You." },
-      { "n": 33, "text": "Jesus answered them: Who is My mother, or My brethren (brothers)?" },
-      { "n": 34, "text": "Jesus looked round about on those who sat around Him, and said: Look at My mother and My brethren (brothers)!" },
-      { "n": 35, "text": "For whoever does the will (desire) of God, that person is My brother, and My sister, and mother." }
+      {
+        "n": 1,
+        "text": "Jesus entered again into the synagogue (Jewish house of prayer and Scripture teaching). And there was a man there who had a withered (dried up and useless) hand."
+      },
+      {
+        "n": 2,
+        "text": "They watched Jesus, whether He would heal the man on the sabbath day (day of rest), so that they might accuse Jesus."
+      },
+      {
+        "n": 3,
+        "text": "Jesus said to the man who had the withered (dried up and useless) hand: Stand forth (stand up here)."
+      },
+      {
+        "n": 4,
+        "text": "Jesus said to them: Is it lawful (allowed by the law) to do good on the sabbath days, or to do evil? To save life, or to kill? But they held their peace (stayed quiet)."
+      },
+      {
+        "n": 5,
+        "text": "Jesus looked round about on them with anger, being grieved (very sad) for the hardness of their hearts. Jesus said to the man: Stretch out thine (your) hand. He stretched it out, and his hand was restored whole (healed) like the other."
+      },
+      {
+        "n": 6,
+        "text": "The Pharisees went out, and right away took counsel (made plans) with the Herodians (followers of King Herod) against Jesus, how they might destroy Him."
+      },
+      {
+        "n": 7,
+        "text": "But Jesus withdrew (went away) with His disciples to the sea. A great multitude (crowd) from Galilee followed Him, and from Judaea,"
+      },
+      {
+        "n": 8,
+        "text": "And from Jerusalem, and from Idumaea, and from beyond Jordan. And those around Tyre and Sidon, a great multitude (crowd), when they had heard what great things Jesus did, came to Him."
+      },
+      {
+        "n": 9,
+        "text": "Jesus spoke to His disciples, that a small ship (boat) should wait for Him because of the multitude (crowd), or they would throng (crowd against) Him."
+      },
+      {
+        "n": 10,
+        "text": "For Jesus had healed many. So they pressed upon Him to touch Him, as many as had plagues (sicknesses)."
+      },
+      {
+        "n": 11,
+        "text": "Unclean spirits, when they saw Jesus, fell down before Him, and cried out: Thou (You) are the Son of God."
+      },
+      {
+        "n": 12,
+        "text": "Jesus straitly charged (strongly warned) them that they should not make Him known."
+      },
+      {
+        "n": 13,
+        "text": "Jesus went up into a mountain, and called (told to come) to Him whoever He wanted. And they came to Him."
+      },
+      {
+        "n": 14,
+        "text": "Jesus ordained (appointed) twelve, that they should be with Him, and that He might send them out to preach,"
+      },
+      {
+        "n": 15,
+        "text": "And to have power to heal sicknesses, and to cast out (drive out) devils (demons)."
+      },
+      {
+        "n": 16,
+        "text": "Simon He surnamed (gave the other name) Peter."
+      },
+      {
+        "n": 17,
+        "text": "And James the son of Zebedee, and John the brother of James. Jesus surnamed (gave the other name) them Boanerges, which means: The sons of thunder."
+      },
+      {
+        "n": 18,
+        "text": "And Andrew, and Philip, and Bartholomew, and Matthew, and Thomas, and James the son of Alphaeus, and Thaddaeus, and Simon the Canaanite,"
+      },
+      {
+        "n": 19,
+        "text": "And Judas Iscariot, who also betrayed (handed over) Jesus. And they went into a house."
+      },
+      {
+        "n": 20,
+        "text": "The multitude (crowd) came together again, so that they could not even eat bread."
+      },
+      {
+        "n": 21,
+        "text": "When His friends heard of it, they went out to lay hold on (take hold of) Him. For they said: He is beside Himself (out of His mind)."
+      },
+      {
+        "n": 22,
+        "text": "The scribes (teachers of the law) who came down from Jerusalem said: He has Beelzebub (the devil). And by the prince (ruler) of the devils (demons) He casts out (drives out) devils (demons)."
+      },
+      {
+        "n": 23,
+        "text": "Jesus called (told to come) them to Him, and said to them in parables (stories that teach a lesson): How can Satan cast out (drive out) Satan?"
+      },
+      {
+        "n": 24,
+        "text": "If a kingdom is divided against itself, that kingdom cannot stand."
+      },
+      {
+        "n": 25,
+        "text": "And if a house is divided against itself, that house cannot stand."
+      },
+      {
+        "n": 26,
+        "text": "And if Satan rises up against himself, and is divided, he cannot stand, but has an end."
+      },
+      {
+        "n": 27,
+        "text": "No one can enter into a strong man's house and spoil (steal) his goods, unless that person first binds (ties up) the strong man. Then that person will spoil (rob) his house."
+      },
+      {
+        "n": 28,
+        "text": "Truly I say to you: All sins (times of not doing what God wants) will be forgiven to the sons of men (people), and whatever blasphemies (words against God) they speak."
+      },
+      {
+        "n": 29,
+        "text": "But whoever blasphemes (speaks against) the Holy Spirit never has forgiveness, but is in danger of eternal damnation (punishment forever)."
+      },
+      {
+        "n": 30,
+        "text": "Because they said: He has an unclean spirit."
+      },
+      {
+        "n": 31,
+        "text": "Then His brethren (brothers) and His mother came. Standing without (outside), they sent to Him, calling (telling to come) Him."
+      },
+      {
+        "n": 32,
+        "text": "The multitude (crowd) sat around Him. They said to Him: Look, Thy (Your) mother and Thy (Your) brethren (brothers) are outside, looking for Thee (You)."
+      },
+      {
+        "n": 33,
+        "text": "Jesus answered them: Who is My mother, or My brethren (brothers)?"
+      },
+      {
+        "n": 34,
+        "text": "Jesus looked round about on those who sat around Him, and said: Look at My mother and My brethren (brothers)!"
+      },
+      {
+        "n": 35,
+        "text": "For whoever does the will (desire) of God, that person is My brother, and My sister, and mother."
+      }
     ]
   },
   "4": {
@@ -133,47 +457,170 @@
     "generated": true,
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. \"planted in them\" instead of \"sown in their hearts\" in 4:15, dropping \"so\" fearful and \"how is it\" in 4:40, and adding \"God will treat you\" in 4:24), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. Parable characters (e.g. the farmer in v26-29) keep their 'he'.",
     "verses": [
-      { "n": 1, "text": "Jesus began again to teach by the sea side. A great multitude (crowd) was gathered to Him, so that He entered into a ship (boat), and sat in the sea. And the whole multitude was by the sea on the land." },
-      { "n": 2, "text": "Jesus taught them many things by parables (stories that teach a lesson). And He said to them in His doctrine (teaching):" },
-      { "n": 3, "text": "Hearken (listen). Look, a sower (a man planting seed) went out to sow (plant seed)." },
-      { "n": 4, "text": "As he sowed, some seed fell by the way side (along the path). The fowls (birds) of the air came and devoured (ate) it up." },
-      { "n": 5, "text": "Some fell on stony ground, where it did not have much earth (soil). Right away it sprang up, because it had no depth of earth (soil)." },
-      { "n": 6, "text": "But when the sun was up, it was scorched (burned). And because it had no root, it withered (dried up) away." },
-      { "n": 7, "text": "Some fell among thorns. The thorns grew up and choked it, and it yielded (gave) no fruit." },
-      { "n": 8, "text": "Other seed fell on good ground. It yielded (gave) fruit that sprang up and increased. It brought forth (produced) some thirty, some sixty, and some a hundred." },
-      { "n": 9, "text": "Jesus said to them: Whoever has ears to hear, let them hear." },
-      { "n": 10, "text": "When Jesus was alone, those who were around Him with the twelve asked Him about the parable (story that teaches a lesson)." },
-      { "n": 11, "text": "Jesus said to them: To you it is given to know the mystery (secret) of the kingdom of God. But to those who are without (outside), all these things are done in parables (stories that teach a lesson)." },
-      { "n": 12, "text": "So that seeing they may see, and not perceive (understand what they see). And hearing they may hear, and not understand. Otherwise they might be converted (turn back to God), and their sins (times of not doing what God wants) would be forgiven them." },
-      { "n": 13, "text": "Jesus said to them: Do you not know this parable (story that teaches a lesson)? How then will you know all parables (stories that teach a lesson)?" },
-      { "n": 14, "text": "The sower (the man planting seed) sows the word." },
-      { "n": 15, "text": "These are the ones by the way side (along the path), where the word is sown. When they have heard, Satan comes right away, and takes away the word that was sown in their hearts." },
-      { "n": 16, "text": "In the same way, these are the ones sown on stony ground. When they have heard the word, right away they receive it with gladness (joy)." },
-      { "n": 17, "text": "But they have no root in themselves, and so endure (last) only for a time. Afterward, when affliction (trouble) or persecution (attack for faith) comes for the word's sake, right away they are offended (fall away)." },
-      { "n": 18, "text": "These are the ones sown among thorns. They hear the word," },
-      { "n": 19, "text": "But the cares (worries) of this world, and the deceitfulness (lies) of riches, and the lusts (wrong desires) of other things come in and choke the word. And it becomes unfruitful (has no fruit)." },
-      { "n": 20, "text": "These are the ones sown on good ground. They hear the word, and receive it, and bring forth (produce) fruit: some thirtyfold (30 times as much), some sixty, and some a hundred." },
-      { "n": 21, "text": "Jesus said to them: Is a candle (lamp) brought to be put under a bushel (basket), or under a bed? Is it not brought to be set on a candlestick (lamp stand)?" },
-      { "n": 22, "text": "For there is nothing hidden that will not be manifested (shown). And nothing was kept secret, except that it should come abroad (out into the open)." },
-      { "n": 23, "text": "If anyone has ears to hear, let them hear." },
-      { "n": 24, "text": "Jesus said to them: Take heed (be careful) what you hear. With the measure you mete (give out), it will be measured to you. And to you who hear, more will be given." },
-      { "n": 25, "text": "For whoever has, more will be given to them. And whoever does not have, even (yes, also) what they have will be taken from them." },
-      { "n": 26, "text": "Jesus said: The kingdom of God is like a man who throws seed into the ground." },
-      { "n": 27, "text": "He sleeps, and rises night and day. And the seed springs and grows up, he does not know how." },
-      { "n": 28, "text": "For the earth brings forth (produces) fruit by herself: first the blade (plant), then the ear (head of grain), after that the full corn (grain) in the ear." },
-      { "n": 29, "text": "But when the fruit is brought forth (ready), right away he puts in the sickle (curved knife for cutting grain), because the harvest has come." },
-      { "n": 30, "text": "Jesus said: What will we liken (compare) the kingdom of God to? Or with what comparison will we compare it?" },
-      { "n": 31, "text": "It is like a grain of mustard seed. When it is sown in the earth, it is less (smaller) than all the seeds that are in the earth." },
-      { "n": 32, "text": "But when it is sown, it grows up, and becomes greater than all herbs (garden plants). It shoots out great branches, so that the fowls (birds) of the air may lodge (rest) under its shadow." },
-      { "n": 33, "text": "With many such parables (stories that teach a lesson) Jesus spoke the word to them, as they were able to hear it." },
-      { "n": 34, "text": "But without a parable (story that teaches a lesson) He did not speak to them. And when they were alone, Jesus expounded (explained) all things to His disciples." },
-      { "n": 35, "text": "The same day, when the evening had come, Jesus said to them: Let us pass over to the other side." },
-      { "n": 36, "text": "When they had sent away the multitude (crowd), they took Jesus just as He was in the ship (boat). And there were also other little ships (boats) with Him." },
-      { "n": 37, "text": "A great storm of wind arose. The waves beat into the ship (boat), so that it was now full." },
-      { "n": 38, "text": "Jesus was in the hinder part (back) of the ship (boat), asleep on a pillow. They woke Him, and said to Him: Master (Teacher), do You not care that we perish (are dying)?" },
-      { "n": 39, "text": "Jesus arose (got up), and rebuked (gave a strong command to) the wind. Jesus said to the sea: Peace, be still. And the wind ceased (stopped), and there was a great calm." },
-      { "n": 40, "text": "Jesus said to them: Why are you so fearful? How is it that you have no faith?" },
-      { "n": 41, "text": "They feared exceedingly (very much), and said to one another: What kind of man is this, that even (yes, also) the wind and the sea obey Him?" }
+      {
+        "n": 1,
+        "text": "Jesus began again to teach by the sea side. A great multitude (crowd) was gathered to Him, so that He entered into a ship (boat), and sat in the sea. And the whole multitude was by the sea on the land."
+      },
+      {
+        "n": 2,
+        "text": "Jesus taught them many things by parables (stories that teach a lesson). And He said to them in His doctrine (teaching):"
+      },
+      {
+        "n": 3,
+        "text": "Hearken (listen). Look, a sower (a man planting seed) went out to sow (plant seed)."
+      },
+      {
+        "n": 4,
+        "text": "As he sowed, some seed fell by the way side (along the path). The fowls (birds) of the air came and devoured (ate) it up."
+      },
+      {
+        "n": 5,
+        "text": "Some fell on stony ground, where it did not have much earth (soil). Right away it sprang up, because it had no depth of earth (soil)."
+      },
+      {
+        "n": 6,
+        "text": "But when the sun was up, it was scorched (burned). And because it had no root, it withered (dried up) away."
+      },
+      {
+        "n": 7,
+        "text": "Some fell among thorns. The thorns grew up and choked it, and it yielded (gave) no fruit."
+      },
+      {
+        "n": 8,
+        "text": "Other seed fell on good ground. It yielded (gave) fruit that sprang up and increased. It brought forth (produced) some thirty, some sixty, and some a hundred."
+      },
+      {
+        "n": 9,
+        "text": "Jesus said to them: Whoever has ears to hear, let them hear."
+      },
+      {
+        "n": 10,
+        "text": "When Jesus was alone, those who were around Him with the twelve asked Him about the parable (story that teaches a lesson)."
+      },
+      {
+        "n": 11,
+        "text": "Jesus said to them: To you it is given to know the mystery (secret) of the kingdom of God. But to those who are without (outside), all these things are done in parables (stories that teach a lesson)."
+      },
+      {
+        "n": 12,
+        "text": "So that seeing they may see, and not perceive (understand what they see). And hearing they may hear, and not understand. Otherwise they might be converted (turn back to God), and their sins (times of not doing what God wants) would be forgiven them."
+      },
+      {
+        "n": 13,
+        "text": "Jesus said to them: Do ye (you all) not know this parable (story that teaches a lesson)? How then will ye (you all) know all parables (stories that teach a lesson)?"
+      },
+      {
+        "n": 14,
+        "text": "The sower (the man planting seed) sows the word."
+      },
+      {
+        "n": 15,
+        "text": "These are the ones by the way side (along the path), where the word is sown. When they have heard, Satan comes right away, and takes away the word that was sown in their hearts."
+      },
+      {
+        "n": 16,
+        "text": "In the same way, these are the ones sown on stony ground. When they have heard the word, right away they receive it with gladness (joy)."
+      },
+      {
+        "n": 17,
+        "text": "But they have no root in themselves, and so endure (last) only for a time. Afterward, when affliction (trouble) or persecution (attack for faith) comes for the word's sake, right away they are offended (fall away)."
+      },
+      {
+        "n": 18,
+        "text": "These are the ones sown among thorns. They hear the word,"
+      },
+      {
+        "n": 19,
+        "text": "But the cares (worries) of this world, and the deceitfulness (lies) of riches, and the lusts (wrong desires) of other things come in and choke the word. And it becomes unfruitful (has no fruit)."
+      },
+      {
+        "n": 20,
+        "text": "These are the ones sown on good ground. They hear the word, and receive it, and bring forth (produce) fruit: some thirtyfold (30 times as much), some sixty, and some a hundred."
+      },
+      {
+        "n": 21,
+        "text": "Jesus said to them: Is a candle (lamp) brought to be put under a bushel (basket), or under a bed? Is it not brought to be set on a candlestick (lamp stand)?"
+      },
+      {
+        "n": 22,
+        "text": "For there is nothing hidden that will not be manifested (shown). And nothing was kept secret, except that it should come abroad (out into the open)."
+      },
+      {
+        "n": 23,
+        "text": "If anyone has ears to hear, let them hear."
+      },
+      {
+        "n": 24,
+        "text": "Jesus said to them: Take heed (be careful) what ye (you all) hear. With the measure ye (you all) mete (give out), it will be measured to you. And to you who hear, more will be given."
+      },
+      {
+        "n": 25,
+        "text": "For whoever has, more will be given to them. And whoever does not have, even (yes, also) what they have will be taken from them."
+      },
+      {
+        "n": 26,
+        "text": "Jesus said: The kingdom of God is like a man who throws seed into the ground."
+      },
+      {
+        "n": 27,
+        "text": "He sleeps, and rises night and day. And the seed springs and grows up, he does not know how."
+      },
+      {
+        "n": 28,
+        "text": "For the earth brings forth (produces) fruit by herself: first the blade (plant), then the ear (head of grain), after that the full corn (grain) in the ear."
+      },
+      {
+        "n": 29,
+        "text": "But when the fruit is brought forth (ready), right away he puts in the sickle (curved knife for cutting grain), because the harvest has come."
+      },
+      {
+        "n": 30,
+        "text": "Jesus said: What will we liken (compare) the kingdom of God to? Or with what comparison will we compare it?"
+      },
+      {
+        "n": 31,
+        "text": "It is like a grain of mustard seed. When it is sown in the earth, it is less (smaller) than all the seeds that are in the earth."
+      },
+      {
+        "n": 32,
+        "text": "But when it is sown, it grows up, and becomes greater than all herbs (garden plants). It shoots out great branches, so that the fowls (birds) of the air may lodge (rest) under its shadow."
+      },
+      {
+        "n": 33,
+        "text": "With many such parables (stories that teach a lesson) Jesus spoke the word to them, as they were able to hear it."
+      },
+      {
+        "n": 34,
+        "text": "But without a parable (story that teaches a lesson) He did not speak to them. And when they were alone, Jesus expounded (explained) all things to His disciples."
+      },
+      {
+        "n": 35,
+        "text": "The same day, when the evening had come, Jesus said to them: Let us pass over to the other side."
+      },
+      {
+        "n": 36,
+        "text": "When they had sent away the multitude (crowd), they took Jesus just as He was in the ship (boat). And there were also other little ships (boats) with Him."
+      },
+      {
+        "n": 37,
+        "text": "A great storm of wind arose. The waves beat into the ship (boat), so that it was now full."
+      },
+      {
+        "n": 38,
+        "text": "Jesus was in the hinder part (back) of the ship (boat), asleep on a pillow. They woke Him, and said to Him: Master (Teacher), do Thou (You) not care that we perish (are dying)?"
+      },
+      {
+        "n": 39,
+        "text": "Jesus arose (got up), and rebuked (gave a strong command to) the wind. Jesus said to the sea: Peace, be still. And the wind ceased (stopped), and there was a great calm."
+      },
+      {
+        "n": 40,
+        "text": "Jesus said to them: Why are ye (you all) so fearful? How is it that ye (you all) have no faith?"
+      },
+      {
+        "n": 41,
+        "text": "They feared exceedingly (very much), and said to one another: What kind of man is this, that even (yes, also) the wind and the sea obey Him?"
+      }
     ]
   },
   "5": {
@@ -181,49 +628,178 @@
     "generated": true,
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. \"Gerasenes\" instead of \"Gadarenes\" in 5:1, dropping \"all the devils\" in 5:12 and \"forthwith Jesus\" in 5:13, and \"paid no attention\" instead of \"as soon as Jesus heard\" in 5:36), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. 5:30 'virtue' is explained as 'power' (Greek dunamis): the 1611 English word does not match the modern sign.",
     "verses": [
-      { "n": 1, "text": "They came over to the other side of the sea, into the country of the Gadarenes." },
-      { "n": 2, "text": "When Jesus had come out of the ship (boat), right away a man with an unclean spirit met Him, coming out of the tombs." },
-      { "n": 3, "text": "This man had his dwelling (home) among the tombs. No one could bind (tie up) him, no, not with chains." },
-      { "n": 4, "text": "For he had often been bound (tied up) with fetters (chains for the feet) and chains. But he had plucked the chains asunder (pulled the chains apart), and broken the fetters in pieces. No one could tame him." },
-      { "n": 5, "text": "Always, night and day, he was in the mountains, and in the tombs, crying out, and cutting himself with stones." },
-      { "n": 6, "text": "But when he saw Jesus afar off (from a distance), he ran and worshipped Him." },
-      { "n": 7, "text": "He cried with a loud voice: What do I have to do with You, Jesus, You Son of the most high God? I adjure (beg) You by God, do not torment (hurt) me." },
-      { "n": 8, "text": "For Jesus said to him: Come out of the man, you unclean spirit." },
-      { "n": 9, "text": "Jesus asked him: What is your name? He answered: My name is Legion (an army of thousands). For we are many." },
-      { "n": 10, "text": "He besought (begged) Jesus much that He would not send them away out of the country." },
-      { "n": 11, "text": "Now there was a great herd of swine (pigs) feeding there, nigh (near) to the mountains." },
-      { "n": 12, "text": "All the devils (demons) besought (begged) Jesus: Send us into the swine (pigs), so we may enter into them." },
-      { "n": 13, "text": "Right away Jesus gave them leave (permission). The unclean spirits went out, and entered into the swine (pigs). The herd ran violently down a steep place into the sea. (There were about two thousand.) And they were choked (drowned) in the sea." },
-      { "n": 14, "text": "Those who fed the swine (pigs) fled (ran away), and told it in the city, and in the country. And the people went out to see what had been done." },
-      { "n": 15, "text": "They came to Jesus. They saw the man who had been possessed with the devil (demon), and had the legion (army of demons), sitting, and clothed, and in his right mind. And they were afraid." },
-      { "n": 16, "text": "Those who saw it told them how it befell (happened) to the man who had been possessed with the devil (demon), and also about the swine (pigs)." },
-      { "n": 17, "text": "They began to pray (beg) Jesus to leave their coasts (land)." },
-      { "n": 18, "text": "When Jesus had come into the ship (boat), the man who had been possessed with the devil (demon) prayed (begged) Jesus that he might be with Him." },
-      { "n": 19, "text": "But Jesus suffered (allowed) him not. Jesus said to him: Go home to your friends, and tell them how great things the Lord has done for you, and how He has had compassion (deep pity) on you." },
-      { "n": 20, "text": "The man left, and began to publish (tell) in Decapolis (the Ten Cities) how great things Jesus had done for him. And all men did marvel (were amazed)." },
-      { "n": 21, "text": "When Jesus had passed over again by ship (boat) to the other side, many people gathered to Him. And He was nigh (near) to the sea." },
-      { "n": 22, "text": "And look, one of the rulers of the synagogue (Jewish house of prayer and Scripture teaching) came, named Jairus. When he saw Jesus, he fell at His feet." },
-      { "n": 23, "text": "Jairus besought (begged) Jesus greatly: My little daughter lies at the point of death. I pray (beg) You, come and lay Your hands on her, so that she may be healed. And she will live." },
-      { "n": 24, "text": "Jesus went with him. Many people followed Jesus, and thronged (crowded against) Him." },
-      { "n": 25, "text": "A certain woman had an issue of blood (bleeding) for twelve years." },
-      { "n": 26, "text": "She had suffered many things from many physicians (doctors), and had spent all that she had. She was nothing bettered (not any better), but instead grew worse." },
-      { "n": 27, "text": "When she had heard of Jesus, she came in the press (crowd) behind Him, and touched His garment (clothes)." },
-      { "n": 28, "text": "For she said: If I may touch only His clothes, I will be whole (healed)." },
-      { "n": 29, "text": "Right away the fountain (flow) of her blood was dried up. And she felt in her body that she was healed of that plague (sickness)." },
-      { "n": 30, "text": "Right away Jesus knew in Himself that virtue (power) had gone out of Him. Jesus turned around in the press (crowd), and said: Who touched My clothes?" },
-      { "n": 31, "text": "His disciples said to Him: You see the multitude (crowd) thronging (crowding against) You, and You say: Who touched Me?" },
-      { "n": 32, "text": "Jesus looked round about to see her who had done this thing." },
-      { "n": 33, "text": "But the woman, fearing and trembling, knowing what was done in her, came and fell down before Jesus, and told Him all the truth." },
-      { "n": 34, "text": "Jesus said to her: Daughter, your faith has made you whole (healed). Go in peace, and be whole (healed) of your plague (sickness)." },
-      { "n": 35, "text": "While Jesus was still speaking, some people came from the house of the ruler of the synagogue (Jewish house of prayer and Scripture teaching). They said: Your daughter is dead. Why do you trouble the Master (Teacher) any further?" },
-      { "n": 36, "text": "As soon as Jesus heard the word that was spoken, He said to the ruler of the synagogue (Jewish house of prayer and Scripture teaching): Do not be afraid. Only believe." },
-      { "n": 37, "text": "Jesus suffered (allowed) no one to follow Him, except Peter, and James, and John the brother of James." },
-      { "n": 38, "text": "Jesus came to the house of the ruler of the synagogue (Jewish house of prayer and Scripture teaching). He saw the tumult (noise and confusion), and those who wept and wailed (cried loudly) greatly." },
-      { "n": 39, "text": "When Jesus had come in, He said to them: Why do you make this ado (noisy fuss), and weep? The damsel (girl) is not dead, but sleeps." },
-      { "n": 40, "text": "They laughed Him to scorn (laughed at Him). But when Jesus had put them all out, He took the father and the mother of the damsel (girl), and those who were with Him, and entered in where the damsel (girl) was lying." },
-      { "n": 41, "text": "Jesus took the damsel (girl) by the hand, and said to her: Talitha cumi. That means: Damsel (girl), I say to you, arise (get up)." },
-      { "n": 42, "text": "Right away the damsel (girl) arose (got up), and walked. For she was twelve years old. And they were astonished (amazed) with a great astonishment (amazement)." },
-      { "n": 43, "text": "Jesus charged them straitly (strongly warned them) that no one should know it. And He commanded that something should be given to her to eat." }
+      {
+        "n": 1,
+        "text": "They came over to the other side of the sea, into the country of the Gadarenes."
+      },
+      {
+        "n": 2,
+        "text": "When Jesus had come out of the ship (boat), right away a man with an unclean spirit met Him, coming out of the tombs."
+      },
+      {
+        "n": 3,
+        "text": "This man had his dwelling (home) among the tombs. No one could bind (tie up) him, no, not with chains."
+      },
+      {
+        "n": 4,
+        "text": "For he had often been bound (tied up) with fetters (chains for the feet) and chains. But he had plucked the chains asunder (pulled the chains apart), and broken the fetters in pieces. No one could tame him."
+      },
+      {
+        "n": 5,
+        "text": "Always, night and day, he was in the mountains, and in the tombs, crying out, and cutting himself with stones."
+      },
+      {
+        "n": 6,
+        "text": "But when he saw Jesus afar off (from a distance), he ran and worshipped Him."
+      },
+      {
+        "n": 7,
+        "text": "He cried with a loud voice: What do I have to do with Thee (You), Jesus, Thou (You) Son of the most high God? I adjure (beg) Thee (You) by God, do not torment (hurt) me."
+      },
+      {
+        "n": 8,
+        "text": "For Jesus said to him: Come out of the man, thou (you) unclean spirit."
+      },
+      {
+        "n": 9,
+        "text": "Jesus asked him: What is thy (your) name? He answered: My name is Legion (an army of thousands). For we are many."
+      },
+      {
+        "n": 10,
+        "text": "He besought (begged) Jesus much that He would not send them away out of the country."
+      },
+      {
+        "n": 11,
+        "text": "Now there was a great herd of swine (pigs) feeding there, nigh (near) to the mountains."
+      },
+      {
+        "n": 12,
+        "text": "All the devils (demons) besought (begged) Jesus: Send us into the swine (pigs), so we may enter into them."
+      },
+      {
+        "n": 13,
+        "text": "Right away Jesus gave them leave (permission). The unclean spirits went out, and entered into the swine (pigs). The herd ran violently down a steep place into the sea. (There were about two thousand.) And they were choked (drowned) in the sea."
+      },
+      {
+        "n": 14,
+        "text": "Those who fed the swine (pigs) fled (ran away), and told it in the city, and in the country. And the people went out to see what had been done."
+      },
+      {
+        "n": 15,
+        "text": "They came to Jesus. They saw the man who had been possessed with the devil (demon), and had the legion (army of demons), sitting, and clothed, and in his right mind. And they were afraid."
+      },
+      {
+        "n": 16,
+        "text": "Those who saw it told them how it befell (happened) to the man who had been possessed with the devil (demon), and also about the swine (pigs)."
+      },
+      {
+        "n": 17,
+        "text": "They began to pray (beg) Jesus to leave their coasts (land)."
+      },
+      {
+        "n": 18,
+        "text": "When Jesus had come into the ship (boat), the man who had been possessed with the devil (demon) prayed (begged) Jesus that he might be with Him."
+      },
+      {
+        "n": 19,
+        "text": "But Jesus suffered (allowed) him not. Jesus said to him: Go home to thy (your) friends, and tell them how great things the Lord has done for thee (you), and how He has had compassion (deep pity) on thee (you)."
+      },
+      {
+        "n": 20,
+        "text": "The man left, and began to publish (tell) in Decapolis (the Ten Cities) how great things Jesus had done for him. And all men did marvel (were amazed)."
+      },
+      {
+        "n": 21,
+        "text": "When Jesus had passed over again by ship (boat) to the other side, many people gathered to Him. And He was nigh (near) to the sea."
+      },
+      {
+        "n": 22,
+        "text": "And look, one of the rulers of the synagogue (Jewish house of prayer and Scripture teaching) came, named Jairus. When he saw Jesus, he fell at His feet."
+      },
+      {
+        "n": 23,
+        "text": "Jairus besought (begged) Jesus greatly: My little daughter lies at the point of death. I pray (beg) Thee (You), come and lay Thy (Your) hands on her, so that she may be healed. And she will live."
+      },
+      {
+        "n": 24,
+        "text": "Jesus went with him. Many people followed Jesus, and thronged (crowded against) Him."
+      },
+      {
+        "n": 25,
+        "text": "A certain woman had an issue of blood (bleeding) for twelve years."
+      },
+      {
+        "n": 26,
+        "text": "She had suffered many things from many physicians (doctors), and had spent all that she had. She was nothing bettered (not any better), but instead grew worse."
+      },
+      {
+        "n": 27,
+        "text": "When she had heard of Jesus, she came in the press (crowd) behind Him, and touched His garment (clothes)."
+      },
+      {
+        "n": 28,
+        "text": "For she said: If I may touch only His clothes, I will be whole (healed)."
+      },
+      {
+        "n": 29,
+        "text": "Right away the fountain (flow) of her blood was dried up. And she felt in her body that she was healed of that plague (sickness)."
+      },
+      {
+        "n": 30,
+        "text": "Right away Jesus knew in Himself that virtue (power) had gone out of Him. Jesus turned around in the press (crowd), and said: Who touched My clothes?"
+      },
+      {
+        "n": 31,
+        "text": "His disciples said to Him: Thou (You) see the multitude (crowd) thronging (crowding against) Thee (You), and Thou (You) say: Who touched Me?"
+      },
+      {
+        "n": 32,
+        "text": "Jesus looked round about to see her who had done this thing."
+      },
+      {
+        "n": 33,
+        "text": "But the woman, fearing and trembling, knowing what was done in her, came and fell down before Jesus, and told Him all the truth."
+      },
+      {
+        "n": 34,
+        "text": "Jesus said to her: Daughter, thy (your) faith has made thee (you) whole (healed). Go in peace, and be whole (healed) of thy (your) plague (sickness)."
+      },
+      {
+        "n": 35,
+        "text": "While Jesus was still speaking, some people came from the house of the ruler of the synagogue (Jewish house of prayer and Scripture teaching). They said: Thy (Your) daughter is dead. Why do thou (you) trouble the Master (Teacher) any further?"
+      },
+      {
+        "n": 36,
+        "text": "As soon as Jesus heard the word that was spoken, He said to the ruler of the synagogue (Jewish house of prayer and Scripture teaching): Do not be afraid. Only believe."
+      },
+      {
+        "n": 37,
+        "text": "Jesus suffered (allowed) no one to follow Him, except Peter, and James, and John the brother of James."
+      },
+      {
+        "n": 38,
+        "text": "Jesus came to the house of the ruler of the synagogue (Jewish house of prayer and Scripture teaching). He saw the tumult (noise and confusion), and those who wept and wailed (cried loudly) greatly."
+      },
+      {
+        "n": 39,
+        "text": "When Jesus had come in, He said to them: Why do ye (you all) make this ado (noisy fuss), and weep? The damsel (girl) is not dead, but sleeps."
+      },
+      {
+        "n": 40,
+        "text": "They laughed Him to scorn (laughed at Him). But when Jesus had put them all out, He took the father and the mother of the damsel (girl), and those who were with Him, and entered in where the damsel (girl) was lying."
+      },
+      {
+        "n": 41,
+        "text": "Jesus took the damsel (girl) by the hand, and said to her: Talitha cumi. That means: Damsel (girl), I say to thee (you), arise (get up)."
+      },
+      {
+        "n": 42,
+        "text": "Right away the damsel (girl) arose (got up), and walked. For she was twelve years old. And they were astonished (amazed) with a great astonishment (amazement)."
+      },
+      {
+        "n": 43,
+        "text": "Jesus charged them straitly (strongly warned them) that no one should know it. And He commanded that something should be given to her to eat."
+      }
     ]
   },
   "6": {
@@ -231,62 +807,230 @@
     "generated": true,
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping the Sodom and Gomorrha sentence in 6:11, \"some people were saying\" instead of \"he said\" in 6:14, and \"it troubled him\" instead of \"he did many things\" in 6:20), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'his' rendered gender-neutral in v4. V43 keeps the KJV word 'baskets' explained as small hand-baskets (kophinoi), matching Matthew 14:20. V48 keeps 'the fourth watch of the night' (between 3 and 6 in the morning).",
     "verses": [
-      { "n": 1, "text": "Jesus went out from there, and came into His own country (hometown). And His disciples followed Him." },
-      { "n": 2, "text": "When the sabbath day (day of rest) had come, Jesus began to teach in the synagogue (Jewish house of prayer and Scripture teaching). Many hearing Him were astonished (amazed). They said: Where did this man get these things? What wisdom is this that is given to Him, that even (yes, also) such mighty works are wrought (done) by His hands?" },
-      { "n": 3, "text": "Is not this the carpenter, the son of Mary, the brother of James, and Joses, and of Juda, and Simon? And are not His sisters here with us? And they were offended at Him (turned away from Him)." },
-      { "n": 4, "text": "But Jesus said to them: A prophet is not without honour (respect), except in that prophet's own country (hometown), and among that prophet's own kin (relatives), and in that prophet's own house." },
-      { "n": 5, "text": "Jesus could do no mighty work there, except that He laid His hands on a few sick folk (people), and healed them." },
-      { "n": 6, "text": "Jesus marvelled (was amazed) because of their unbelief. And He went round about the villages, teaching." },
-      { "n": 7, "text": "Jesus called (told to come) the twelve to Him. He began to send them out two by two. And He gave them power over unclean spirits." },
-      { "n": 8, "text": "Jesus commanded them to take nothing for their journey, except a staff (walking stick) only. No scrip (traveling bag), no bread, no money in their purse (money belt)." },
-      { "n": 9, "text": "But be shod (wear) sandals, and do not put on two coats." },
-      { "n": 10, "text": "Jesus said to them: In whatever place you enter into a house, abide (stay) there until you leave that place." },
-      { "n": 11, "text": "Whoever will not receive you, or hear you, when you leave there, shake off the dust under your feet for a testimony (proof) against them. Truly I say to you: It will be more tolerable (easier) for Sodom and Gomorrha in the day of judgment than for that city." },
-      { "n": 12, "text": "They went out, and preached that men should repent (change their hearts)." },
-      { "n": 13, "text": "They cast out (drove out) many devils (demons), and anointed (put oil on) many who were sick, and healed them." },
-      { "n": 14, "text": "King Herod heard of Jesus, for His name was spread abroad (everywhere). Herod said: John the Baptist is risen from the dead. That is why mighty works show themselves in him." },
-      { "n": 15, "text": "Others said: It is Elias (Elijah). And others said: It is a prophet, or like one of the prophets." },
-      { "n": 16, "text": "But when Herod heard of it, he said: It is John, whom I beheaded (cut off the head of). He is risen from the dead." },
-      { "n": 17, "text": "For Herod himself had sent out and laid hold (taken hold) of John, and bound (tied) him in prison. Herod did this for the sake of Herodias, his brother Philip's wife. For Herod had married her." },
-      { "n": 18, "text": "For John had said to Herod: It is not lawful (allowed by the law) for you to have your brother's wife." },
-      { "n": 19, "text": "So Herodias had a quarrel (grudge) against John, and wanted to kill him. But she could not." },
-      { "n": 20, "text": "For Herod feared John, knowing that he was a just (good and innocent) man and a holy man. Herod observed (protected) him. When Herod heard John, he did many things, and heard him gladly." },
-      { "n": 21, "text": "Then a convenient (good) day came. Herod on his birthday made a supper for his lords (nobles), high captains (army officers), and chief estates (leading men) of Galilee." },
-      { "n": 22, "text": "The daughter of Herodias came in and danced. She pleased Herod and those who sat with him. The king said to the damsel (girl): Ask me whatever you want, and I will give it to you." },
-      { "n": 23, "text": "Herod sware (made a promise to God) to her: Whatever you ask of me, I will give it to you, up to half of my kingdom." },
-      { "n": 24, "text": "She went out, and said to her mother: What will I ask? Her mother said: The head of John the Baptist." },
-      { "n": 25, "text": "Right away she came in with haste (hurry) to the king, and asked: I want you to give me by and by (right now) in a charger (large platter) the head of John the Baptist." },
-      { "n": 26, "text": "The king was exceeding (very) sorry. Yet for his oath's (promise's) sake, and for the sake of those who sat with him, he would not reject (refuse) her." },
-      { "n": 27, "text": "Right away the king sent an executioner (a man who kills prisoners), and commanded John's head to be brought. He went and beheaded (cut off the head of) John in the prison." },
-      { "n": 28, "text": "He brought John's head in a charger (large platter), and gave it to the damsel (girl). And the damsel (girl) gave it to her mother." },
-      { "n": 29, "text": "When John's disciples heard of it, they came and took up his corpse (dead body), and laid it in a tomb." },
-      { "n": 30, "text": "The apostles (sent ones) gathered together to Jesus. They told Him all things, both what they had done, and what they had taught." },
-      { "n": 31, "text": "Jesus said to them: Come apart (away) by yourselves into a desert place, and rest a while. For there were many coming and going, and they had no leisure (free time) even to eat." },
-      { "n": 32, "text": "They left by ship (boat) privately into a desert place." },
-      { "n": 33, "text": "The people saw them leaving, and many knew Jesus. They ran afoot (on foot) there out of all cities, and outwent (got there before) them, and came together to Jesus." },
-      { "n": 34, "text": "When Jesus came out, He saw many people. He was moved with compassion (deep pity) toward them, because they were like sheep without a shepherd. And He began to teach them many things." },
-      { "n": 35, "text": "When the day was now far spent (almost over), His disciples came to Jesus. They said: This is a desert place, and now the time is far passed (late)." },
-      { "n": 36, "text": "Send them away, so they may go into the country around, and into the villages, and buy themselves bread. For they have nothing to eat." },
-      { "n": 37, "text": "Jesus answered them: You give them something to eat. They said to Jesus: Will we go and buy two hundred pennyworth (two hundred days' pay) of bread, and give them to eat?" },
-      { "n": 38, "text": "Jesus said to them: How many loaves (of bread) do you have? Go and see. When they knew, they said: Five, and two fishes." },
-      { "n": 39, "text": "Jesus commanded them to make all sit down by companies (groups) on the green grass." },
-      { "n": 40, "text": "They sat down in ranks (rows), by hundreds, and by fifties." },
-      { "n": 41, "text": "When Jesus had taken the five loaves and the two fishes, He looked up to heaven, and blessed, and broke the loaves. He gave them to His disciples to set before the people. And He divided the two fishes among them all." },
-      { "n": 42, "text": "They all ate, and were filled." },
-      { "n": 43, "text": "They took up twelve baskets (small hand-baskets) full of the fragments (pieces), and of the fishes." },
-      { "n": 44, "text": "Those who ate of the loaves were about five thousand men." },
-      { "n": 45, "text": "Right away Jesus constrained (made) His disciples get into the ship (boat), and go before Him to the other side to Bethsaida, while He sent away the people." },
-      { "n": 46, "text": "When Jesus had sent them away, He went into a mountain to pray." },
-      { "n": 47, "text": "When evening came, the ship (boat) was in the middle of the sea, and Jesus was alone on the land." },
-      { "n": 48, "text": "Jesus saw them toiling (working hard) in rowing, for the wind was contrary (blowing against them). About the fourth watch of the night (between 3 and 6 in the morning) He came to them, walking on the sea, and would have passed by them." },
-      { "n": 49, "text": "But when they saw Jesus walking on the sea, they supposed (thought) it was a spirit (ghost), and cried out." },
-      { "n": 50, "text": "For they all saw Him, and were troubled (afraid). Right away Jesus talked with them. He said to them: Be of good cheer (take heart). It is I. Do not be afraid." },
-      { "n": 51, "text": "Jesus went up to them into the ship (boat), and the wind ceased (stopped). They were sore (very) amazed in themselves beyond measure, and wondered." },
-      { "n": 52, "text": "For they did not consider (understand) the miracle of the loaves. For their heart was hardened." },
-      { "n": 53, "text": "When they had passed over, they came into the land of Gennesaret, and drew to the shore." },
-      { "n": 54, "text": "When they had come out of the ship (boat), right away the people knew Jesus." },
-      { "n": 55, "text": "They ran through that whole region around, and began to carry around in beds those who were sick, to where they heard Jesus was." },
-      { "n": 56, "text": "Wherever Jesus entered, into villages, or cities, or country, they laid the sick in the streets. They besought (begged) Him that they might touch even (yes, also) the border (edge) of His garment (clothes). And as many as touched Him were made whole (healed)." }
+      {
+        "n": 1,
+        "text": "Jesus went out from there, and came into His own country (hometown). And His disciples followed Him."
+      },
+      {
+        "n": 2,
+        "text": "When the sabbath day (day of rest) had come, Jesus began to teach in the synagogue (Jewish house of prayer and Scripture teaching). Many hearing Him were astonished (amazed). They said: Where did this man get these things? What wisdom is this that is given to Him, that even (yes, also) such mighty works are wrought (done) by His hands?"
+      },
+      {
+        "n": 3,
+        "text": "Is not this the carpenter, the son of Mary, the brother of James, and Joses, and of Juda, and Simon? And are not His sisters here with us? And they were offended at Him (turned away from Him)."
+      },
+      {
+        "n": 4,
+        "text": "But Jesus said to them: A prophet is not without honour (respect), except in that prophet's own country (hometown), and among that prophet's own kin (relatives), and in that prophet's own house."
+      },
+      {
+        "n": 5,
+        "text": "Jesus could do no mighty work there, except that He laid His hands on a few sick folk (people), and healed them."
+      },
+      {
+        "n": 6,
+        "text": "Jesus marvelled (was amazed) because of their unbelief. And He went round about the villages, teaching."
+      },
+      {
+        "n": 7,
+        "text": "Jesus called (told to come) the twelve to Him. He began to send them out two by two. And He gave them power over unclean spirits."
+      },
+      {
+        "n": 8,
+        "text": "Jesus commanded them to take nothing for their journey, except a staff (walking stick) only. No scrip (traveling bag), no bread, no money in their purse (money belt)."
+      },
+      {
+        "n": 9,
+        "text": "But be shod (wear) sandals, and do not put on two coats."
+      },
+      {
+        "n": 10,
+        "text": "Jesus said to them: In whatever place ye (you all) enter into a house, abide (stay) there until ye (you all) leave that place."
+      },
+      {
+        "n": 11,
+        "text": "Whoever will not receive you, or hear you, when ye (you all) leave there, shake off the dust under your feet for a testimony (proof) against them. Truly I say to you: It will be more tolerable (easier) for Sodom and Gomorrha in the day of judgment than for that city."
+      },
+      {
+        "n": 12,
+        "text": "They went out, and preached that men should repent (change their hearts)."
+      },
+      {
+        "n": 13,
+        "text": "They cast out (drove out) many devils (demons), and anointed (put oil on) many who were sick, and healed them."
+      },
+      {
+        "n": 14,
+        "text": "King Herod heard of Jesus, for His name was spread abroad (everywhere). Herod said: John the Baptist is risen from the dead. That is why mighty works show themselves in him."
+      },
+      {
+        "n": 15,
+        "text": "Others said: It is Elias (Elijah). And others said: It is a prophet, or like one of the prophets."
+      },
+      {
+        "n": 16,
+        "text": "But when Herod heard of it, he said: It is John, whom I beheaded (cut off the head of). He is risen from the dead."
+      },
+      {
+        "n": 17,
+        "text": "For Herod himself had sent out and laid hold (taken hold) of John, and bound (tied) him in prison. Herod did this for the sake of Herodias, his brother Philip's wife. For Herod had married her."
+      },
+      {
+        "n": 18,
+        "text": "For John had said to Herod: It is not lawful (allowed by the law) for thee (you) to have thy (your) brother's wife."
+      },
+      {
+        "n": 19,
+        "text": "So Herodias had a quarrel (grudge) against John, and wanted to kill him. But she could not."
+      },
+      {
+        "n": 20,
+        "text": "For Herod feared John, knowing that he was a just (good and innocent) man and a holy man. Herod observed (protected) him. When Herod heard John, he did many things, and heard him gladly."
+      },
+      {
+        "n": 21,
+        "text": "Then a convenient (good) day came. Herod on his birthday made a supper for his lords (nobles), high captains (army officers), and chief estates (leading men) of Galilee."
+      },
+      {
+        "n": 22,
+        "text": "The daughter of Herodias came in and danced. She pleased Herod and those who sat with him. The king said to the damsel (girl): Ask me whatever thou (you) want, and I will give it to thee (you)."
+      },
+      {
+        "n": 23,
+        "text": "Herod sware (made a promise to God) to her: Whatever thou (you) ask of me, I will give it to thee (you), up to half of my kingdom."
+      },
+      {
+        "n": 24,
+        "text": "She went out, and said to her mother: What will I ask? Her mother said: The head of John the Baptist."
+      },
+      {
+        "n": 25,
+        "text": "Right away she came in with haste (hurry) to the king, and asked: I want thou (you) to give me by and by (right now) in a charger (large platter) the head of John the Baptist."
+      },
+      {
+        "n": 26,
+        "text": "The king was exceeding (very) sorry. Yet for his oath's (promise's) sake, and for the sake of those who sat with him, he would not reject (refuse) her."
+      },
+      {
+        "n": 27,
+        "text": "Right away the king sent an executioner (a man who kills prisoners), and commanded John's head to be brought. He went and beheaded (cut off the head of) John in the prison."
+      },
+      {
+        "n": 28,
+        "text": "He brought John's head in a charger (large platter), and gave it to the damsel (girl). And the damsel (girl) gave it to her mother."
+      },
+      {
+        "n": 29,
+        "text": "When John's disciples heard of it, they came and took up his corpse (dead body), and laid it in a tomb."
+      },
+      {
+        "n": 30,
+        "text": "The apostles (sent ones) gathered together to Jesus. They told Him all things, both what they had done, and what they had taught."
+      },
+      {
+        "n": 31,
+        "text": "Jesus said to them: Come apart (away) by yourselves into a desert place, and rest a while. For there were many coming and going, and they had no leisure (free time) even to eat."
+      },
+      {
+        "n": 32,
+        "text": "They left by ship (boat) privately into a desert place."
+      },
+      {
+        "n": 33,
+        "text": "The people saw them leaving, and many knew Jesus. They ran afoot (on foot) there out of all cities, and outwent (got there before) them, and came together to Jesus."
+      },
+      {
+        "n": 34,
+        "text": "When Jesus came out, He saw many people. He was moved with compassion (deep pity) toward them, because they were like sheep without a shepherd. And He began to teach them many things."
+      },
+      {
+        "n": 35,
+        "text": "When the day was now far spent (almost over), His disciples came to Jesus. They said: This is a desert place, and now the time is far passed (late)."
+      },
+      {
+        "n": 36,
+        "text": "Send them away, so they may go into the country around, and into the villages, and buy themselves bread. For they have nothing to eat."
+      },
+      {
+        "n": 37,
+        "text": "Jesus answered them: Ye (You all) give them something to eat. They said to Jesus: Will we go and buy two hundred pennyworth (two hundred days' pay) of bread, and give them to eat?"
+      },
+      {
+        "n": 38,
+        "text": "Jesus said to them: How many loaves (of bread) do ye (you all) have? Go and see. When they knew, they said: Five, and two fishes."
+      },
+      {
+        "n": 39,
+        "text": "Jesus commanded them to make all sit down by companies (groups) on the green grass."
+      },
+      {
+        "n": 40,
+        "text": "They sat down in ranks (rows), by hundreds, and by fifties."
+      },
+      {
+        "n": 41,
+        "text": "When Jesus had taken the five loaves and the two fishes, He looked up to heaven, and blessed, and broke the loaves. He gave them to His disciples to set before the people. And He divided the two fishes among them all."
+      },
+      {
+        "n": 42,
+        "text": "They all ate, and were filled."
+      },
+      {
+        "n": 43,
+        "text": "They took up twelve baskets (small hand-baskets) full of the fragments (pieces), and of the fishes."
+      },
+      {
+        "n": 44,
+        "text": "Those who ate of the loaves were about five thousand men."
+      },
+      {
+        "n": 45,
+        "text": "Right away Jesus constrained (made) His disciples get into the ship (boat), and go before Him to the other side to Bethsaida, while He sent away the people."
+      },
+      {
+        "n": 46,
+        "text": "When Jesus had sent them away, He went into a mountain to pray."
+      },
+      {
+        "n": 47,
+        "text": "When evening came, the ship (boat) was in the middle of the sea, and Jesus was alone on the land."
+      },
+      {
+        "n": 48,
+        "text": "Jesus saw them toiling (working hard) in rowing, for the wind was contrary (blowing against them). About the fourth watch of the night (between 3 and 6 in the morning) He came to them, walking on the sea, and would have passed by them."
+      },
+      {
+        "n": 49,
+        "text": "But when they saw Jesus walking on the sea, they supposed (thought) it was a spirit (ghost), and cried out."
+      },
+      {
+        "n": 50,
+        "text": "For they all saw Him, and were troubled (afraid). Right away Jesus talked with them. He said to them: Be of good cheer (take heart). It is I. Do not be afraid."
+      },
+      {
+        "n": 51,
+        "text": "Jesus went up to them into the ship (boat), and the wind ceased (stopped). They were sore (very) amazed in themselves beyond measure, and wondered."
+      },
+      {
+        "n": 52,
+        "text": "For they did not consider (understand) the miracle of the loaves. For their heart was hardened."
+      },
+      {
+        "n": 53,
+        "text": "When they had passed over, they came into the land of Gennesaret, and drew to the shore."
+      },
+      {
+        "n": 54,
+        "text": "When they had come out of the ship (boat), right away the people knew Jesus."
+      },
+      {
+        "n": 55,
+        "text": "They ran through that whole region around, and began to carry around in beds those who were sick, to where they heard Jesus was."
+      },
+      {
+        "n": 56,
+        "text": "Wherever Jesus entered, into villages, or cities, or country, they laid the sick in the streets. They besought (begged) Him that they might touch even (yes, also) the border (edge) of His garment (clothes). And as many as touched Him were made whole (healed)."
+      }
     ]
   },
   "7": {
@@ -294,500 +1038,154 @@
     "generated": true,
     "source": "Rewritten 2026-11-21 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping \"they found fault\" in 7:2 and \"as the washing of pots and cups\" in 7:8, \"Tyre\" alone in 7:24, \"through Sidon\" in 7:31, and adding \"Jesus made all foods clean\" in 7:19), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'he/him' rendered gender-neutral in v10-12, v15-23. V32-37 (the healing of the deaf man) keep the KJV words plainly: deaf, speech, dumb (could not speak).",
     "verses": [
-      { "n": 1, "text": "Then the Pharisees, and some of the scribes (teachers of the law) who came from Jerusalem, came together to Jesus." },
-      { "n": 2, "text": "They saw some of His disciples eat bread with defiled (unclean), that is to say, with unwashen (unwashed) hands. And they found fault." },
-      { "n": 3, "text": "For the Pharisees, and all the Jews, do not eat unless they wash their hands oft (carefully). They hold (keep) the tradition (handed-down rules) of the elders." },
-      { "n": 4, "text": "When they come from the market, they do not eat unless they wash. And there are many other things they have received to hold (keep), like the washing of cups, and pots, brasen vessels (brass pots), and tables." },
-      { "n": 5, "text": "Then the Pharisees and scribes (teachers of the law) asked Jesus: Why do Your disciples not walk (live) by the tradition (handed-down rules) of the elders, but eat bread with unwashen (unwashed) hands?" },
-      { "n": 6, "text": "Jesus answered them: Esaias (Isaiah) prophesied (spoke God's message) well about you hypocrites (fakes who pretend to be good), as it is written: This people honours (respects) Me with their lips, but their heart is far from Me." },
-      { "n": 7, "text": "But in vain (for nothing) they worship Me, teaching for doctrines (teachings) the commandments of men." },
-      { "n": 8, "text": "For laying aside the commandment of God, you hold (keep) the tradition (handed-down rules) of men, like the washing of pots and cups. And many other such things you do." },
-      { "n": 9, "text": "Jesus said to them: Full well (very cleverly) you reject the commandment of God, so that you may keep your own tradition (handed-down rules)." },
-      { "n": 10, "text": "For Moses said: Honour (respect) your father and your mother. And: Whoever curses (wishes bad on) father or mother, let that person die the death (surely be put to death)." },
-      { "n": 11, "text": "But you say: If anyone says to their father or mother, It is Corban, that is to say, a gift (given to God), whatever you might have been helped by from me, that person will be free." },
-      { "n": 12, "text": "And you suffer (allow) that person no more to do anything for their father or their mother." },
-      { "n": 13, "text": "You make the word of God of none effect (worthless) through your tradition (handed-down rules), which you have delivered (passed down). And you do many such things." },
-      { "n": 14, "text": "When Jesus had called (told to come) all the people to Him, He said to them: Hearken (listen) to Me, every one of you, and understand." },
-      { "n": 15, "text": "There is nothing from without (outside) a person that can defile (make unclean) them by entering into them. But the things that come out of a person, those are what defile (make unclean) the person." },
-      { "n": 16, "text": "If anyone has ears to hear, let them hear." },
-      { "n": 17, "text": "When Jesus had entered into the house away from the people, His disciples asked Him about the parable (story that teaches a lesson)." },
-      { "n": 18, "text": "Jesus said to them: Are you also so without understanding? Do you not perceive (understand) that whatever enters into a person from without (outside) cannot defile (make unclean) them?" },
-      { "n": 19, "text": "Because it does not enter into the heart, but into the belly (stomach), and goes out into the draught (toilet), purging (cleaning out) all meats (foods)." },
-      { "n": 20, "text": "Jesus said: What comes out of a person, that defiles (makes unclean) the person." },
-      { "n": 21, "text": "For from within, out of the heart of men, come evil thoughts, adulteries (being unfaithful in marriage), fornications (sexual sins), murders," },
-      { "n": 22, "text": "Thefts, covetousness (wanting what belongs to others), wickedness, deceit (lying), lasciviousness (shameless sexual desire), an evil eye (jealousy), blasphemy (speaking against God), pride, foolishness." },
-      { "n": 23, "text": "All these evil things come from within, and defile (make unclean) the person." },
-      { "n": 24, "text": "Jesus arose (got up) and went from there into the borders of Tyre and Sidon. He entered into a house, and wanted no one to know it. But He could not be hid." },
-      { "n": 25, "text": "For a certain woman, whose young daughter had an unclean spirit, heard of Jesus. She came and fell at His feet." },
-      { "n": 26, "text": "The woman was a Greek, a Syrophenician (from Phoenicia in Syria) by nation. She besought (begged) Jesus to cast out (drive out) the devil (demon) from her daughter." },
-      { "n": 27, "text": "But Jesus said to her: Let the children first be filled. For it is not meet (right) to take the children's bread, and throw it to the dogs." },
-      { "n": 28, "text": "She answered Him: Yes, Lord. Yet the dogs under the table eat of the children's crumbs." },
-      { "n": 29, "text": "Jesus said to her: For this saying, go your way. The devil (demon) has gone out of your daughter." },
-      { "n": 30, "text": "When she had come to her house, she found the devil (demon) gone out, and her daughter laid on the bed." },
-      { "n": 31, "text": "Again, leaving the coasts (land) of Tyre and Sidon, Jesus came to the sea of Galilee, through the middle of the coasts (land) of Decapolis (the Ten Cities)." },
-      { "n": 32, "text": "They brought to Jesus a man who was deaf, and had an impediment (problem) in his speech. They besought (begged) Jesus to put His hand on him." },
-      { "n": 33, "text": "Jesus took him aside from the multitude (crowd). He put His fingers into the man's ears. He spit, and touched the man's tongue." },
-      { "n": 34, "text": "Looking up to heaven, Jesus sighed, and said to him: Ephphatha. That means: Be opened." },
-      { "n": 35, "text": "Right away the man's ears were opened, and the string of his tongue was loosed (set free), and he spoke plain (clearly)." },
-      { "n": 36, "text": "Jesus charged (strongly told) them to tell no one. But the more He charged them, so much the more they published (told) it." },
-      { "n": 37, "text": "They were beyond measure astonished (amazed). They said: He has done all things well. He makes both the deaf to hear, and the dumb (those who could not speak) to speak." }
-    ]
-  },
-  "8": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text in places, e.g. dropping \"nor tell it to any in the town\" in 8:26, and it added words not in the KJV in 8:38 such as 'that coward'), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'he/his/him' rendered gender-neutral in v34-38. V8, 19-20 keep the KJV word 'baskets' with the small hand-baskets (5,000) / large hampers (4,000) distinction, matching Matthew 16:9-10.",
-    "verses": [
-      { "n": 1, "text": "In those days the multitude (crowd) was very great, and had nothing to eat. Jesus called (told to come) His disciples to Him, and said to them:" },
-      { "n": 2, "text": "I have compassion (deep pity) on the multitude (crowd), because they have now been with Me three days, and have nothing to eat." },
-      { "n": 3, "text": "If I send them away fasting (without food) to their own houses, they will faint (pass out) on the way. For divers (some) of them came from far." },
-      { "n": 4, "text": "His disciples answered Him: Where could anyone get enough bread here in the wilderness (desert) to satisfy (fill) these men?" },
-      { "n": 5, "text": "Jesus asked them: How many loaves (of bread) do you have? They said: Seven." },
-      { "n": 6, "text": "Jesus commanded the people to sit down on the ground. He took the seven loaves, and gave thanks, and broke them. He gave them to His disciples to set before the people. And they set them before the people." },
-      { "n": 7, "text": "They had a few small fishes. Jesus blessed them, and commanded to set them also before the people." },
-      { "n": 8, "text": "So they ate, and were filled. They took up seven baskets (large hampers) of the broken meat (leftover food) that was left." },
-      { "n": 9, "text": "Those who had eaten were about four thousand. And Jesus sent them away." },
-      { "n": 10, "text": "Right away Jesus entered into a ship (boat) with His disciples, and came into the parts of Dalmanutha." },
-      { "n": 11, "text": "The Pharisees came out, and began to question with Him. They sought (asked) from Him a sign from heaven, tempting (testing) Him." },
-      { "n": 12, "text": "Jesus sighed deeply in His spirit, and said: Why does this generation (people living now) seek after a sign? Truly I say to you: No sign will be given to this generation." },
-      { "n": 13, "text": "Jesus left them, and entering into the ship (boat) again, went to the other side." },
-      { "n": 14, "text": "Now the disciples had forgotten to take bread. They did not have more than one loaf with them in the ship (boat)." },
-      { "n": 15, "text": "Jesus charged (strongly told) them: Take heed (be careful). Beware of the leaven (yeast) of the Pharisees, and of the leaven (yeast) of Herod." },
-      { "n": 16, "text": "They reasoned (talked it over) among themselves. They said: It is because we have no bread." },
-      { "n": 17, "text": "When Jesus knew it, He said to them: Why do you reason (talk it over), because you have no bread? Do you not yet perceive (see), or understand? Is your heart still hardened?" },
-      { "n": 18, "text": "Having eyes, do you not see? And having ears, do you not hear? And do you not remember?" },
-      { "n": 19, "text": "When I broke the five loaves among five thousand, how many baskets (small hand-baskets) full of fragments (pieces) did you take up? They said to Him: Twelve." },
-      { "n": 20, "text": "And when I broke the seven among four thousand, how many baskets (large hampers) full of fragments (pieces) did you take up? They said: Seven." },
-      { "n": 21, "text": "Jesus said to them: How is it that you do not understand?" },
-      { "n": 22, "text": "Jesus came to Bethsaida. They brought a blind man to Him, and besought (begged) Him to touch him." },
-      { "n": 23, "text": "Jesus took the blind man by the hand, and led him out of the town. When He had spit on the man's eyes, and put His hands on him, Jesus asked him if he saw anything." },
-      { "n": 24, "text": "The man looked up, and said: I see men like trees, walking." },
-      { "n": 25, "text": "After that Jesus put His hands again on the man's eyes, and made him look up. He was restored (healed), and saw every man clearly." },
-      { "n": 26, "text": "Jesus sent him away to his house. Jesus said: Do not go into the town, and do not tell it to anyone in the town." },
-      { "n": 27, "text": "Jesus went out with His disciples into the towns of Caesarea Philippi. On the way He asked His disciples: Who do men say that I am?" },
-      { "n": 28, "text": "They answered: John the Baptist. But some say Elias (Elijah). And others say one of the prophets." },
-      { "n": 29, "text": "Jesus said to them: But who do you say that I am? Peter answered Him: You are the Christ." },
-      { "n": 30, "text": "Jesus charged (strongly told) them to tell no one about Him." },
-      { "n": 31, "text": "Jesus began to teach them that the Son of Man must suffer many things. He must be rejected by the elders, and by the chief priests, and scribes (teachers of the law), and be killed, and after three days rise again." },
-      { "n": 32, "text": "Jesus spoke that saying openly. And Peter took Him aside, and began to rebuke (scold) Him." },
-      { "n": 33, "text": "But when Jesus had turned around and looked at His disciples, He rebuked (scolded) Peter. Jesus said: Get behind Me, Satan. For you savour (care about) not the things of God, but the things of men." },
-      { "n": 34, "text": "When Jesus had called (told to come) the people to Him with His disciples also, He said to them: Whoever will come after Me, let them deny themselves (say no to self), and take up their cross, and follow Me." },
-      { "n": 35, "text": "For whoever will save their life will lose it. But whoever loses their life for My sake and the gospel's (good news'), that person will save it." },
-      { "n": 36, "text": "For what will it profit (help) a person, if they gain the whole world, and lose their own soul?" },
-      { "n": 37, "text": "Or what will a person give in exchange for their soul?" },
-      { "n": 38, "text": "So whoever is ashamed of Me and of My words in this adulterous (unfaithful to God) and sinful (not doing what God wants) generation (people living now), of that person the Son of Man will also be ashamed, when He comes in the glory of His Father with the holy angels." }
-    ]
-  },
-  "9": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping \"and fasting\" in 9:29, \"Lord\" and \"with tears\" in 9:24, and \"believe\" in 9:23 (\"If you can?\")), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'he/his' rendered gender-neutral in v35, v41-42. V44 and v46 are kept (modern Bibles drop them). 'Hell' in v43-47 is Gehenna and stays 'hell'.",
-    "verses": [
-      { "n": 1, "text": "Jesus said to them: Truly I say to you: There are some of those standing here who will not taste of death (die), until they have seen the kingdom of God come with power." },
-      { "n": 2, "text": "After six days Jesus took with Him Peter, and James, and John, and led them up into a high mountain, apart by themselves. And He was transfigured (changed in appearance) before them." },
-      { "n": 3, "text": "His raiment (clothes) became shining, exceeding (very) white as snow, whiter than any fuller (cloth cleaner) on earth could make them." },
-      { "n": 4, "text": "Elias (Elijah) with Moses appeared to them. And they were talking with Jesus." },
-      { "n": 5, "text": "Peter answered Jesus: Master (Teacher), it is good for us to be here. Let us make three tabernacles (tents): one for You, and one for Moses, and one for Elias (Elijah)." },
-      { "n": 6, "text": "For Peter wist (knew) not what to say, for they were sore (very) afraid." },
-      { "n": 7, "text": "A cloud overshadowed (covered) them. And a voice came out of the cloud: This is My beloved (dearly loved) Son. Hear Him." },
-      { "n": 8, "text": "Suddenly, when they had looked round about, they saw no one any more, except Jesus only with themselves." },
-      { "n": 9, "text": "As they came down from the mountain, Jesus charged (strongly told) them to tell no one what things they had seen, until the Son of Man was risen from the dead." },
-      { "n": 10, "text": "They kept that saying with themselves, questioning one with another what the rising from the dead should mean." },
-      { "n": 11, "text": "They asked Jesus: Why do the scribes (teachers of the law) say that Elias (Elijah) must come first?" },
-      { "n": 12, "text": "Jesus answered them: Elias (Elijah) truly comes first, and restores (makes right again) all things. And it is written of the Son of Man that He must suffer many things, and be set at nought (treated as nothing)." },
-      { "n": 13, "text": "But I say to you: Elias (Elijah) has indeed come, and they have done to him whatever they listed (wanted), as it is written about him." },
-      { "n": 14, "text": "When Jesus came to His disciples, He saw a great multitude (crowd) around them, and the scribes (teachers of the law) questioning with them." },
-      { "n": 15, "text": "Right away all the people, when they beheld (saw) Jesus, were greatly amazed. And running to Him, they saluted (greeted) Him." },
-      { "n": 16, "text": "Jesus asked the scribes (teachers of the law): What are you questioning with them?" },
-      { "n": 17, "text": "One of the multitude (crowd) answered: Master (Teacher), I have brought my son to You. He has a dumb spirit (a spirit that keeps him from speaking)." },
-      { "n": 18, "text": "Wherever it takes him, it tears (throws) him down. He foams, and gnashes (grinds) his teeth, and pines away (wastes away). I spoke to Your disciples, that they should cast it out (drive it out). And they could not." },
-      { "n": 19, "text": "Jesus answered him: O faithless generation (people living now), how long will I be with you? How long will I suffer (put up with) you? Bring him to Me." },
-      { "n": 20, "text": "They brought the boy to Jesus. When the spirit saw Jesus, right away it tore (threw) the boy. He fell on the ground, and wallowed (rolled around), foaming." },
-      { "n": 21, "text": "Jesus asked his father: How long is it since this came to him? The father said: Of a child (since he was a child)." },
-      { "n": 22, "text": "Ofttimes (often) it has thrown him into the fire, and into the waters, to destroy him. But if You can do anything, have compassion (deep pity) on us, and help us." },
-      { "n": 23, "text": "Jesus said to him: If you can believe, all things are possible to the one who believes." },
-      { "n": 24, "text": "Right away the father of the child cried out, and said with tears: Lord, I believe. Help my unbelief." },
-      { "n": 25, "text": "When Jesus saw that the people came running together, He rebuked (gave a strong command to) the foul (evil) spirit. Jesus said to it: You dumb and deaf spirit (spirit that keeps him from speaking and hearing), I charge (command) you, come out of him, and enter no more into him." },
-      { "n": 26, "text": "The spirit cried out, and rent him sore (shook him hard), and came out of him. The boy was like one dead, so that many said: He is dead." },
-      { "n": 27, "text": "But Jesus took him by the hand, and lifted him up. And he arose (got up)." },
-      { "n": 28, "text": "When Jesus had come into the house, His disciples asked Him privately: Why could we not cast it out (drive it out)?" },
-      { "n": 29, "text": "Jesus said to them: This kind can come out by nothing, except by prayer and fasting (going without food)." },
-      { "n": 30, "text": "They left there, and passed through Galilee. And Jesus did not want anyone to know it." },
-      { "n": 31, "text": "For Jesus taught His disciples, and said to them: The Son of Man is delivered (handed over) into the hands of men, and they will kill Him. After He is killed, He will rise the third day." },
-      { "n": 32, "text": "But they did not understand that saying, and were afraid to ask Him." },
-      { "n": 33, "text": "Jesus came to Capernaum. Being in the house, He asked them: What was it that you disputed (argued) among yourselves on the way?" },
-      { "n": 34, "text": "But they held their peace (stayed quiet). For on the way they had disputed (argued) among themselves who would be the greatest." },
-      { "n": 35, "text": "Jesus sat down, and called (told to come) the twelve. He said to them: If anyone desires (wants) to be first, that person will be last of all, and servant of all." },
-      { "n": 36, "text": "Jesus took a child, and set the child in the middle of them. When He had taken the child in His arms, He said to them:" },
-      { "n": 37, "text": "Whoever receives one of such children in My name receives Me. And whoever receives Me receives not Me, but the One who sent Me." },
-      { "n": 38, "text": "John answered Jesus: Master (Teacher), we saw someone casting out (driving out) devils (demons) in Your name, and he does not follow us. And we forbad (stopped) him, because he does not follow us." },
-      { "n": 39, "text": "But Jesus said: Forbid him not (do not stop him). For there is no one who will do a miracle in My name, who can lightly (quickly) speak evil of Me." },
-      { "n": 40, "text": "For whoever is not against us is on our part (side)." },
-      { "n": 41, "text": "For whoever gives you a cup of water to drink in My name, because you belong to Christ, truly I say to you: That person will not lose their reward." },
-      { "n": 42, "text": "Whoever offends (causes to sin) one of these little ones who believe in Me, it is better for that person that a millstone (large heavy stone) were hung around their neck, and they were thrown into the sea." },
-      { "n": 43, "text": "If your hand offends you (causes you to sin), cut it off. It is better for you to enter into life maimed (missing a body part), than having two hands to go into hell, into the fire that never will be quenched (put out)." },
-      { "n": 44, "text": "Where their worm does not die, and the fire is not quenched (put out)." },
-      { "n": 45, "text": "If your foot offends you (causes you to sin), cut it off. It is better for you to enter halt (crippled) into life, than having two feet to be thrown into hell, into the fire that never will be quenched (put out)." },
-      { "n": 46, "text": "Where their worm does not die, and the fire is not quenched (put out)." },
-      { "n": 47, "text": "If your eye offends you (causes you to sin), pluck it out. It is better for you to enter into the kingdom of God with one eye, than having two eyes to be thrown into hell fire." },
-      { "n": 48, "text": "Where their worm does not die, and the fire is not quenched (put out)." },
-      { "n": 49, "text": "For every one will be salted with fire, and every sacrifice will be salted with salt." },
-      { "n": 50, "text": "Salt is good. But if the salt has lost its saltness (salty taste), with what will you season it? Have salt in yourselves, and have peace one with another." }
-    ]
-  },
-  "10": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping \"take up the cross\" in 10:21 and \"for them that trust in riches\" in 10:24), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'he' rendered gender-neutral in v15, v29-30, v43-44.",
-    "verses": [
-      { "n": 1, "text": "Jesus arose (got up) and went from there into the coasts (land) of Judaea, by the farther side of Jordan. The people resort (came) to Him again. And as He was wont (used to), He taught them again." },
-      { "n": 2, "text": "The Pharisees came to Jesus, and asked Him: Is it lawful (allowed by the law) for a man to put away (divorce) his wife? They asked this tempting (testing) Him." },
-      { "n": 3, "text": "Jesus answered them: What did Moses command you?" },
-      { "n": 4, "text": "They said: Moses suffered (allowed) a man to write a bill of divorcement (written divorce paper), and to put her away (divorce her)." },
-      { "n": 5, "text": "Jesus answered them: For the hardness of your heart Moses wrote you this precept (rule)." },
-      { "n": 6, "text": "But from the beginning of the creation God made them male and female." },
-      { "n": 7, "text": "For this cause a man will leave his father and mother, and cleave (hold tight) to his wife." },
-      { "n": 8, "text": "And they twain (two) will be one flesh. So then they are no more twain (two), but one flesh." },
-      { "n": 9, "text": "So what God has joined together, let not man put asunder (pull apart)." },
-      { "n": 10, "text": "In the house His disciples asked Him again about the same matter." },
-      { "n": 11, "text": "Jesus said to them: Whoever puts away (divorces) his wife, and marries another, commits adultery against her." },
-      { "n": 12, "text": "And if a woman puts away (divorces) her husband, and is married to another, she commits adultery." },
-      { "n": 13, "text": "They brought young children to Jesus, so that He would touch them. And His disciples rebuked (scolded) those who brought them." },
-      { "n": 14, "text": "But when Jesus saw it, He was much displeased. Jesus said to them: Suffer (allow) the little children to come to Me, and forbid them not (do not stop them). For of such is the kingdom of God." },
-      { "n": 15, "text": "Truly I say to you: Whoever will not receive the kingdom of God like a little child will not enter into it." },
-      { "n": 16, "text": "Jesus took them up in His arms, put His hands on them, and blessed them." },
-      { "n": 17, "text": "When Jesus had gone out into the way (road), a man came running, and kneeled to Him. He asked Jesus: Good Master (Teacher), what will I do so that I may inherit (receive) eternal life?" },
-      { "n": 18, "text": "Jesus said to him: Why do you call (name) Me good? There is none good but one, that is, God." },
-      { "n": 19, "text": "You know the commandments: Do not commit adultery (be unfaithful in marriage). Do not kill. Do not steal. Do not bear false witness (lie about others). Defraud (cheat) not. Honour (respect) your father and mother." },
-      { "n": 20, "text": "He answered Jesus: Master (Teacher), all these I have observed (kept) from my youth (since I was young)." },
-      { "n": 21, "text": "Then Jesus beholding (looking at) him loved him. Jesus said to him: One thing you lack (still need). Go your way. Sell whatever you have, and give to the poor, and you will have treasure in heaven. And come, take up the cross, and follow Me." },
-      { "n": 22, "text": "He was sad at that saying, and went away grieved (very sad). For he had great possessions (many things he owned)." },
-      { "n": 23, "text": "Jesus looked round about, and said to His disciples: How hardly (with great difficulty) will those who have riches enter into the kingdom of God!" },
-      { "n": 24, "text": "The disciples were astonished (amazed) at His words. But Jesus answered again, and said to them: Children, how hard it is for those who trust in riches to enter into the kingdom of God!" },
-      { "n": 25, "text": "It is easier for a camel to go through the eye of a needle, than for a rich man to enter into the kingdom of God." },
-      { "n": 26, "text": "They were astonished (amazed) out of measure (beyond words). They said among themselves: Who then can be saved?" },
-      { "n": 27, "text": "Jesus looking at them said: With men it is impossible, but not with God. For with God all things are possible." },
-      { "n": 28, "text": "Then Peter began to say to Jesus: Lo (look), we have left all, and have followed You." },
-      { "n": 29, "text": "Jesus answered: Truly I say to you: There is no one who has left house, or brethren (brothers), or sisters, or father, or mother, or wife, or children, or lands, for My sake, and the gospel's (good news')," },
-      { "n": 30, "text": "But that person will receive a hundredfold (100 times as much) now in this time: houses, and brethren (brothers), and sisters, and mothers, and children, and lands, with persecutions (attacks for faith). And in the world to come, eternal life." },
-      { "n": 31, "text": "But many who are first will be last, and the last first." },
-      { "n": 32, "text": "They were on the way going up to Jerusalem. Jesus went before them, and they were amazed. As they followed, they were afraid. Jesus took the twelve again, and began to tell them what things would happen to Him." },
-      { "n": 33, "text": "Jesus said: Look, we go up to Jerusalem. The Son of Man will be delivered (handed over) to the chief priests, and to the scribes (teachers of the law). They will condemn (judge) Him to death, and will deliver (hand) Him to the Gentiles (people who are not Jews)." },
-      { "n": 34, "text": "They will mock Him, and scourge (whip) Him, and spit on Him, and kill Him. And the third day He will rise again." },
-      { "n": 35, "text": "James and John, the sons of Zebedee, came to Jesus. They said: Master (Teacher), we want You to do for us whatever we desire (ask)." },
-      { "n": 36, "text": "Jesus said to them: What do you want Me to do for you?" },
-      { "n": 37, "text": "They said to Jesus: Grant (allow) us to sit, one on Your right hand, and the other on Your left hand, in Your glory." },
-      { "n": 38, "text": "But Jesus said to them: You do not know what you ask. Can you drink of the cup that I drink of? And be baptized with the baptism that I am baptized with?" },
-      { "n": 39, "text": "They said to Jesus: We can. Jesus said to them: You will indeed drink of the cup that I drink of. And with the baptism that I am baptized with, you will be baptized." },
-      { "n": 40, "text": "But to sit on My right hand and on My left hand is not Mine to give. It will be given to those for whom it is prepared." },
-      { "n": 41, "text": "When the ten heard it, they began to be much displeased with James and John." },
-      { "n": 42, "text": "But Jesus called (told to come) them to Him, and said to them: You know that those who are accounted (thought of as) rulers over the Gentiles (people who are not Jews) exercise lordship (rule as lords) over them. And their great ones exercise authority over them." },
-      { "n": 43, "text": "But it will not be so among you. Whoever will be great among you will be your minister (servant)." },
-      { "n": 44, "text": "And whoever of you will be the chiefest (first), will be servant of all." },
-      { "n": 45, "text": "For even (yes, also) the Son of Man came not to be ministered to (served), but to minister (serve), and to give His life a ransom (the price paid to set people free) for many." },
-      { "n": 46, "text": "They came to Jericho. As Jesus went out of Jericho with His disciples and a great number of people, blind Bartimaeus, the son of Timaeus, sat by the highway side begging." },
-      { "n": 47, "text": "When Bartimaeus heard that it was Jesus of Nazareth, he began to cry out: Jesus, You Son of David, have mercy on me." },
-      { "n": 48, "text": "Many charged (told) him to hold his peace (be quiet). But he cried out even more: You Son of David, have mercy on me." },
-      { "n": 49, "text": "Jesus stood still, and commanded him to be called (told to come). They called (told to come) the blind man, and said to him: Be of good comfort (take heart). Rise (get up). He calls (tells to come) you." },
-      { "n": 50, "text": "Bartimaeus threw away his garment (coat), rose, and came to Jesus." },
-      { "n": 51, "text": "Jesus answered him: What do you want Me to do for you? The blind man said to Jesus: Lord, that I might receive my sight." },
-      { "n": 52, "text": "Jesus said to him: Go your way. Your faith has made you whole (healed). Right away he received his sight, and followed Jesus in the way (road)." }
-    ]
-  },
-  "11": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping \"that cometh in the name of the Lord\" in 11:10, and \"believe that you have received\" for \"believe that ye receive\" in 11:24, and it added words in 11:23 such as 'God will do it'), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'he/his' rendered gender-neutral in v23. V26 is kept (modern Bibles drop it).",
-    "sourceUrl": "https://kjvdeaf.com/mark-chapter-11/",
-    "verses": [
-      { "n": 1, "text": "When they came nigh (near) to Jerusalem, to Bethphage and Bethany, at the mount of Olives, Jesus sent out two of His disciples." },
-      { "n": 2, "text": "Jesus said to them: Go your way into the village over against you (in front of you). As soon as you enter into it, you will find a colt (young donkey) tied, that no one has ever sat on. Loose (untie) him, and bring him." },
-      { "n": 3, "text": "If anyone says to you, Why are you doing this? say that the Lord has need of him. And right away he will send him here." },
-      { "n": 4, "text": "They went their way, and found the colt (young donkey) tied by the door outside, in a place where two ways (roads) met. And they loosed (untied) him." },
-      { "n": 5, "text": "Some of those who stood there said to them: What are you doing, loosing (untying) the colt (young donkey)?" },
-      { "n": 6, "text": "They said to them just as Jesus had commanded. And they let them go." },
-      { "n": 7, "text": "They brought the colt (young donkey) to Jesus, and threw their garments (clothes) on him. And Jesus sat on him." },
-      { "n": 8, "text": "Many spread their garments (clothes) in the way (road). Others cut down branches off the trees, and strawed (spread) them in the way (road)." },
-      { "n": 9, "text": "Those who went before, and those who followed, cried out: Hosanna (save now)! Blessed is He who comes in the name of the Lord!" },
-      { "n": 10, "text": "Blessed be the kingdom of our father David, that comes in the name of the Lord! Hosanna (save now) in the highest!" },
-      { "n": 11, "text": "Jesus entered into Jerusalem, and into the temple. When He had looked round about on all things, and now the eventide (evening) had come, He went out to Bethany with the twelve." },
-      { "n": 12, "text": "On the morrow (next day), when they had come from Bethany, Jesus was hungry." },
-      { "n": 13, "text": "Seeing a fig tree afar off (in the distance) with leaves, Jesus came to see if haply (perhaps) He might find anything on it. When He came to it, He found nothing but leaves. For the time of figs was not yet." },
-      { "n": 14, "text": "Jesus answered and said to it: Let no one eat fruit of you hereafter (from now on) for ever. And His disciples heard it." },
-      { "n": 15, "text": "They came to Jerusalem. Jesus went into the temple, and began to cast out (drive out) those who sold and bought in the temple. He overthrew (turned over) the tables of the moneychangers, and the seats of those who sold doves." },
-      { "n": 16, "text": "Jesus would not suffer (allow) anyone to carry any vessel (container) through the temple." },
-      { "n": 17, "text": "Jesus taught them: Is it not written: My house will be called (named) of all nations the house of prayer? But you have made it a den of thieves." },
-      { "n": 18, "text": "The scribes (teachers of the law) and chief priests heard it, and sought (tried to find) how they might destroy Jesus. For they feared Him, because all the people were astonished (amazed) at His doctrine (teaching)." },
-      { "n": 19, "text": "When evening came, Jesus went out of the city." },
-      { "n": 20, "text": "In the morning, as they passed by, they saw the fig tree dried up from the roots." },
-      { "n": 21, "text": "Peter, calling to remembrance (remembering), said to Jesus: Master (Teacher), look, the fig tree that You cursed (spoke punishment on) is withered (dried up) away." },
-      { "n": 22, "text": "Jesus answering said to them: Have faith in God." },
-      { "n": 23, "text": "For truly I say to you: Whoever says to this mountain, Be removed, and be thrown into the sea, and does not doubt in their heart, but believes that what they say will come to pass (happen), they will have whatever they say." },
-      { "n": 24, "text": "So I say to you: Whatever things you desire (ask for), when you pray, believe that you receive them, and you will have them." },
-      { "n": 25, "text": "When you stand praying, forgive, if you have anything against anyone. So that your Father who is in heaven may also forgive you your trespasses (wrongs)." },
-      { "n": 26, "text": "But if you do not forgive, neither will your Father who is in heaven forgive your trespasses (wrongs)." },
-      { "n": 27, "text": "They came again to Jerusalem. As Jesus was walking in the temple, the chief priests, and the scribes (teachers of the law), and the elders came to Him." },
-      { "n": 28, "text": "They said to Him: By what authority do You do these things? And who gave You this authority to do these things?" },
-      { "n": 29, "text": "Jesus answered them: I will also ask you one question. Answer Me, and I will tell you by what authority I do these things." },
-      { "n": 30, "text": "The baptism of John, was it from heaven, or from men? Answer Me." },
-      { "n": 31, "text": "They reasoned (talked it over) with themselves. They said: If we say, From heaven, He will say: Why then did you not believe him?" },
-      { "n": 32, "text": "But if we say, From men, they feared the people. For all men counted (believed) John to be a prophet indeed." },
-      { "n": 33, "text": "They answered Jesus: We cannot tell. And Jesus answering said to them: Neither will I tell you by what authority I do these things." }
-    ]
-  },
-  "12": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping \"at him they cast stones\" in 12:4, \"this is the first commandment\" in 12:30, \"when they shall rise\" in 12:23 and \"and with all the soul\" in 12:33), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. Parable characters (the man, servants, son) keep their 'he'.",
-    "verses": [
-      { "n": 1, "text": "Jesus began to speak to them by parables (stories that teach a lesson): A certain man planted a vineyard (grape farm). He set a hedge (fence) around it, and dug a place for the winefat (vat for grape juice), and built a tower. He let it out (rented it) to husbandmen (farmers), and went into a far country." },
-      { "n": 2, "text": "At the season (harvest time) he sent a servant to the husbandmen (farmers), so that he might receive from the husbandmen (farmers) the fruit of the vineyard (grape farm)." },
-      { "n": 3, "text": "They caught the servant, and beat him, and sent him away empty." },
-      { "n": 4, "text": "Again he sent another servant to them. At him they threw stones, and wounded him in the head, and sent him away shamefully handled (badly treated)." },
-      { "n": 5, "text": "Again he sent another, and him they killed, and many others. They beat some, and killed some." },
-      { "n": 6, "text": "So having still one son, his wellbeloved (dearly loved), he sent him also last to them. He said: They will reverence (respect) my son." },
-      { "n": 7, "text": "But those husbandmen (farmers) said among themselves: This is the heir (the one who will own it all). Come, let us kill him, and the inheritance will be ours." },
-      { "n": 8, "text": "They took him, and killed him, and threw him out of the vineyard (grape farm)." },
-      { "n": 9, "text": "So what will the lord (owner) of the vineyard (grape farm) do? He will come and destroy the husbandmen (farmers), and will give the vineyard (grape farm) to others." },
-      { "n": 10, "text": "Have you not read this scripture: The stone which the builders rejected has become the head of the corner (the most important stone)." },
-      { "n": 11, "text": "This was the Lord's doing, and it is marvellous (wonderful) in our eyes?" },
-      { "n": 12, "text": "They sought (tried) to lay hold on (take hold of) Jesus, but feared the people. For they knew that He had spoken the parable (story) against them. And they left Him, and went their way." },
-      { "n": 13, "text": "They sent to Jesus some of the Pharisees and of the Herodians (followers of King Herod), to catch Him in His words." },
-      { "n": 14, "text": "When they came, they said to Him: Master (Teacher), we know that You are true, and care for no one's opinion. For You regard not the person of men (do not favor anyone), but teach the way of God in truth. Is it lawful (allowed by the law) to give tribute (tax) to Caesar, or not?" },
-      { "n": 15, "text": "Should we give, or should we not give? But Jesus, knowing their hypocrisy (pretending), said to them: Why do you tempt (test) Me? Bring Me a penny (a coin worth a day's pay), so I may see it." },
-      { "n": 16, "text": "They brought it. Jesus said to them: Whose is this image (picture) and superscription (writing)? They said to Him: Caesar's." },
-      { "n": 17, "text": "Jesus answering said to them: Render (give) to Caesar the things that are Caesar's, and to God the things that are God's. And they marvelled (were amazed) at Him." },
-      { "n": 18, "text": "Then the Sadducees came to Jesus. They say there is no resurrection (rising from the dead). They asked Him:" },
-      { "n": 19, "text": "Master (Teacher), Moses wrote to us: If a man's brother dies, and leaves his wife behind him, and leaves no children, his brother should take his wife, and raise up seed (children) for his brother." },
-      { "n": 20, "text": "Now there were seven brethren (brothers). The first took a wife, and dying left no seed (children)." },
-      { "n": 21, "text": "The second took her, and died, and he did not leave any seed (children) either. And the third did the same." },
-      { "n": 22, "text": "All seven had her, and left no seed (children). Last of all the woman died also." },
-      { "n": 23, "text": "So in the resurrection (rising from the dead), when they rise, whose wife will she be of them? For all seven had her as wife." },
-      { "n": 24, "text": "Jesus answering said to them: Do you not err (are you not wrong) because of this, because you do not know the scriptures, or the power of God?" },
-      { "n": 25, "text": "For when they rise from the dead, they do not marry, and are not given in marriage. But they are like the angels who are in heaven." },
-      { "n": 26, "text": "And about the dead, that they rise: Have you not read in the book of Moses, how God spoke to him in the bush? God said: I am the God of Abraham, and the God of Isaac, and the God of Jacob." },
-      { "n": 27, "text": "He is not the God of the dead, but the God of the living. So you do greatly err (are badly wrong)." },
-      { "n": 28, "text": "One of the scribes (teachers of the law) came. He had heard them reasoning (talking) together, and perceived (saw) that Jesus had answered them well. He asked Jesus: Which is the first commandment of all?" },
-      { "n": 29, "text": "Jesus answered him: The first of all the commandments is: Hear, O Israel. The Lord our God is one Lord." },
-      { "n": 30, "text": "And you shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength. This is the first commandment." },
-      { "n": 31, "text": "And the second is like it, namely this: You shall love your neighbour as yourself. There is no other commandment greater than these." },
-      { "n": 32, "text": "The scribe (teacher of the law) said to Jesus: Well, Master (Teacher), You have said the truth. For there is one God, and there is none other but He." },
-      { "n": 33, "text": "And to love Him with all the heart, and with all the understanding, and with all the soul, and with all the strength, and to love one's neighbour as oneself, is more than all whole burnt offerings and sacrifices." },
-      { "n": 34, "text": "When Jesus saw that he answered discreetly (wisely), He said to him: You are not far from the kingdom of God. And after that no one durst (dared) ask Him any question." },
-      { "n": 35, "text": "While Jesus taught in the temple, He answered: How do the scribes (teachers of the law) say that Christ is the son of David?" },
-      { "n": 36, "text": "For David himself said by the Holy Spirit: The LORD said to my Lord: Sit on My right hand, until I make Your enemies Your footstool (a place to rest Your feet)." },
-      { "n": 37, "text": "So David himself calls (names) Him Lord. How then is He his son? And the common people heard Him gladly." },
-      { "n": 38, "text": "Jesus said to them in His doctrine (teaching): Beware of the scribes (teachers of the law), who love to go around in long clothing, and love salutations (greetings) in the marketplaces," },
-      { "n": 39, "text": "And the chief (best) seats in the synagogues (Jewish houses of prayer and Scripture teaching), and the uppermost rooms (best places) at feasts." },
-      { "n": 40, "text": "They devour (eat up) widows' houses, and for a pretence (to look good) make long prayers. These will receive greater damnation (punishment)." },
-      { "n": 41, "text": "Jesus sat over against (across from) the treasury (temple money box), and beheld (watched) how the people threw money into the treasury (temple money box). And many who were rich threw in much." },
-      { "n": 42, "text": "A certain poor widow came, and she threw in two mites (tiny coins), which make a farthing (smallest coin)." },
-      { "n": 43, "text": "Jesus called (told to come) His disciples to Him, and said to them: Truly I say to you: This poor widow has thrown in more than all those who have thrown into the treasury (temple money box)." },
-      { "n": 44, "text": "For they all threw in of their abundance (extra). But she of her want (need) threw in all that she had, even (that is) all her living (what she had to live on)." }
-    ]
-  },
-  "13": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping \"and troubles\" in 13:8, \"neither do ye premeditate\" in 13:11, \"spoken of by Daniel the prophet\" in 13:14, and \"and pray\" in 13:33), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses, with generic 'he/his' rendered gender-neutral in v13, v14-16. The parable of the watchful owner (v34-36) keeps its pronouns.",
-    "verses": [
-      { "n": 1, "text": "As Jesus went out of the temple, one of His disciples said to Him: Master (Teacher), see what kind of stones and what buildings are here!" },
-      { "n": 2, "text": "Jesus answering said to him: Do you see these great buildings? Not one stone will be left on another, that will not be thrown down." },
-      { "n": 3, "text": "As Jesus sat on the mount of Olives over against (across from) the temple, Peter and James and John and Andrew asked Him privately:" },
-      { "n": 4, "text": "Tell us, when will these things be? And what will be the sign when all these things will be fulfilled (come true)?" },
-      { "n": 5, "text": "Jesus answering them began to say: Take heed (be careful) that no one deceives (fools) you." },
-      { "n": 6, "text": "For many will come in My name, saying, I am Christ. And they will deceive (fool) many." },
-      { "n": 7, "text": "When you hear of wars and rumours (reports) of wars, do not be troubled. For such things must happen. But the end will not be yet." },
-      { "n": 8, "text": "For nation will rise against nation, and kingdom against kingdom. There will be earthquakes in divers (many different) places, and there will be famines (times of no food) and troubles. These are the beginnings of sorrows (great pains)." },
-      { "n": 9, "text": "But take heed (be careful) to yourselves. For they will deliver you up (hand you over) to councils (courts). In the synagogues (Jewish houses of prayer and Scripture teaching) you will be beaten. And you will be brought before rulers and kings for My sake, for a testimony (proof) against them." },
-      { "n": 10, "text": "And the gospel (good news) must first be published (preached) among all nations." },
-      { "n": 11, "text": "But when they lead you, and deliver you up (hand you over), take no thought (do not worry) beforehand what you will speak, and do not premeditate (plan it ahead). But whatever is given to you in that hour, speak that. For it is not you who speak, but the Holy Spirit." },
-      { "n": 12, "text": "Now the brother will betray (hand over) the brother to death, and the father the son. Children will rise up against their parents, and cause them to be put to death." },
-      { "n": 13, "text": "You will be hated by all men for My name's sake. But whoever endures (keeps on faithful) to the end, that person will be saved." },
-      { "n": 14, "text": "But when you see the abomination of desolation (the hateful thing that brings ruin), spoken of by Daniel the prophet, standing where it ought not (let whoever reads understand), then let those who are in Judaea flee (run away) to the mountains." },
-      { "n": 15, "text": "Let whoever is on the housetop not go down into the house, or enter in, to take anything out of their house." },
-      { "n": 16, "text": "Let whoever is in the field not turn back again to take up their garment (coat)." },
-      { "n": 17, "text": "But woe (great trouble) to those who are with child (pregnant), and to those who give suck (nurse babies) in those days!" },
-      { "n": 18, "text": "Pray that your flight (escape) is not in the winter." },
-      { "n": 19, "text": "For in those days there will be affliction (trouble), such as was not from the beginning of the creation which God created to this time, and never will be." },
-      { "n": 20, "text": "Unless the Lord had shortened those days, no flesh (person) would be saved. But for the elect's (chosen people's) sake, whom He has chosen, He has shortened the days." },
-      { "n": 21, "text": "Then if anyone says to you, Lo (look), here is Christ, or, Lo (look), He is there, do not believe it." },
-      { "n": 22, "text": "For false Christs and false prophets will rise. They will show signs and wonders, to seduce (lead astray), if it were possible, even (yes, also) the elect (chosen people)." },
-      { "n": 23, "text": "But take heed (be careful). Look, I have foretold (told ahead of time) you all things." },
-      { "n": 24, "text": "But in those days, after that tribulation (trouble), the sun will be darkened, and the moon will not give her light." },
-      { "n": 25, "text": "The stars of heaven will fall, and the powers that are in heaven will be shaken." },
-      { "n": 26, "text": "Then they will see the Son of Man coming in the clouds with great power and glory." },
-      { "n": 27, "text": "Then He will send His angels. They will gather together His elect (chosen people) from the four winds, from the uttermost (farthest) part of the earth to the uttermost (farthest) part of heaven." },
-      { "n": 28, "text": "Now learn a parable (story that teaches a lesson) of the fig tree. When her branch is still tender (soft), and puts out leaves, you know that summer is near." },
-      { "n": 29, "text": "In the same way, when you see these things come to pass (happen), know that it is nigh (near), even (right) at the doors." },
-      { "n": 30, "text": "Truly I say to you: This generation will not pass, until all these things are done." },
-      { "n": 31, "text": "Heaven and earth will pass away, but My words will not pass away." },
-      { "n": 32, "text": "But of that day and that hour no one knows, no, not the angels who are in heaven, neither the Son, but the Father." },
-      { "n": 33, "text": "Take heed (be careful), watch and pray. For you do not know when the time is." },
-      { "n": 34, "text": "For the Son of Man is like a man taking a far journey. He left his house, and gave authority to his servants, and to every man his work, and commanded the porter (doorkeeper) to watch." },
-      { "n": 35, "text": "So watch. For you do not know when the master of the house comes: at evening, or at midnight, or at the cockcrowing (when the rooster crows), or in the morning." },
-      { "n": 36, "text": "Otherwise, coming suddenly, he may find you sleeping." },
-      { "n": 37, "text": "And what I say to you I say to all: Watch." }
-    ]
-  },
-  "14": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping \"eat\" in 14:22, \"new\" testament in 14:24, \"and the cock crew\" in 14:68 and \"thy speech agreeth thereto\" in 14:70), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "verses": [
-      { "n": 1, "text": "After two days was the feast of the passover (feast of freedom from Egypt), and of unleavened bread (bread made without yeast). The chief priests and the scribes (teachers of the law) sought (tried to find) how to take Jesus by craft (trickery). They sought how they might put Him to death." },
-      { "n": 2, "text": "But they said: Not on the feast day, or there may be an uproar (riot) of the people." },
-      { "n": 3, "text": "Jesus was in Bethany, in the house of Simon the leper (a man with a skin disease). As He sat at meat (at the meal), a woman came. She had an alabaster box (a stone jar) of ointment (perfumed oil) of spikenard (costly perfume), very precious. She broke the box, and poured it on His head." },
-      { "n": 4, "text": "Some had indignation (were angry) within themselves. They said: Why was this waste of the ointment (perfumed oil) made?" },
-      { "n": 5, "text": "For it might have been sold for more than three hundred pence (a year's pay). It might have been given to the poor. And they murmured (complained) against her." },
-      { "n": 6, "text": "Jesus said: Let her alone. Why do you trouble her? She has wrought (done) a good work for Me." },
-      { "n": 7, "text": "For you have the poor with you always. Whenever you want, you may do them good. But you do not have Me always." },
-      { "n": 8, "text": "She has done what she could. She has come aforehand (ahead of time) to anoint (put oil on) My body for the burying." },
-      { "n": 9, "text": "Truly I say to you: This gospel (good news) shall be preached throughout the whole world. Wherever it is preached, what she has done will also be spoken of. It will be for a memorial (a way to remember) of her." },
-      { "n": 10, "text": "Judas Iscariot, one of the twelve, went to the chief priests. He went to betray (hand over) Jesus to them." },
-      { "n": 11, "text": "When they heard it, they were glad, and promised to give him money. And Judas sought (looked for) how he might conveniently (at a good time) betray (hand over) Jesus." },
-      { "n": 12, "text": "It was the first day of unleavened bread (bread made without yeast), when they killed the passover (the passover lamb). His disciples said to Him: Where do You want us to go and prepare? Where shall we prepare so that You may eat the passover (feast of freedom from Egypt)?" },
-      { "n": 13, "text": "Jesus sent out two of His disciples. He said to them: Go into the city. A man carrying a pitcher (jar) of water will meet you. Follow him." },
-      { "n": 14, "text": "Wherever he goes in, say to the goodman (owner) of the house: The Master (Teacher) says: Where is the guestchamber (guest room), where I will eat the passover (feast of freedom from Egypt) with My disciples?" },
-      { "n": 15, "text": "He will show you a large upper room furnished (with tables and couches) and prepared. Make ready for us there." },
-      { "n": 16, "text": "His disciples went out, and came into the city. They found it just as He had said to them. And they made ready the passover (feast of freedom from Egypt)." },
-      { "n": 17, "text": "In the evening Jesus came with the twelve." },
-      { "n": 18, "text": "As they sat and ate, Jesus said: Truly I say to you: One of you who eats with Me will betray (hand over) Me." },
-      { "n": 19, "text": "They began to be sorrowful (sad), and to say to Him one by one: Is it I? And another said: Is it I?" },
-      { "n": 20, "text": "Jesus answered them: It is one of the twelve, who dips with Me in the dish." },
-      { "n": 21, "text": "The Son of Man indeed goes, as it is written of Him. But woe (great trouble) to that man by whom the Son of Man is betrayed (handed over)! It would be good for that man if he had never been born." },
-      { "n": 22, "text": "As they ate, Jesus took bread, and blessed, and broke it. He gave it to them, and said: Take, eat. This is My body." },
-      { "n": 23, "text": "Jesus took the cup. When He had given thanks, He gave it to them. And they all drank of it." },
-      { "n": 24, "text": "Jesus said to them: This is My blood of the new testament (new agreement), which is shed for many." },
-      { "n": 25, "text": "Truly I say to you: I will drink no more of the fruit of the vine. I will not drink it until that day. That is the day that I drink it new in the kingdom of God." },
-      { "n": 26, "text": "When they had sung a hymn, they went out into the mount of Olives." },
-      { "n": 27, "text": "Jesus said to them: All of you will be offended (fall away) because of Me this night. For it is written: I will smite (strike) the shepherd, and the sheep will be scattered." },
-      { "n": 28, "text": "But after I am risen, I will go before you into Galilee." },
-      { "n": 29, "text": "But Peter said to Jesus: Even if all will be offended (fall away), yet I will not." },
-      { "n": 30, "text": "Jesus said to him: Truly I say to you: Before the cock (rooster) crows twice, you will deny (say you do not know) Me thrice (three times). It will be this day, even (that is) in this night." },
-      { "n": 31, "text": "But Peter spoke even more vehemently (strongly): If I must die with You, I will not deny (say I do not know) You in any wise (any way). And they all said the same." },
-      { "n": 32, "text": "They came to a place named Gethsemane. Jesus said to His disciples: Sit here, while I pray." },
-      { "n": 33, "text": "Jesus took with Him Peter and James and John. He began to be sore amazed (deeply troubled), and to be very heavy (sad)." },
-      { "n": 34, "text": "Jesus said to them: My soul is exceeding (very) sorrowful (sad) to death. Tarry (stay) here, and watch." },
-      { "n": 35, "text": "Jesus went forward a little, and fell on the ground. He prayed that, if it were possible, the hour might pass from Him." },
-      { "n": 36, "text": "Jesus said: Abba (Daddy), Father, all things are possible for You. Take away this cup from Me. Nevertheless (but) not what I will, but what You will." },
-      { "n": 37, "text": "Jesus came, and found them sleeping. He said to Peter: Simon, are you sleeping? Could you not watch one hour?" },
-      { "n": 38, "text": "Watch and pray, so that you do not enter into temptation. The spirit truly is ready, but the flesh (body) is weak." },
-      { "n": 39, "text": "Again Jesus went away, and prayed, and spoke the same words." },
-      { "n": 40, "text": "When He returned, He found them asleep again, for their eyes were heavy. And they wist (knew) not what to answer Him." },
-      { "n": 41, "text": "Jesus came the third time, and said to them: Sleep on now, and take your rest. It is enough. The hour has come. Look, the Son of Man is betrayed (handed over) into the hands of sinners (people who do not do what God wants)." },
-      { "n": 42, "text": "Rise up, let us go. Lo (look), the one who betrays (hands over) Me is at hand (near)." },
-      { "n": 43, "text": "Right away, while Jesus was still speaking, Judas came. He was one of the twelve. With him was a great multitude (crowd) with swords and staves (clubs). They were from the chief priests and the scribes (teachers of the law) and the elders." },
-      { "n": 44, "text": "The one who betrayed (handed over) Jesus had given them a token (sign). Judas said: Whoever I kiss, that is He. Take Him, and lead Him away safely (under guard)." },
-      { "n": 45, "text": "As soon as Judas had come, right away he went to Jesus, and said: Master, master (Teacher, Teacher). And he kissed Him." },
-      { "n": 46, "text": "They laid their hands on Jesus, and took Him." },
-      { "n": 47, "text": "One of those who stood by drew a sword. He smote (struck) a servant of the high priest, and cut off his ear." },
-      { "n": 48, "text": "Jesus answered them: Have you come out, as against a thief? Have you come with swords and with staves (clubs) to take Me?" },
-      { "n": 49, "text": "I was daily with you in the temple teaching. And you did not take Me. But the scriptures must be fulfilled (come true)." },
-      { "n": 50, "text": "They all forsook (left) Jesus, and fled (ran away)." },
-      { "n": 51, "text": "A certain young man followed Jesus. He had a linen cloth thrown around his naked body. The young men laid hold on (grabbed) him." },
-      { "n": 52, "text": "The young man left the linen cloth, and fled (ran away) from them naked." },
-      { "n": 53, "text": "They led Jesus away to the high priest. With him were assembled (gathered) all the chief priests and the elders and the scribes (teachers of the law)." },
-      { "n": 54, "text": "Peter followed Jesus afar off (from a distance), even (all the way) into the palace of the high priest. He sat with the servants, and warmed himself at the fire." },
-      { "n": 55, "text": "The chief priests and all the council (Jewish court) sought (looked for) witness against Jesus. They wanted to put Him to death, and found none." },
-      { "n": 56, "text": "For many bare false witness (told lies) against Him, but their witness did not agree together." },
-      { "n": 57, "text": "Some arose (stood up), and bare false witness (told lies) against Him. They said:" },
-      { "n": 58, "text": "We heard Him say: I will destroy this temple that is made with hands. Within three days I will build another made without hands." },
-      { "n": 59, "text": "But even then their witness did not agree together." },
-      { "n": 60, "text": "The high priest stood up in the middle, and asked Jesus: Do You answer nothing? What is it that these witness against You?" },
-      { "n": 61, "text": "But Jesus held His peace (stayed quiet), and answered nothing. Again the high priest asked Him: Are You the Christ, the Son of the Blessed (God)?" },
-      { "n": 62, "text": "Jesus said: I am. You will see the Son of Man sitting on the right hand of power. You will see Him coming in the clouds of heaven." },
-      { "n": 63, "text": "Then the high priest rent (tore) his clothes, and said: What need do we have of any more witnesses?" },
-      { "n": 64, "text": "You have heard the blasphemy (speaking against God). What do you think? And they all condemned (judged) Him to be guilty of death (deserving to die)." },
-      { "n": 65, "text": "Some began to spit on Him. They began to cover His face, and to buffet (punch) Him. They said to Him: Prophesy (tell us by God's power)! And the servants struck Him with the palms of their hands." },
-      { "n": 66, "text": "Peter was beneath (downstairs) in the palace. Then one of the maids (servant girls) of the high priest came." },
-      { "n": 67, "text": "When she saw Peter warming himself, she looked at him, and said: You also were with Jesus of Nazareth." },
-      { "n": 68, "text": "But Peter denied it. Peter said: I do not know, and I do not understand what you are saying. Peter went out into the porch, and the cock (rooster) crew (crowed)." },
-      { "n": 69, "text": "A maid (servant girl) saw him again, and began to say to those who stood by: This is one of them." },
-      { "n": 70, "text": "Peter denied it again. A little after, those who stood by said again to Peter: Surely you are one of them. For you are a Galilaean (man from Galilee), and your speech agrees with it." },
-      { "n": 71, "text": "But Peter began to curse (call God's punishment on himself) and to swear (make oaths). Peter said: I do not know this man you are speaking of." },
-      { "n": 72, "text": "The second time the cock (rooster) crew (crowed). And Peter called to mind (remembered) the word that Jesus said to him: Before the cock (rooster) crows twice, you will deny (say you do not know) Me thrice (three times). And when Peter thought about it, he wept." }
-    ]
-  },
-  "15": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase that followed the modern Greek text, e.g. dropping \"but he answered nothing\" in 15:3, \"crying aloud\" in 15:8 and \"cried out\" in 15:39), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses.",
-    "verses": [
-      { "n": 1, "text": "Right away in the morning the chief priests held a consultation (meeting). It was with the elders and scribes (teachers of the law) and the whole council (Jewish court). They bound (tied up) Jesus, and carried Him away, and delivered (handed) Him to Pilate." },
-      { "n": 2, "text": "Pilate asked Jesus: Are You the King of the Jews? Jesus answered him: You say it." },
-      { "n": 3, "text": "The chief priests accused Jesus of many things. But Jesus answered nothing." },
-      { "n": 4, "text": "Pilate asked Him again: Do You answer nothing? Look how many things they witness against You." },
-      { "n": 5, "text": "But Jesus still answered nothing, so that Pilate marvelled (was amazed)." },
-      { "n": 6, "text": "At that feast Pilate released (set free) to them one prisoner, whoever they desired (asked for)." },
-      { "n": 7, "text": "There was one named Barabbas. He was bound (in chains) with those who had made insurrection (a revolt) with him. They had committed murder in the insurrection (revolt)." },
-      { "n": 8, "text": "The multitude (crowd), crying aloud (shouting), began to desire (ask) Pilate. They asked him to do as he had ever (always) done for them." },
-      { "n": 9, "text": "But Pilate answered them: Do you want me to release (set free) to you the King of the Jews?" },
-      { "n": 10, "text": "For Pilate knew that the chief priests had delivered (handed) Jesus over for envy (jealousy)." },
-      { "n": 11, "text": "But the chief priests moved (stirred up) the people. They did it so that Pilate would rather release (set free) Barabbas to them." },
-      { "n": 12, "text": "Pilate answered and said again to them: What then do you want me to do? What shall I do to the one you call (name) the King of the Jews?" },
-      { "n": 13, "text": "They cried out again: Crucify (nail to a cross) Him!" },
-      { "n": 14, "text": "Then Pilate said to them: Why, what evil has He done? And they cried out even more: Crucify (nail to a cross) Him!" },
-      { "n": 15, "text": "So Pilate, willing to content (please) the people, released (set free) Barabbas to them. Pilate delivered (handed) Jesus over, when he had scourged (whipped) Him, to be crucified (nailed to a cross)." },
-      { "n": 16, "text": "The soldiers led Jesus away into the hall, called (named) Praetorium (the governor's palace). And they called (told to come) together the whole band (group of soldiers)." },
-      { "n": 17, "text": "They clothed Jesus with purple. They plaited (wove) a crown of thorns, and put it on His head." },
-      { "n": 18, "text": "They began to salute (greet) Him: Hail (greetings), King of the Jews!" },
-      { "n": 19, "text": "They smote (hit) Jesus on the head with a reed (stick), and spit on Him. Bowing their knees, they worshipped Him." },
-      { "n": 20, "text": "When they had mocked (made fun of) Jesus, they took off the purple from Him. They put His own clothes on Him. Then they led Him out to crucify (nail to a cross) Him." },
-      { "n": 21, "text": "One Simon, a Cyrenian (man from Cyrene), passed by, coming out of the country. He was the father of Alexander and Rufus. They compelled (forced) him to bear (carry) the cross of Jesus." },
-      { "n": 22, "text": "They brought Jesus to the place Golgotha, which means: The place of a skull." },
-      { "n": 23, "text": "They gave Jesus wine mingled (mixed) with myrrh (a bitter spice) to drink. But He received (took) it not." },
-      { "n": 24, "text": "When they had crucified (nailed to a cross) Jesus, they parted (divided) His clothes. They cast lots (a kind of dice) on them, to see what every man should take." },
-      { "n": 25, "text": "It was the third hour (nine in the morning), and they crucified (nailed to a cross) Him." },
-      { "n": 26, "text": "The superscription (written sign) of His accusation (charge) was written over Him: THE KING OF THE JEWS." },
-      { "n": 27, "text": "With Jesus they crucified (nailed to crosses) two thieves. One was on His right hand, and the other on His left." },
-      { "n": 28, "text": "The scripture was fulfilled (came true) which says: And He was numbered (counted) with the transgressors (lawbreakers)." },
-      { "n": 29, "text": "Those who passed by railed on (insulted) Jesus, wagging (shaking) their heads. They said: Ah, You who destroy the temple, and build it in three days," },
-      { "n": 30, "text": "Save Yourself, and come down from the cross." },
-      { "n": 31, "text": "In the same way the chief priests also were mocking (making fun of Him). They said among themselves with the scribes (teachers of the law): He saved others. Himself He cannot save." },
-      { "n": 32, "text": "Let Christ the King of Israel come down now from the cross. Let Him come down so that we may see and believe. And those who were crucified (nailed to crosses) with Him reviled (insulted) Him." },
-      { "n": 33, "text": "The sixth hour (noon) came. Then there was darkness over the whole land until the ninth hour (three in the afternoon)." },
-      { "n": 34, "text": "At the ninth hour (three in the afternoon) Jesus cried with a loud voice: Eloi, Eloi, lama sabachthani? This means: My God, My God, why have You forsaken (left) Me?" },
-      { "n": 35, "text": "Some of those who stood by, when they heard it, said: Look, He calls (cries out) Elias (Elijah)." },
-      { "n": 36, "text": "One ran and filled a spunge (sponge) full of vinegar (sour wine). He put it on a reed (stick), and gave Jesus to drink. He said: Let alone (wait). Let us see whether Elias (Elijah) will come to take Him down." },
-      { "n": 37, "text": "Jesus cried with a loud voice, and gave up the ghost (died)." },
-      { "n": 38, "text": "The veil (curtain) of the temple was rent (torn) in two. It was torn from the top to the bottom." },
-      { "n": 39, "text": "The centurion (Roman officer over 100 soldiers) stood across from Jesus. He saw that Jesus so cried out, and gave up the ghost (died). Then the centurion said: Truly this man was the Son of God." },
-      { "n": 40, "text": "There were also women looking on afar off (from a distance). Among them was Mary Magdalene. Mary the mother of James the less (the younger) and of Joses was there. Salome was there too." },
-      { "n": 41, "text": "When Jesus was in Galilee, these women also followed Him, and ministered (served) to Him. And many other women came up with Him to Jerusalem." },
-      { "n": 42, "text": "Now the evening had come. It was the preparation (day to get ready), that is, the day before the sabbath (day of rest). Because of this," },
-      { "n": 43, "text": "Joseph of Arimathaea, an honourable counsellor (respected council member), came. Joseph also waited for the kingdom of God. He went in boldly to Pilate, and craved (asked for) the body of Jesus." },
-      { "n": 44, "text": "Pilate marvelled (was amazed) that Jesus was already dead. Pilate called (told to come) the centurion (Roman officer), and asked him whether Jesus had been dead any while (very long)." },
-      { "n": 45, "text": "When Pilate knew it from the centurion (Roman officer), he gave the body to Joseph." },
-      { "n": 46, "text": "Joseph bought fine linen, and took Jesus down, and wrapped Him in the linen. He laid Jesus in a sepulchre (tomb) which was hewn (cut) out of a rock. He rolled a stone to the door of the sepulchre (tomb)." },
-      { "n": 47, "text": "Mary Magdalene and Mary the mother of Joses saw where Jesus was laid." }
-    ]
-  },
-  "16": {
-    "status": "published",
-    "generated": true,
-    "source": "Rewritten 2026-11-22 fresh from the public-domain King James Version (the earlier text was a loose paraphrase, e.g. dropping \"quickly\" in 16:8 and softening \"damned\" in 16:16), following the KJV's Greek text (Textus Receptus, checked against Moorman's 8,000 Differences), with the full ending 16:9-20 kept, at a simple, Deaf-friendly reading level with hard KJV words explained in parentheses. This chapter completes the whole Gospel of Mark.",
-    "verses": [
-      { "n": 1, "text": "When the sabbath (day of rest) was past, Mary Magdalene had bought sweet spices. Mary the mother of James, and Salome, had bought them too. They bought them so that they might come and anoint (put spices on) Jesus." },
-      { "n": 2, "text": "Very early in the morning, on the first day of the week, they came. They came to the sepulchre (tomb) at the rising of the sun." },
-      { "n": 3, "text": "They said among themselves: Who will roll away the stone from the door of the sepulchre (tomb) for us?" },
-      { "n": 4, "text": "When they looked, they saw that the stone was rolled away. For it was very great." },
-      { "n": 5, "text": "Entering into the sepulchre (tomb), they saw a young man sitting on the right side. He was clothed in a long white garment (robe). And they were affrighted (afraid)." },
-      { "n": 6, "text": "The young man said to them: Be not affrighted (afraid). You seek (look for) Jesus of Nazareth, who was crucified (nailed to a cross). He is risen. He is not here. Look at the place where they laid Him." },
-      { "n": 7, "text": "But go your way. Tell His disciples and Peter that He goes before you into Galilee. There you will see Him, as He said to you." },
-      { "n": 8, "text": "They went out quickly, and fled (ran) from the sepulchre (tomb). For they trembled (shook) and were amazed. They did not say anything to any man, for they were afraid." },
-      { "n": 9, "text": "Now Jesus was risen early on the first day of the week. He appeared first to Mary Magdalene, out of whom He had cast (driven) seven devils (demons)." },
-      { "n": 10, "text": "She went and told those who had been with Jesus. She told them as they mourned and wept." },
-      { "n": 11, "text": "They heard that Jesus was alive, and had been seen by her. And when they had heard it, they believed not." },
-      { "n": 12, "text": "After that Jesus appeared in another form to two of them. It was as they walked, and went into the country." },
-      { "n": 13, "text": "They went and told it to the residue (the rest). Neither did they believe them." },
-      { "n": 14, "text": "Afterward Jesus appeared to the eleven as they sat at meat (at the meal). He upbraided (scolded) them for their unbelief and hardness of heart. It was because they did not believe those who had seen Him. Those people had seen Him after He was risen." },
-      { "n": 15, "text": "Jesus said to them: Go into all the world, and preach the gospel (good news) to every creature (every person)." },
-      { "n": 16, "text": "Whoever believes and is baptized will be saved. But whoever does not believe will be damned (condemned)." },
-      { "n": 17, "text": "These signs will follow those who believe: In My name they will cast out (drive out) devils (demons). They will speak with new tongues (languages)." },
-      { "n": 18, "text": "They will take up serpents (snakes). If they drink any deadly thing, it will not hurt them. They will lay hands on the sick, and they will recover (get well)." },
-      { "n": 19, "text": "So then the Lord spoke to them. After that, He was received up into heaven. He sat on the right hand of God." },
-      { "n": 20, "text": "The disciples went forth (out), and preached everywhere. The Lord worked with them, and confirmed (proved true) the word with signs following. Amen." }
+      {
+        "n": 1,
+        "text": "Then the Pharisees, and some of the scribes (teachers of the law) who came from Jerusalem, came together to Jesus."
+      },
+      {
+        "n": 2,
+        "text": "They saw some of His disciples eat bread with defiled (unclean), that is to say, with unwashen (unwashed) hands. And they found fault."
+      },
+      {
+        "n": 3,
+        "text": "For the Pharisees, and all the Jews, do not eat unless they wash their hands oft (carefully). They hold (keep) the tradition (handed-down rules) of the elders."
+      },
+      {
+        "n": 4,
+        "text": "When they come from the market, they do not eat unless they wash. And there are many other things they have received to hold (keep), like the washing of cups, and pots, brasen vessels (brass pots), and tables."
+      },
+      {
+        "n": 5,
+        "text": "Then the Pharisees and scribes (teachers of the law) asked Jesus: Why do Thy (Your) disciples not walk (live) by the tradition (handed-down rules) of the elders, but eat bread with unwashen (unwashed) hands?"
+      },
+      {
+        "n": 6,
+        "text": "Jesus answered them: Esaias (Isaiah) prophesied (spoke God's message) well about you hypocrites (fakes who pretend to be good), as it is written: This people honours (respects) Me with their lips, but their heart is far from Me."
+      },
+      {
+        "n": 7,
+        "text": "But in vain (for nothing) they worship Me, teaching for doctrines (teachings) the commandments of men."
+      },
+      {
+        "n": 8,
+        "text": "For laying aside the commandment of God, ye (you all) hold (keep) the tradition (handed-down rules) of men, like the washing of pots and cups. And many other such things ye (you all) do."
+      },
+      {
+        "n": 9,
+        "text": "Jesus said to them: Full well (very cleverly) ye (you all) reject the commandment of God, so that ye (you all) may keep your own tradition (handed-down rules)."
+      },
+      {
+        "n": 10,
+        "text": "For Moses said: Honour (respect) thy (your) father and thy (your) mother. And: Whoever curses (wishes bad on) father or mother, let that person die the death (surely be put to death)."
+      },
+      {
+        "n": 11,
+        "text": "But ye (you all) say: If anyone says to their father or mother, It is Corban, that is to say, a gift (given to God), whatever thou (you) might have been helped by from me, that person will be free."
+      },
+      {
+        "n": 12,
+        "text": "And ye (you all) suffer (allow) that person no more to do anything for their father or their mother."
+      },
+      {
+        "n": 13,
+        "text": "Ye (You all) make the word of God of none effect (worthless) through your tradition (handed-down rules), which ye (you all) have delivered (passed down). And ye (you all) do many such things."
+      },
+      {
+        "n": 14,
+        "text": "When Jesus had called (told to come) all the people to Him, He said to them: Hearken (listen) to Me, every one of you, and understand."
+      },
+      {
+        "n": 15,
+        "text": "There is nothing from without (outside) a person that can defile (make unclean) them by entering into them. But the things that come out of a person, those are what defile (make unclean) the person."
+      },
+      {
+        "n": 16,
+        "text": "If anyone has ears to hear, let them hear."
+      },
+      {
+        "n": 17,
+        "text": "When Jesus had entered into the house away from the people, His disciples asked Him about the parable (story that teaches a lesson)."
+      },
+      {
+        "n": 18,
+        "text": "Jesus said to them: Are ye (you all) also so without understanding? Do ye (you all) not perceive (understand) that whatever enters into a person from without (outside) cannot defile (make unclean) them?"
+      },
+      {
+        "n": 19,
+        "text": "Because it does not enter into the heart, but into the belly (stomach), and goes out into the draught (toilet), purging (cleaning out) all meats (foods)."
+      },
+      {
+        "n": 20,
+        "text": "Jesus said: What comes out of a person, that defiles (makes unclean) the person."
+      },
+      {
+        "n": 21,
+        "text": "For from within, out of the heart of men, come evil thoughts, adulteries (being unfaithful in marriage), fornications (sexual sins), murders,"
+      },
+      {
+        "n": 22,
+        "text": "Thefts, covetousness (wanting what belongs to others), wickedness, deceit (lying), lasciviousness (shameless sexual desire), an evil eye (jealousy), blasphemy (speaking against God), pride, foolishness."
+      },
+      {
+        "n": 23,
+        "text": "All these evil things come from within, and defile (make unclean) the person."
+      },
+      {
+        "n": 24,
+        "text": "Jesus arose (got up) and went from there into the borders of Tyre and Sidon. He entered into a house, and wanted no one to know it. But He could not be hid."
+      },
+      {
+        "n": 25,
+        "text": "For a certain woman, whose young daughter had an unclean spirit, heard of Jesus. She came and fell at His feet."
+      },
+      {
+        "n": 26,
+        "text": "The woman was a Greek, a Syrophenician (from Phoenicia in Syria) by nation. She besought (begged) Jesus to cast out (drive out) the devil (demon) from her daughter."
+      },
+      {
+        "n": 27,
+        "text": "But Jesus said to her: Let the children first be filled. For it is not meet (right) to take the children's bread, and throw it to the dogs."
+      },
+      {
+        "n": 28,
+        "text": "She answered Him: Yes, Lord. Yet the dogs under the table eat of the children's crumbs."
+      },
+      {
+        "n": 29,
+        "text": "Jesus said to her: For this saying, go thy (your) way. The devil (demon) has gone out of thy (your) daughter."
+      },
+      {
+        "n": 30,
+        "text": "When she had come to her house, she found the devil (demon) gone out, and her daughter laid on the bed."
+      },
+      {
+        "n": 31,
+        "text": "Again, leaving the coasts (land) of Tyre and Sidon, Jesus came to the sea of Galilee, through the middle of the coasts (land) of Decapolis (the Ten Cities)."
+      },
+      {
+        "n": 32,
+        "text": "They brought to Jesus a man who was deaf, and had an impediment (problem) in his speech. They besought (begged) Jesus to put His hand on him."
+      },
+      {
+        "n": 33,
+        "text": "Jesus took him aside from the multitude (crowd). He put His fingers into the man's ears. He spit, and touched the man's tongue."
+      },
+      {
+        "n": 34,
+        "text": "Looking up to heaven, Jesus sighed, and said to him: Ephphatha. That means: Be opened."
+      },
+      {
+        "n": 35,
+        "text": "Right away the man's ears were opened, and the string of his tongue was loosed (set free), and he spoke plain (clearly)."
+      },
+      {
+        "n": 36,
+        "text": "Jesus charged (strongly told) them to tell no one. But the more He charged them, so much the more they published (told) it."
+      },
+      {
+        "n": 37,
+        "text": "They were beyond measure astonished (amazed). They said: He has done all things well. He makes both the deaf to hear, and the dumb (those who could not speak) to speak."
+      }
     ]
   }
 }
