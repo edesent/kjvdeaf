@@ -6,27 +6,90 @@
     "sourceUrl": "https://kjvdeaf.com/old-testament/zechariah/zechariah-chapter-1/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "In the eighth month, in the second year of Darius: Came the word of the LORD to Zechariah: The son of Berechiah, the son of Iddo the prophet, saying:" },
-      { "n": 2, "text": "The LORD has been sore (greatly) displeased with your fathers." },
-      { "n": 3, "text": "Therefore (because of this) say to them: Thus says the LORD of hosts (the LORD of all armies). Turn to Me, says the LORD of hosts (the LORD of all armies): And I will turn to thou (you), says the LORD of hosts (the LORD of all armies)." },
-      { "n": 4, "text": "Be not as your fathers, to whom the former prophets have cried, saying: Thus says the LORD of hosts (the LORD of all armies): Turn now from your evil ways, and from your evil doings. But they did not hear, nor hearken (listen) to Me, says the LORD." },
-      { "n": 5, "text": "Your fathers, where are they? And the prophets, do they live for ever?" },
-      { "n": 6, "text": "But My words and My statutes (rules), which I commanded My servants the prophets: Did they not take hold of your fathers? And they returned and said: Like as the LORD of hosts (the LORD of all armies) thought to do to us: According to our ways, and according to our doings: So has He dealt with us." },
-      { "n": 7, "text": "Upon the 24th day of the eleventh month, which is the month Sebat: In the second year of Darius: Came the word of the LORD to Zechariah: The son of Berechiah, the son of Iddo the prophet, saying:" },
-      { "n": 8, "text": "I saw by night, and look a man riding upon a red horse: And he stood among the myrtle trees that were in the bottom (low valley). And behind him were there red horses, speckled (spotted), and white." },
-      { "n": 9, "text": "Then said I: O my lord, what are these? And the angel that talked with me said to me: I will show thee (you) what these be." },
-      { "n": 10, "text": "And the man that stood among the myrtle trees answered and said: These are they: Whom the LORD has sent to walk to and fro through the earth." },
-      { "n": 11, "text": "And they answered the angel of the LORD that stood among the myrtle trees: And said: We have walked to and fro through the earth. And, look, all the earth sits still, and is at rest." },
-      { "n": 12, "text": "Then the angel of the LORD answered and said: O LORD of hosts (LORD of all armies), how long will Thou (You) not have mercy on Jerusalem: And on the cities of Judah: Against which Thou (You) have had indignation (anger) these 70 years?" },
-      { "n": 13, "text": "And the LORD answered the angel that talked with me: With good words and comfortable (comforting) words." },
-      { "n": 14, "text": "So the angel that communed (talked) with me said to me: Cry, saying: Thus says the LORD of hosts (the LORD of all armies): I am jealous for Jerusalem and for Zion with a great jealousy." },
-      { "n": 15, "text": "And I am very sore (greatly) displeased with the heathen (people who are not Jews) that are at ease. For I was but a little displeased: And they helped forward the affliction (trouble)." },
-      { "n": 16, "text": "Therefore (because of this) thus says the LORD: I am returned to Jerusalem with mercies. My house shall be built in it, says the LORD of hosts (the LORD of all armies): And a line (measuring line) shall be stretched forth upon Jerusalem." },
-      { "n": 17, "text": "Cry yet, saying: Thus says the LORD of hosts (the LORD of all armies): My cities through prosperity shall yet be spread abroad. And the LORD shall yet comfort Zion: And shall yet choose Jerusalem." },
-      { "n": 18, "text": "Then I lifted up my eyes, and saw, and look 4 horns." },
-      { "n": 19, "text": "And I said to the angel that talked with me: What be these? And he answered me: These are the horns which have scattered Judah, Israel, and Jerusalem." },
-      { "n": 20, "text": "And the LORD showed me 4 carpenters (craftsmen)." },
-      { "n": 21, "text": "Then said I: What come these to do? And he spake (spoke), saying: These are the horns which have scattered Judah: So that no man did lift up his head. But these are come to fray (frighten) them: To cast out the horns of the Gentiles (people who are not Jews): Which lifted up their horn over the land of Judah to scatter it." }
+      {
+        "n": 1,
+        "text": "In the eighth month, in the second year of Darius: Came the word of the LORD to Zechariah: The son of Berechiah, the son of Iddo the prophet, saying:"
+      },
+      {
+        "n": 2,
+        "text": "The LORD has been sore (greatly) displeased with your fathers."
+      },
+      {
+        "n": 3,
+        "text": "Therefore (because of this) say to them: Thus says the LORD of hosts (the LORD of all armies). Turn to Me, says the LORD of hosts (the LORD of all armies): And I will turn to thou (you), says the LORD of hosts (the LORD of all armies)."
+      },
+      {
+        "n": 4,
+        "text": "Be not as your fathers, to whom the former prophets have cried, saying: Thus says the LORD of hosts (the LORD of all armies): Turn now from your evil ways, and from your evil doings. But they did not hear, nor hearken (listen) to Me, says the LORD."
+      },
+      {
+        "n": 5,
+        "text": "Your fathers, where are they? And the prophets, do they live for ever?"
+      },
+      {
+        "n": 6,
+        "text": "But My words and My statutes (rules), which I commanded My servants the prophets: Did they not take hold of your fathers? And they returned and said: Like as the LORD of hosts (the LORD of all armies) thought to do to us: According to our ways, and according to our doings: So has He dealt with us."
+      },
+      {
+        "n": 7,
+        "text": "Upon the 24th day of the eleventh month, which is the month Sebat: In the second year of Darius: Came the word of the LORD to Zechariah: The son of Berechiah, the son of Iddo the prophet, saying:"
+      },
+      {
+        "n": 8,
+        "text": "I saw by night, and look a man riding upon a red horse: And he stood among the myrtle trees that were in the bottom (low valley). And behind him were there red horses, speckled (spotted), and white."
+      },
+      {
+        "n": 9,
+        "text": "Then said I: O my lord, what are these? And the angel that talked with me said to me: I will show thee (you) what these be."
+      },
+      {
+        "n": 10,
+        "text": "And the man that stood among the myrtle trees answered and said: These are they: Whom the LORD has sent to walk to and fro through the earth."
+      },
+      {
+        "n": 11,
+        "text": "And they answered the angel of the LORD that stood among the myrtle trees: And said: We have walked to and fro through the earth. And, look, all the earth sits still, and is at rest."
+      },
+      {
+        "n": 12,
+        "text": "Then the angel of the LORD answered and said: O LORD of hosts (LORD of all armies), how long will Thou (You) not have mercy on Jerusalem: And on the cities of Judah: Against which Thou (You) have had indignation (anger) these 70 years?"
+      },
+      {
+        "n": 13,
+        "text": "And the LORD answered the angel that talked with me: With good words and comfortable (comforting) words."
+      },
+      {
+        "n": 14,
+        "text": "So the angel that communed (talked) with me said to me: Cry, saying: Thus says the LORD of hosts (the LORD of all armies): I am jealous for Jerusalem and for Zion with a great jealousy."
+      },
+      {
+        "n": 15,
+        "text": "And I am very sore (greatly) displeased with the heathen (people who are not Jews) that are at ease. For I was but a little displeased: And they helped forward the affliction (trouble)."
+      },
+      {
+        "n": 16,
+        "text": "Therefore (because of this) thus says the LORD: I am returned to Jerusalem with mercies. My house shall be built in it, says the LORD of hosts (the LORD of all armies): And a line (measuring line) shall be stretched forth upon Jerusalem."
+      },
+      {
+        "n": 17,
+        "text": "Cry yet, saying: Thus says the LORD of hosts (the LORD of all armies): My cities through prosperity (good times) shall yet be spread abroad. And the LORD shall yet comfort Zion: And shall yet choose Jerusalem."
+      },
+      {
+        "n": 18,
+        "text": "Then I lifted up my eyes, and saw, and look 4 horns."
+      },
+      {
+        "n": 19,
+        "text": "And I said to the angel that talked with me: What be these? And he answered me: These are the horns which have scattered Judah, Israel, and Jerusalem."
+      },
+      {
+        "n": 20,
+        "text": "And the LORD showed me 4 carpenters (craftsmen)."
+      },
+      {
+        "n": 21,
+        "text": "Then said I: What come these to do? And he spake (spoke), saying: These are the horns which have scattered Judah: So that no man did lift up his head. But these are come to fray (frighten) them: To cast out the horns of the Gentiles (people who are not Jews): Which lifted up their horn over the land of Judah to scatter it."
+      }
     ]
   },
   "2": {
@@ -36,19 +99,58 @@
     "sourceUrl": "https://kjvdeaf.com/old-testament/zechariah/zechariah-chapter-2/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "I lifted up my eyes again, and looked: And look, a man with a measuring line in his hand." },
-      { "n": 2, "text": "Then said I: Whither (where) go thou (you)? And he said to me: To measure Jerusalem: To see what is the breadth (width) of it: And what is the length of it." },
-      { "n": 3, "text": "And, look, the angel that talked with me went forth: And another angel went out to meet him," },
-      { "n": 4, "text": "And said to him: Run, speak to this young man, saying: Jerusalem shall be inhabited (lived in) as towns without walls: For the multitude (large number) of men and cattle in it." },
-      { "n": 5, "text": "For I, says the LORD: Will be to her a wall of fire round about: And will be the glory in the midst (middle) of her." },
-      { "n": 6, "text": "Ho, ho, come forth: And flee from the land of the north, says the LORD: For I have spread you abroad: As the 4 winds of the heaven, says the LORD." },
-      { "n": 7, "text": "Deliver (save) thyself (yourself), O Zion: That dwell (live) with the daughter of Babylon." },
-      { "n": 8, "text": "For thus says the LORD of hosts (the LORD of all armies): After the glory has He sent Me to the nations which spoiled (robbed) you. For he that touches you: Touches the apple of His eye." },
-      { "n": 9, "text": "For, look, I will shake My hand upon them: And they shall be a spoil (something to rob) to their servants. And ye (you all) shall know that the LORD of hosts (the LORD of all armies) has sent Me." },
-      { "n": 10, "text": "Sing and rejoice, O daughter of Zion: For, look, I come: And I will dwell (live) in the midst (middle) of thee (you), says the LORD." },
-      { "n": 11, "text": "And many nations shall be joined to the LORD in that day: And shall be My people. And I will dwell (live) in the midst (middle) of thee (you): And thou (you) shall know that the LORD of hosts (the LORD of all armies) has sent Me to thee (you)." },
-      { "n": 12, "text": "And the LORD shall inherit Judah His portion (share) in the holy land: And shall choose Jerusalem again." },
-      { "n": 13, "text": "Be silent, O all flesh, before the LORD: For He is raised up out of His holy habitation (home)." }
+      {
+        "n": 1,
+        "text": "I lifted up my eyes again, and looked: And look, a man with a measuring line in his hand."
+      },
+      {
+        "n": 2,
+        "text": "Then said I: Whither (where) go thou (you)? And he said to me: To measure Jerusalem: To see what is the breadth (width) of it: And what is the length of it."
+      },
+      {
+        "n": 3,
+        "text": "And, look, the angel that talked with me went forth: And another angel went out to meet him,"
+      },
+      {
+        "n": 4,
+        "text": "And said to him: Run, speak to this young man, saying: Jerusalem shall be inhabited (lived in) as towns without walls: For the multitude (large number) of men and cattle in it."
+      },
+      {
+        "n": 5,
+        "text": "For I, says the LORD: Will be to her a wall of fire round about: And will be the glory in the midst (middle) of her."
+      },
+      {
+        "n": 6,
+        "text": "Ho, ho, come forth: And flee from the land of the north, says the LORD: For I have spread you abroad: As the 4 winds of the heaven, says the LORD."
+      },
+      {
+        "n": 7,
+        "text": "Deliver (save) thyself (yourself), O Zion: That dwell (live) with the daughter of Babylon."
+      },
+      {
+        "n": 8,
+        "text": "For thus says the LORD of hosts (the LORD of all armies): After the glory has He sent Me to the nations which spoiled (robbed) you. For he that touches you: Touches the apple of His eye."
+      },
+      {
+        "n": 9,
+        "text": "For, look, I will shake My hand upon them: And they shall be a spoil (something to rob) to their servants. And ye (you all) shall know that the LORD of hosts (the LORD of all armies) has sent Me."
+      },
+      {
+        "n": 10,
+        "text": "Sing and rejoice, O daughter of Zion: For, look, I come: And I will dwell (live) in the midst (middle) of thee (you), says the LORD."
+      },
+      {
+        "n": 11,
+        "text": "And many nations shall be joined to the LORD in that day: And shall be My people. And I will dwell (live) in the midst (middle) of thee (you): And thou (you) shall know that the LORD of hosts (the LORD of all armies) has sent Me to thee (you)."
+      },
+      {
+        "n": 12,
+        "text": "And the LORD shall inherit Judah His portion (share) in the holy land: And shall choose Jerusalem again."
+      },
+      {
+        "n": 13,
+        "text": "Be silent, O all flesh, before the LORD: For He is raised up out of His holy habitation (home)."
+      }
     ]
   },
   "3": {
@@ -58,16 +160,46 @@
     "sourceUrl": "https://kjvdeaf.com/old-testament/zechariah/zechariah-chapter-3/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "And he showed me Joshua the high priest: Standing before the angel of the LORD: And Satan standing at his right hand to resist (oppose) him." },
-      { "n": 2, "text": "And the LORD said to Satan: The LORD rebuke (scold) thee (you), O Satan. Even (that is) the LORD that has chosen Jerusalem rebuke thee (you): Is not this a brand (burning stick) plucked out of the fire?" },
-      { "n": 3, "text": "Now Joshua was clothed with filthy garments (clothes): And stood before the angel." },
-      { "n": 4, "text": "And he answered and spake (spoke) to those that stood before him, saying: Take away the filthy garments (clothes) from him. And to him he said: Look, I have caused thine (your) iniquity (crooked heart and guilt) to pass from thee (you): And I will clothe thee (you) with change of raiment (new clothes)." },
-      { "n": 5, "text": "And I said: Let them set a fair (clean) mitre (priest's head covering) upon his head. So they set a fair mitre upon his head, and clothed him with garments (clothes): And the angel of the LORD stood by." },
-      { "n": 6, "text": "And the angel of the LORD protested (solemnly told) to Joshua, saying:" },
-      { "n": 7, "text": "Thus says the LORD of hosts (the LORD of all armies): If thou (you) will walk in My ways, and if thou (you) will keep My charge (duty): Then thou (you) shall also judge My house, and shall also keep My courts. And I will give thee (you) places to walk among these that stand by." },
-      { "n": 8, "text": "Hear now, O Joshua the high priest: Thou (You), and thy (your) fellows (friends) that sit before thee (you): For they are men wondered at (signs). For, look, I will bring forth My servant the BRANCH." },
-      { "n": 9, "text": "For look at the stone that I have laid before Joshua: Upon 1 stone shall be 7 eyes. Look, I will engrave the graving (carving) of it, says the LORD of hosts (the LORD of all armies): And I will remove the iniquity (crooked heart and guilt) of that land in 1 day." },
-      { "n": 10, "text": "In that day, says the LORD of hosts (the LORD of all armies): Shall ye (you all) call (invite) every man his neighbour: Under the vine and under the fig tree." }
+      {
+        "n": 1,
+        "text": "And he showed me Joshua the high priest: Standing before the angel of the LORD: And Satan standing at his right hand to resist (oppose) him."
+      },
+      {
+        "n": 2,
+        "text": "And the LORD said to Satan: The LORD rebuke (scold) thee (you), O Satan. Even (that is) the LORD that has chosen Jerusalem rebuke thee (you): Is not this a brand (burning stick) plucked out of the fire?"
+      },
+      {
+        "n": 3,
+        "text": "Now Joshua was clothed with filthy garments (clothes): And stood before the angel."
+      },
+      {
+        "n": 4,
+        "text": "And he answered and spake (spoke) to those that stood before him, saying: Take away the filthy garments (clothes) from him. And to him he said: Look, I have caused thine (your) iniquity (crooked heart and guilt) to pass from thee (you): And I will clothe thee (you) with change of raiment (new clothes)."
+      },
+      {
+        "n": 5,
+        "text": "And I said: Let them set a fair (clean) mitre (priest's head covering) upon his head. So they set a fair mitre upon his head, and clothed him with garments (clothes): And the angel of the LORD stood by."
+      },
+      {
+        "n": 6,
+        "text": "And the angel of the LORD protested (solemnly told) to Joshua, saying:"
+      },
+      {
+        "n": 7,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): If thou (you) will walk in My ways, and if thou (you) will keep My charge (duty): Then thou (you) shall also judge My house, and shall also keep My courts. And I will give thee (you) places to walk among these that stand by."
+      },
+      {
+        "n": 8,
+        "text": "Hear now, O Joshua the high priest: Thou (You), and thy (your) fellows (friends) that sit before thee (you): For they are men wondered at (signs). For, look, I will bring forth My servant the BRANCH."
+      },
+      {
+        "n": 9,
+        "text": "For look at the stone that I have laid before Joshua: Upon 1 stone shall be 7 eyes. Look, I will engrave the graving (carving) of it, says the LORD of hosts (the LORD of all armies): And I will remove the iniquity (crooked heart and guilt) of that land in 1 day."
+      },
+      {
+        "n": 10,
+        "text": "In that day, says the LORD of hosts (the LORD of all armies): Shall ye (you all) call (invite) every man his neighbour: Under the vine and under the fig tree."
+      }
     ]
   },
   "4": {
@@ -77,20 +209,62 @@
     "sourceUrl": "https://kjvdeaf.com/old-testament/zechariah/zechariah-chapter-4/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "And the angel that talked with me came again, and waked me: As a man that is wakened out of his sleep," },
-      { "n": 2, "text": "And said to me: What see thou (you)? And I said: I have looked, and look, a candlestick (lampstand) all of gold: With a bowl upon the top of it: And its 7 lamps on it: And 7 pipes to the 7 lamps, which are upon the top of it." },
-      { "n": 3, "text": "And 2 olive trees by it: One upon the right side of the bowl: And the other upon the left side of it." },
-      { "n": 4, "text": "So I answered and spake (spoke) to the angel that talked with me, saying: What are these, my lord?" },
-      { "n": 5, "text": "Then the angel that talked with me answered and said to me: Know thou (you) not what these be? And I said: No, my lord." },
-      { "n": 6, "text": "Then he answered and spake (spoke) to me, saying: This is the word of the LORD to Zerubbabel, saying: Not by might, nor by power: But by My Spirit, says the LORD of hosts (the LORD of all armies)." },
-      { "n": 7, "text": "Who are thou (you), O great mountain? Before Zerubbabel thou (you) shall become a plain (flat land). And he shall bring forth the headstone (top stone) of it with shoutings: Crying, Grace, grace to it." },
-      { "n": 8, "text": "Moreover (also) the word of the LORD came to me, saying:" },
-      { "n": 9, "text": "The hands of Zerubbabel have laid the foundation of this house: His hands shall also finish it. And thou (you) shall know that the LORD of hosts (the LORD of all armies) has sent me to you." },
-      { "n": 10, "text": "For who has despised (looked down on) the day of small things? For they shall rejoice: And shall see the plummet (measuring weight on a string) in the hand of Zerubbabel with those 7. They are the eyes of the LORD: Which run to and fro through the whole earth." },
-      { "n": 11, "text": "Then answered I, and said to him: What are these 2 olive trees: Upon the right side of the candlestick (lampstand) and upon the left side of it?" },
-      { "n": 12, "text": "And I answered again, and said to him: What be these 2 olive branches: Which through the 2 golden pipes empty the golden oil out of themselves?" },
-      { "n": 13, "text": "And he answered me and said: Know thou (you) not what these be? And I said: No, my lord." },
-      { "n": 14, "text": "Then said he: These are the 2 anointed ones: That stand by the Lord of the whole earth." }
+      {
+        "n": 1,
+        "text": "And the angel that talked with me came again, and waked me: As a man that is wakened out of his sleep,"
+      },
+      {
+        "n": 2,
+        "text": "And said to me: What see thou (you)? And I said: I have looked, and look, a candlestick (lampstand) all of gold: With a bowl upon the top of it: And its 7 lamps on it: And 7 pipes to the 7 lamps, which are upon the top of it."
+      },
+      {
+        "n": 3,
+        "text": "And 2 olive trees by it: One upon the right side of the bowl: And the other upon the left side of it."
+      },
+      {
+        "n": 4,
+        "text": "So I answered and spake (spoke) to the angel that talked with me, saying: What are these, my lord?"
+      },
+      {
+        "n": 5,
+        "text": "Then the angel that talked with me answered and said to me: Know thou (you) not what these be? And I said: No, my lord."
+      },
+      {
+        "n": 6,
+        "text": "Then he answered and spake (spoke) to me, saying: This is the word of the LORD to Zerubbabel, saying: Not by might, nor by power: But by My Spirit, says the LORD of hosts (the LORD of all armies)."
+      },
+      {
+        "n": 7,
+        "text": "Who are thou (you), O great mountain? Before Zerubbabel thou (you) shall become a plain (flat land). And he shall bring forth the headstone (top stone) of it with shoutings: Crying, Grace, grace to it."
+      },
+      {
+        "n": 8,
+        "text": "Moreover (also) the word of the LORD came to me, saying:"
+      },
+      {
+        "n": 9,
+        "text": "The hands of Zerubbabel have laid the foundation of this house: His hands shall also finish it. And thou (you) shall know that the LORD of hosts (the LORD of all armies) has sent me to you."
+      },
+      {
+        "n": 10,
+        "text": "For who has despised (looked down on) the day of small things? For they shall rejoice: And shall see the plummet (measuring weight on a string) in the hand of Zerubbabel with those 7. They are the eyes of the LORD: Which run to and fro through the whole earth."
+      },
+      {
+        "n": 11,
+        "text": "Then answered I, and said to him: What are these 2 olive trees: Upon the right side of the candlestick (lampstand) and upon the left side of it?"
+      },
+      {
+        "n": 12,
+        "text": "And I answered again, and said to him: What be these 2 olive branches: Which through the 2 golden pipes empty the golden oil out of themselves?"
+      },
+      {
+        "n": 13,
+        "text": "And he answered me and said: Know thou (you) not what these be? And I said: No, my lord."
+      },
+      {
+        "n": 14,
+        "text": "Then said he: These are the 2 anointed ones: That stand by the Lord of the whole earth."
+      }
     ]
   },
   "5": {
@@ -100,17 +274,50 @@
     "sourceUrl": "https://kjvdeaf.com/old-testament/zechariah/zechariah-chapter-5/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "Then I turned, and lifted up my eyes, and looked: And look, a flying roll (scroll)." },
-      { "n": 2, "text": "And he said to me: What see thou (you)? And I answered: I see a flying roll (scroll). The length of it is 20 cubits (about 30 feet): And the breadth (width) of it 10 cubits (about 15 feet)." },
-      { "n": 3, "text": "Then said he to me: This is the curse (God's punishment) that goes forth over the face of the whole earth. For every one that steals: Shall be cut off as on this side according to it: And every one that swears (falsely promises): Shall be cut off as on that side according to it." },
-      { "n": 4, "text": "I will bring it forth, says the LORD of hosts (the LORD of all armies): And it shall enter into the house of the thief: And into the house of him that swears falsely by My name: And it shall remain in the midst (middle) of his house. And it shall consume (destroy) it: With the timber of it and the stones of it." },
-      { "n": 5, "text": "Then the angel that talked with me went forth, and said to me: Lift up now thine (your) eyes, and see what is this that goes forth." },
-      { "n": 6, "text": "And I said: What is it? And he said: This is an ephah (a large basket for measuring grain) that goes forth. He said moreover (also): This is their resemblance (look) through all the earth." },
-      { "n": 7, "text": "And, look, there was lifted up a talent (a round cover) of lead: And this is a woman that sits in the midst (middle) of the ephah (basket)." },
-      { "n": 8, "text": "And he said: This is wickedness. And he cast it into the midst (middle) of the ephah (basket): And he cast the weight of lead upon the mouth of it." },
-      { "n": 9, "text": "Then I lifted up my eyes, and looked: And, look, there came out 2 women: And the wind was in their wings. For they had wings like the wings of a stork: And they lifted up the ephah (basket) between the earth and the heaven." },
-      { "n": 10, "text": "Then said I to the angel that talked with me: Whither (where) do these bear (carry) the ephah (basket)?" },
-      { "n": 11, "text": "And he said to me: To build it an house in the land of Shinar (Babylon). And it shall be established (set firm): And set there upon her own base." }
+      {
+        "n": 1,
+        "text": "Then I turned, and lifted up my eyes, and looked: And look, a flying roll (scroll)."
+      },
+      {
+        "n": 2,
+        "text": "And he said to me: What see thou (you)? And I answered: I see a flying roll (scroll). The length of it is 20 cubits (about 30 feet): And the breadth (width) of it 10 cubits (about 15 feet)."
+      },
+      {
+        "n": 3,
+        "text": "Then said he to me: This is the curse (God's punishment) that goes forth over the face of the whole earth. For every one that steals: Shall be cut off as on this side according to it: And every one that swears (falsely promises): Shall be cut off as on that side according to it."
+      },
+      {
+        "n": 4,
+        "text": "I will bring it forth, says the LORD of hosts (the LORD of all armies): And it shall enter into the house of the thief: And into the house of him that swears falsely by My name: And it shall remain in the midst (middle) of his house. And it shall consume (destroy) it: With the timber of it and the stones of it."
+      },
+      {
+        "n": 5,
+        "text": "Then the angel that talked with me went forth, and said to me: Lift up now thine (your) eyes, and see what is this that goes forth."
+      },
+      {
+        "n": 6,
+        "text": "And I said: What is it? And he said: This is an ephah (a large basket for measuring grain) that goes forth. He said moreover (also): This is their resemblance (look) through all the earth."
+      },
+      {
+        "n": 7,
+        "text": "And, look, there was lifted up a talent (a round cover) of lead: And this is a woman that sits in the midst (middle) of the ephah (basket)."
+      },
+      {
+        "n": 8,
+        "text": "And he said: This is wickedness. And he cast it into the midst (middle) of the ephah (basket): And he cast the weight of lead upon the mouth of it."
+      },
+      {
+        "n": 9,
+        "text": "Then I lifted up my eyes, and looked: And, look, there came out 2 women: And the wind was in their wings. For they had wings like the wings of a stork: And they lifted up the ephah (basket) between the earth and the heaven."
+      },
+      {
+        "n": 10,
+        "text": "Then said I to the angel that talked with me: Whither (where) do these bear (carry) the ephah (basket)?"
+      },
+      {
+        "n": 11,
+        "text": "And he said to me: To build it an house in the land of Shinar (Babylon). And it shall be established (set firm): And set there upon her own base."
+      }
     ]
   },
   "6": {
@@ -120,21 +327,66 @@
     "sourceUrl": "https://kjvdeaf.com/old-testament/zechariah/zechariah-chapter-6/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "And I turned, and lifted up my eyes, and looked: And, look, there came 4 chariots out from between 2 mountains. And the mountains were mountains of brass." },
-      { "n": 2, "text": "In the first chariot were red horses: And in the second chariot black horses," },
-      { "n": 3, "text": "And in the third chariot white horses: And in the fourth chariot grisled (spotted) and bay (reddish-brown) horses." },
-      { "n": 4, "text": "Then I answered and said to the angel that talked with me: What are these, my lord?" },
-      { "n": 5, "text": "And the angel answered and said to me: These are the 4 spirits of the heavens: Which go forth from standing before the Lord of all the earth." },
-      { "n": 6, "text": "The black horses which are in it go forth into the north country: And the white go forth after them. And the grisled (spotted) go forth toward the south country." },
-      { "n": 7, "text": "And the bay (reddish-brown) went forth: And sought to go that they might walk to and fro through the earth. And he said: Get you hence (go from here), walk to and fro through the earth. So they walked to and fro through the earth." },
-      { "n": 8, "text": "Then cried he upon me, and spake (spoke) to me, saying: Look, these that go toward the north country: Have quieted my spirit in the north country." },
-      { "n": 9, "text": "And the word of the LORD came to me, saying:" },
-      { "n": 10, "text": "Take of them of the captivity (people who had been prisoners): Even (that is) of Heldai, of Tobijah, and of Jedaiah, which are come from Babylon. And come the same day: And go into the house of Josiah the son of Zephaniah." },
-      { "n": 11, "text": "Then take silver and gold, and make crowns: And set them upon the head of Joshua the son of Josedech: The high priest." },
-      { "n": 12, "text": "And speak to him, saying: Thus speaks the LORD of hosts (the LORD of all armies), saying: Look at the Man whose name is The BRANCH. And He shall grow up out of His place: And He shall build the temple of the LORD." },
-      { "n": 13, "text": "Even (yes) He shall build the temple of the LORD: And He shall bear the glory, and shall sit and rule upon His throne. And He shall be a priest upon His throne: And the counsel (plan) of peace shall be between them both." },
-      { "n": 14, "text": "And the crowns shall be to Helem, and to Tobijah: And to Jedaiah, and to Hen the son of Zephaniah: For a memorial (reminder) in the temple of the LORD." },
-      { "n": 15, "text": "And they that are far off shall come: And build in the temple of the LORD: And ye (you all) shall know that the LORD of hosts (the LORD of all armies) has sent me to you. And this shall come to pass: If ye (you all) will diligently (carefully) obey the voice of the LORD your God." }
+      {
+        "n": 1,
+        "text": "And I turned, and lifted up my eyes, and looked: And, look, there came 4 chariots out from between 2 mountains. And the mountains were mountains of brass."
+      },
+      {
+        "n": 2,
+        "text": "In the first chariot were red horses: And in the second chariot black horses,"
+      },
+      {
+        "n": 3,
+        "text": "And in the third chariot white horses: And in the fourth chariot grisled (spotted) and bay (reddish-brown) horses."
+      },
+      {
+        "n": 4,
+        "text": "Then I answered and said to the angel that talked with me: What are these, my lord?"
+      },
+      {
+        "n": 5,
+        "text": "And the angel answered and said to me: These are the 4 spirits of the heavens: Which go forth from standing before the Lord of all the earth."
+      },
+      {
+        "n": 6,
+        "text": "The black horses which are in it go forth into the north country: And the white go forth after them. And the grisled (spotted) go forth toward the south country."
+      },
+      {
+        "n": 7,
+        "text": "And the bay (reddish-brown) went forth: And sought to go that they might walk to and fro through the earth. And he said: Get you hence (go from here), walk to and fro through the earth. So they walked to and fro through the earth."
+      },
+      {
+        "n": 8,
+        "text": "Then cried he upon me, and spake (spoke) to me, saying: Look, these that go toward the north country: Have quieted my spirit in the north country."
+      },
+      {
+        "n": 9,
+        "text": "And the word of the LORD came to me, saying:"
+      },
+      {
+        "n": 10,
+        "text": "Take of them of the captivity (people who had been prisoners): Even (that is) of Heldai, of Tobijah, and of Jedaiah, which are come from Babylon. And come the same day: And go into the house of Josiah the son of Zephaniah."
+      },
+      {
+        "n": 11,
+        "text": "Then take silver and gold, and make crowns: And set them upon the head of Joshua the son of Josedech: The high priest."
+      },
+      {
+        "n": 12,
+        "text": "And speak to him, saying: Thus speaks the LORD of hosts (the LORD of all armies), saying: Look at the Man whose name is The BRANCH. And He shall grow up out of His place: And He shall build the temple of the LORD."
+      },
+      {
+        "n": 13,
+        "text": "Even (yes) He shall build the temple of the LORD: And He shall bear the glory, and shall sit and rule upon His throne. And He shall be a priest upon His throne: And the counsel (plan) of peace shall be between them both."
+      },
+      {
+        "n": 14,
+        "text": "And the crowns shall be to Helem, and to Tobijah: And to Jedaiah, and to Hen the son of Zephaniah: For a memorial (reminder) in the temple of the LORD."
+      },
+      {
+        "n": 15,
+        "text": "And they that are far off shall come: And build in the temple of the LORD: And ye (you all) shall know that the LORD of hosts (the LORD of all armies) has sent me to you. And this shall come to pass: If ye (you all) will diligently (carefully) obey the voice of the LORD your God."
+      }
     ]
   },
   "7": {
@@ -144,20 +396,62 @@
     "sourceUrl": "https://kjvdeaf.com/old-testament/zechariah/zechariah-chapter-7/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "And it came to pass in the fourth year of king Darius: That the word of the LORD came to Zechariah: In the fourth day of the ninth month, even (that is) in Chisleu," },
-      { "n": 2, "text": "When they had sent to the house of God: Sherezer and Regemmelech, and their men: To pray before the LORD," },
-      { "n": 3, "text": "And to speak to the priests: Which were in the house of the LORD of hosts (the LORD of all armies): And to the prophets, saying: Should I weep in the fifth month, separating myself (holding back from food): As I have done these so many years?" },
-      { "n": 4, "text": "Then came the word of the LORD of hosts (the LORD of all armies) to me, saying:" },
-      { "n": 5, "text": "Speak to all the people of the land, and to the priests, saying: When ye (you all) fasted (went without food) and mourned: In the fifth and seventh month, even (that is) those 70 years: Did ye (you all) at all fast to Me, even (yes) to Me?" },
-      { "n": 6, "text": "And when ye (you all) did eat, and when ye (you all) did drink: Did not ye (you all) eat for yourselves, and drink for yourselves?" },
-      { "n": 7, "text": "Should ye (you all) not hear the words: Which the LORD has cried by the former prophets: When Jerusalem was inhabited (lived in) and in prosperity: And the cities of it round about her: When men inhabited (lived in) the south and the plain?" },
-      { "n": 8, "text": "And the word of the LORD came to Zechariah, saying:" },
-      { "n": 9, "text": "Thus speaks the LORD of hosts (the LORD of all armies), saying: Execute (carry out) true judgment: And show mercy and compassions every man to his brother." },
-      { "n": 10, "text": "And oppress (treat cruelly) not the widow, nor the fatherless, the stranger, nor the poor: And let none of you imagine evil against his brother in your heart." },
-      { "n": 11, "text": "But they refused to hearken (listen), and pulled away the shoulder: And stopped their ears, that they should not hear." },
-      { "n": 12, "text": "Yes, they made their hearts as an adamant (very hard) stone: Lest (or else) they should hear the law: And the words which the LORD of hosts (the LORD of all armies) has sent: In His Spirit by the former prophets. Therefore (because of this) came a great wrath (anger) from the LORD of hosts (the LORD of all armies)." },
-      { "n": 13, "text": "Therefore (because of this) it is come to pass: That as He cried, and they would not hear: So they cried, and I would not hear, says the LORD of hosts (the LORD of all armies)." },
-      { "n": 14, "text": "But I scattered them with a whirlwind: Among all the nations whom they knew not. Thus the land was desolate (ruined) after them: That no man passed through nor returned. For they laid the pleasant land desolate (ruined)." }
+      {
+        "n": 1,
+        "text": "And it came to pass in the fourth year of king Darius: That the word of the LORD came to Zechariah: In the fourth day of the ninth month, even (that is) in Chisleu,"
+      },
+      {
+        "n": 2,
+        "text": "When they had sent to the house of God: Sherezer and Regemmelech, and their men: To pray before the LORD,"
+      },
+      {
+        "n": 3,
+        "text": "And to speak to the priests: Which were in the house of the LORD of hosts (the LORD of all armies): And to the prophets, saying: Should I weep in the fifth month, separating myself (holding back from food): As I have done these so many years?"
+      },
+      {
+        "n": 4,
+        "text": "Then came the word of the LORD of hosts (the LORD of all armies) to me, saying:"
+      },
+      {
+        "n": 5,
+        "text": "Speak to all the people of the land, and to the priests, saying: When ye (you all) fasted (went without food) and mourned: In the fifth and seventh month, even (that is) those 70 years: Did ye (you all) at all fast to Me, even (yes) to Me?"
+      },
+      {
+        "n": 6,
+        "text": "And when ye (you all) did eat, and when ye (you all) did drink: Did not ye (you all) eat for yourselves, and drink for yourselves?"
+      },
+      {
+        "n": 7,
+        "text": "Should ye (you all) not hear the words: Which the LORD has cried by the former prophets: When Jerusalem was inhabited (lived in) and in prosperity (good times): And the cities of it round about her: When men inhabited (lived in) the south and the plain?"
+      },
+      {
+        "n": 8,
+        "text": "And the word of the LORD came to Zechariah, saying:"
+      },
+      {
+        "n": 9,
+        "text": "Thus speaks the LORD of hosts (the LORD of all armies), saying: Execute (carry out) true judgment: And show mercy and compassions every man to his brother."
+      },
+      {
+        "n": 10,
+        "text": "And oppress (treat cruelly) not the widow, nor the fatherless, the stranger, nor the poor: And let none of you imagine evil against his brother in your heart."
+      },
+      {
+        "n": 11,
+        "text": "But they refused to hearken (listen), and pulled away the shoulder: And stopped their ears, that they should not hear."
+      },
+      {
+        "n": 12,
+        "text": "Yes, they made their hearts as an adamant (very hard) stone: Lest (or else) they should hear the law: And the words which the LORD of hosts (the LORD of all armies) has sent: In His Spirit by the former prophets. Therefore (because of this) came a great wrath (anger) from the LORD of hosts (the LORD of all armies)."
+      },
+      {
+        "n": 13,
+        "text": "Therefore (because of this) it is come to pass: That as He cried, and they would not hear: So they cried, and I would not hear, says the LORD of hosts (the LORD of all armies)."
+      },
+      {
+        "n": 14,
+        "text": "But I scattered them with a whirlwind: Among all the nations whom they knew not. Thus the land was desolate (ruined) after them: That no man passed through nor returned. For they laid the pleasant land desolate (ruined)."
+      }
     ]
   },
   "8": {
@@ -167,29 +461,98 @@
     "sourceUrl": "https://kjvdeaf.com/old-testament/zechariah/zechariah-chapter-8/",
     "videos": [],
     "verses": [
-      { "n": 1, "text": "Again the word of the LORD of hosts (the LORD of all armies) came to me, saying:" },
-      { "n": 2, "text": "Thus says the LORD of hosts (the LORD of all armies): I was jealous for Zion with great jealousy: And I was jealous for her with great fury (strong anger)." },
-      { "n": 3, "text": "Thus says the LORD: I am returned to Zion, and will dwell (live) in the midst (middle) of Jerusalem. And Jerusalem shall be called (named) a city of truth: And the mountain of the LORD of hosts (the LORD of all armies) the holy mountain." },
-      { "n": 4, "text": "Thus says the LORD of hosts (the LORD of all armies): There shall yet old men and old women dwell (live) in the streets of Jerusalem: And every man with his staff in his hand for very age." },
-      { "n": 5, "text": "And the streets of the city shall be full of boys and girls: Playing in the streets of it." },
-      { "n": 6, "text": "Thus says the LORD of hosts (the LORD of all armies): If it be marvellous (amazing) in the eyes of the remnant (people still left) of this people: In these days: Should it also be marvellous in My eyes? says the LORD of hosts (the LORD of all armies)." },
-      { "n": 7, "text": "Thus says the LORD of hosts (the LORD of all armies): Look, I will save My people from the east country: And from the west country," },
-      { "n": 8, "text": "And I will bring them, and they shall dwell (live) in the midst (middle) of Jerusalem. And they shall be My people, and I will be their God: In truth and in righteousness." },
-      { "n": 9, "text": "Thus says the LORD of hosts (the LORD of all armies): Let your hands be strong, ye (you all) that hear in these days these words: By the mouth of the prophets: Which were in the day: That the foundation of the house of the LORD of hosts (the LORD of all armies) was laid: That the temple might be built." },
-      { "n": 10, "text": "For before these days there was no hire (pay) for man: Nor any hire for beast. Neither was there any peace to him that went out or came in: Because of the affliction (trouble). For I set all men every one against his neighbour." },
-      { "n": 11, "text": "But now I will not be to the residue (people still left) of this people: As in the former days, says the LORD of hosts (the LORD of all armies)." },
-      { "n": 12, "text": "For the seed shall be prosperous: The vine shall give her fruit, and the ground shall give her increase: And the heavens shall give their dew. And I will cause the remnant (people still left) of this people: To possess (own) all these things." },
-      { "n": 13, "text": "And it shall come to pass: That as ye (you all) were a curse (example of disaster) among the heathen (people who are not Jews): O house of Judah, and house of Israel: So will I save you, and ye (you all) shall be a blessing. Fear not, but let your hands be strong." },
-      { "n": 14, "text": "For thus says the LORD of hosts (the LORD of all armies): As I thought to punish you: When your fathers provoked (stirred up) Me to wrath (anger), says the LORD of hosts (the LORD of all armies): And I repented (changed My mind) not," },
-      { "n": 15, "text": "So again have I thought in these days to do well to Jerusalem: And to the house (family) of Judah. Fear not." },
-      { "n": 16, "text": "These are the things that ye (you all) shall do: Speak every man the truth to his neighbour: Execute (carry out) the judgment of truth and peace in your gates." },
-      { "n": 17, "text": "And let none of you imagine evil in your hearts against his neighbour: And love no false oath (promise). For all these are things that I hate, says the LORD." },
-      { "n": 18, "text": "And the word of the LORD of hosts (the LORD of all armies) came to me, saying:" },
-      { "n": 19, "text": "Thus says the LORD of hosts (the LORD of all armies): The fast (time of going without food) of the fourth month, and the fast of the fifth: And the fast of the seventh, and the fast of the tenth: Shall be to the house (family) of Judah joy and gladness, and cheerful feasts. Therefore (because of this) love the truth and peace." },
-      { "n": 20, "text": "Thus says the LORD of hosts (the LORD of all armies): It shall yet come to pass: That there shall come people, and the inhabitants (people) of many cities:" },
-      { "n": 21, "text": "And the inhabitants (people) of one city shall go to another, saying: Let us go speedily (quickly) to pray before the LORD: And to seek the LORD of hosts (the LORD of all armies). I will go also." },
-      { "n": 22, "text": "Yes, many people and strong nations shall come: To seek the LORD of hosts (the LORD of all armies) in Jerusalem: And to pray before the LORD." },
-      { "n": 23, "text": "Thus says the LORD of hosts (the LORD of all armies): In those days it shall come to pass: That 10 men shall take hold out of all languages of the nations: Even (yes) shall take hold of the skirt (edge of the robe): Of him that is a Jew, saying: We will go with you: For we have heard that God is with you." }
+      {
+        "n": 1,
+        "text": "Again the word of the LORD of hosts (the LORD of all armies) came to me, saying:"
+      },
+      {
+        "n": 2,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): I was jealous for Zion with great jealousy: And I was jealous for her with great fury (strong anger)."
+      },
+      {
+        "n": 3,
+        "text": "Thus says the LORD: I am returned to Zion, and will dwell (live) in the midst (middle) of Jerusalem. And Jerusalem shall be called (named) a city of truth: And the mountain of the LORD of hosts (the LORD of all armies) the holy mountain."
+      },
+      {
+        "n": 4,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): There shall yet old men and old women dwell (live) in the streets of Jerusalem: And every man with his staff in his hand for very age."
+      },
+      {
+        "n": 5,
+        "text": "And the streets of the city shall be full of boys and girls: Playing in the streets of it."
+      },
+      {
+        "n": 6,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): If it be marvellous (amazing) in the eyes of the remnant (people still left) of this people: In these days: Should it also be marvellous in My eyes? says the LORD of hosts (the LORD of all armies)."
+      },
+      {
+        "n": 7,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): Look, I will save My people from the east country: And from the west country,"
+      },
+      {
+        "n": 8,
+        "text": "And I will bring them, and they shall dwell (live) in the midst (middle) of Jerusalem. And they shall be My people, and I will be their God: In truth and in righteousness."
+      },
+      {
+        "n": 9,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): Let your hands be strong, ye (you all) that hear in these days these words: By the mouth of the prophets: Which were in the day: That the foundation of the house of the LORD of hosts (the LORD of all armies) was laid: That the temple might be built."
+      },
+      {
+        "n": 10,
+        "text": "For before these days there was no hire (pay) for man: Nor any hire for beast. Neither was there any peace to him that went out or came in: Because of the affliction (trouble). For I set all men every one against his neighbour."
+      },
+      {
+        "n": 11,
+        "text": "But now I will not be to the residue (people still left) of this people: As in the former days, says the LORD of hosts (the LORD of all armies)."
+      },
+      {
+        "n": 12,
+        "text": "For the seed shall be prosperous (successful): The vine shall give her fruit, and the ground shall give her increase: And the heavens shall give their dew. And I will cause the remnant (people still left) of this people: To possess (own) all these things."
+      },
+      {
+        "n": 13,
+        "text": "And it shall come to pass: That as ye (you all) were a curse (example of disaster) among the heathen (people who are not Jews): O house of Judah, and house of Israel: So will I save you, and ye (you all) shall be a blessing (good gift from God). Fear not, but let your hands be strong."
+      },
+      {
+        "n": 14,
+        "text": "For thus says the LORD of hosts (the LORD of all armies): As I thought to punish you: When your fathers provoked (stirred up) Me to wrath (anger), says the LORD of hosts (the LORD of all armies): And I repented (changed My mind) not,"
+      },
+      {
+        "n": 15,
+        "text": "So again have I thought in these days to do well to Jerusalem: And to the house (family) of Judah. Fear not."
+      },
+      {
+        "n": 16,
+        "text": "These are the things that ye (you all) shall do: Speak every man the truth to his neighbour: Execute (carry out) the judgment of truth and peace in your gates."
+      },
+      {
+        "n": 17,
+        "text": "And let none of you imagine evil in your hearts against his neighbour: And love no false oath (promise). For all these are things that I hate, says the LORD."
+      },
+      {
+        "n": 18,
+        "text": "And the word of the LORD of hosts (the LORD of all armies) came to me, saying:"
+      },
+      {
+        "n": 19,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): The fast (time of going without food) of the fourth month, and the fast of the fifth: And the fast of the seventh, and the fast of the tenth: Shall be to the house (family) of Judah joy and gladness, and cheerful feasts. Therefore (because of this) love the truth and peace."
+      },
+      {
+        "n": 20,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): It shall yet come to pass: That there shall come people, and the inhabitants (people) of many cities:"
+      },
+      {
+        "n": 21,
+        "text": "And the inhabitants (people) of one city shall go to another, saying: Let us go speedily (quickly) to pray before the LORD: And to seek the LORD of hosts (the LORD of all armies). I will go also."
+      },
+      {
+        "n": 22,
+        "text": "Yes, many people and strong nations shall come: To seek the LORD of hosts (the LORD of all armies) in Jerusalem: And to pray before the LORD."
+      },
+      {
+        "n": 23,
+        "text": "Thus says the LORD of hosts (the LORD of all armies): In those days it shall come to pass: That 10 men shall take hold out of all languages of the nations: Even (yes) shall take hold of the skirt (edge of the robe): Of him that is a Jew, saying: We will go with you: For we have heard that God is with you."
+      }
     ]
   }
 }
