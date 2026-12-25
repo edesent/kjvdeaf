@@ -1,6 +1,7 @@
 import { cookies } from "next/headers";
 import { SESSION_COOKIE, sessionEmail } from "@/lib/auth";
 import { BOOKS } from "@/lib/books";
+import { BOOK_PARTS } from "@/data/book-parts";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -10,8 +11,12 @@ const BRANCH = process.env.GITHUB_BRANCH || "main";
 const GH = "https://api.github.com";
 
 // Each book lives in its own file, e.g. data/books/john.json.
-function bookFile(slug: string) {
-  return `data/books/${slug}.json`;
+// Big books are split: data/books/psalms.json, psalms.part2.json, psalms.part3.json ...
+function bookFiles(slug: string): string[] {
+  const n = BOOK_PARTS[slug] || 1;
+  const files = [`data/books/${slug}.json`];
+  for (let i = 2; i <= n; i++) files.push(`data/books/${slug}.part${i}.json`);
+  return files;
 }
 
 function ghHeaders() {
@@ -76,12 +81,24 @@ export async function POST(req: Request) {
     .sort((a, b) => a.n - b.n);
   if (!verses.length) return Response.json({ error: "Add at least one verse." }, { status: 400 });
 
-  const file = bookFile(book.slug);
+  const files = bookFiles(book.slug);
   const message = `Edit ${book.name} ${chapter} (${status}) via inline editor — ${email}`;
 
   // write with one retry on sha conflict
   for (let attempt = 0; attempt < 2; attempt++) {
-    const { sha, data } = await getFile(file);
+    // find the part that already holds this chapter; a new chapter goes in the last part
+    let file = files[files.length - 1];
+    let found: Awaited<ReturnType<typeof getFile>> | null = null;
+    for (const f of files) {
+      const g = await getFile(f);
+      if (g.data[String(chapter)] !== undefined) {
+        file = f;
+        found = g;
+        break;
+      }
+      if (f === file) found = g;
+    }
+    const { sha, data } = found ?? (await getFile(file));
     const prev = (data[String(chapter)] as Record<string, unknown>) || {};
     data[String(chapter)] = {
       ...prev,
