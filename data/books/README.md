@@ -4,6 +4,14 @@ This folder holds the actual Bible text. **Each file is one book**, named by its
 slug: `john.json`, `genesis.json`, `1-corinthians.json`, `song-of-solomon.json`.
 All 66 books have a file; a book with no text yet is just `{}`.
 
+**Big books are split into parts** (since 2026-12-24) so every file stays under 60 KB
+and can be edited with the website editor: `psalms.json` holds the first chapters,
+then `psalms.part2.json`, `psalms.part3.json` ... hold the rest. The list of split
+books and how many parts each has is in `../book-parts.ts`. To edit a chapter, find
+the part file that has that chapter number. Keep each file under 60 KB; if one grows
+too big, move its last chapters into a new part and add it to `../book-parts.ts`
+and `../bible-data.ts`.
+
 ## Shape of a book file
 
 A book file maps **chapter number → chapter**:
