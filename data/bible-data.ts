@@ -131,6 +131,7 @@ import b18_8 from "./books/psalms.part8.json";
 import b18_9 from "./books/psalms.part9.json";
 import b65_2 from "./books/revelation.part2.json";
 import b44_2 from "./books/romans.part2.json";
+import b57_2 from "./books/hebrews.part2.json";
 
 const data = {
   "Genesis": { ...b0, ...b0_2, ...b0_3, ...b0_4, ...b0_5, ...b0_6, ...b0_7 },
@@ -190,7 +191,7 @@ const data = {
   "2 Timothy": b54,
   "Titus": b55,
   "Philemon": b56,
-  "Hebrews": b57,
+  "Hebrews": { ...b57, ...b57_2 },
   "James": b58,
   "1 Peter": b59,
   "2 Peter": b60,
