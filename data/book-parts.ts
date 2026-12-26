@@ -10,6 +10,7 @@ export const BOOK_PARTS: Record<string, number> = {
   "daniel": 2,
   "exodus": 5,
   "genesis": 7,
+  "hebrews": 2,
   "isaiah": 7,
   "jeremiah": 7,
   "job": 4,
