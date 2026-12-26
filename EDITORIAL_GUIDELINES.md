@@ -55,6 +55,8 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
   - delight (great happiness) for the noun; verb delight in (find great happiness in), delights (finds great happiness), delighted (found great happiness); delights as a noun (things that give great happiness); delightful / delightsome (giving great happiness) (2026-12-25)
   - prosper by meaning (2026-12-25): people prosper (do well), prospered (did well); plans, works, ways and things prosper (succeed); God prospers someone (give success to); prosperity (good times); prosperous journey or way (successful)
   - KJV pronouns come back (2026-12-24, user's decision): wherever the KJV has thou, thee, thy, thine, thyself or ye, write the KJV word and explain it EVERY time: thou (you), thee (you), thy (your), thine (your) / thine (yours), thyself (yourself), ye (you all). Keep God's capital: Thou (You), Thy (Your). Where the KJV itself says you/your, leave it plain. Verbs stay modern ("Thou (You) are with me", not "Thou art"), so only one hard word is added
+    - Use the KJV's own form: thou is the one doing the action ("thou (you) shall go", "Thou (You) are my God"); thee receives it or follows a small word like to/with/from ("I will be with thee (you)", "I give thee (you)"). When unsure, copy what the KJV verse says. Where the KJV says you/ye/no pronoun at all, do not add thou/thee (2026-12-26)
+    - Inside an explanation in parentheses, write plain you/your, never thou/thee: "(causes you to sin)", not "(causes thee (you) to sin)" (2026-12-26)
   - contention (fighting)
   - moderation (gentle self-control)
   - of no reputation (nothing important)
