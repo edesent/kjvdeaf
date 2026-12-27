@@ -63,6 +63,7 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
     - John 21:15-17 love by the Greek word: agapao = love (with love that gives all); phileo = love (as a friend). Jesus asks agapao twice, then phileo the 3rd time; Peter always answers phileo (2026-12-26)
     - Unclear pronouns (he/him/they/them/it, not thou/thee/ye): replace the pronoun with the real noun ("against David", not "against him (David)"). Where the KJV pronoun is clear, keep the KJV's him/his/himself; never change it to them/their/themselves or "a person" (2026-12-26)
     - charity (love that gives all) everywhere, the same as agape in John 21; Jude 12 feasts of charity (love meals) stays (2026-12-26)
+    - labor/labour by meaning: (work) / (work hard) / (hard work); Psalm 90:10 and 107:12 labor (hard trouble); birth labor is explained as (giving birth). sorrow (sadness), sorrows (troubles) unless birth pains (pains), sorrowful (sad), verb sorrow (be sad), sorrowed (were sad). Numbers as digits: 1,000 years (2026-12-27)
     - Inside an explanation in parentheses, write plain you/your, never thou/thee: "(causes you to sin)", not "(causes thee (you) to sin)" (2026-12-26)
   - contention (fighting)
   - moderation (gentle self-control)
