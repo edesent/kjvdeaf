@@ -61,6 +61,8 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
     - stranger (2026-12-26): OT stranger (foreigner) / strangers (foreigners); NT stranger (outsider) / strangers (outsiders); "strangers and pilgrims" (people far from home); Psalm 109:11 strangers (outsiders). catch meaning seize: catch (take away); Luke 11:54 catch (trap Him with)
     - bold (brave), boldly (bravely), boldness (courage); Ecclesiastes 8:1 boldness (hardness) stays. Acts 4:13 unlearned (not schooled), ignorant (ordinary, not trained as teachers). Romans 12:1 reasonable (right and thoughtful) service (worship) (2026-12-26)
     - John 21:15-17 love by the Greek word: agapao = love (with love that gives all); phileo = love (as a friend). Jesus asks agapao twice, then phileo the 3rd time; Peter always answers phileo (2026-12-26)
+    - Unclear pronouns (he/him/they/them/it, not thou/thee/ye): replace the pronoun with the real noun ("against David", not "against him (David)"). Where the KJV pronoun is clear, keep the KJV's him/his/himself; never change it to them/their/themselves or "a person" (2026-12-26)
+    - charity (love that gives all) everywhere, the same as agape in John 21; Jude 12 feasts of charity (love meals) stays (2026-12-26)
     - Inside an explanation in parentheses, write plain you/your, never thou/thee: "(causes you to sin)", not "(causes thee (you) to sin)" (2026-12-26)
   - contention (fighting)
   - moderation (gentle self-control)
