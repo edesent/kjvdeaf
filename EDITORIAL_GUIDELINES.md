@@ -64,6 +64,7 @@ The KJV is the standard. Simplifying can change the words, but never what the ve
     - Unclear pronouns (he/him/they/them/it, not thou/thee/ye): replace the pronoun with the real noun ("against David", not "against him (David)"). Where the KJV pronoun is clear, keep the KJV's him/his/himself; never change it to them/their/themselves or "a person" (2026-12-26)
     - charity (love that gives all) everywhere, the same as agape in John 21; Jude 12 feasts of charity (love meals) stays (2026-12-26)
     - labor/labour by meaning: (work) / (work hard) / (hard work); Psalm 90:10 and 107:12 labor (hard trouble); birth labor is explained as (giving birth). sorrow (sadness), sorrows (troubles) unless birth pains (pains), sorrowful (sad), verb sorrow (be sad), sorrowed (were sad). Numbers as digits: 1,000 years (2026-12-27)
+    - tempt by meaning (2026-12-29): God testing people, or people testing God: tempt (test), tempted (tested), temptation (testing). Satan or sin pulling people: tempt (pull toward sin), tempted (pulled toward sin), temptation (pull toward sin). tempter (the devil). 1 Corinthians 10:13 temptation (testing or pull toward sin), since the Greek covers both; "common to man (all people)"
     - Inside an explanation in parentheses, write plain you/your, never thou/thee: "(causes you to sin)", not "(causes thee (you) to sin)" (2026-12-26)
   - contention (fighting)
   - moderation (gentle self-control)
